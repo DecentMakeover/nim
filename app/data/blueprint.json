@@ -13,17 +13,17 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 136
+   "count": 138
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 117
+   "count": 116
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "tMjvOt0qutA",
+   "title": "Master's in the US? \"Very risky bet for now\"",
+   "published": "2026-11-28",
+   "seconds": 48,
+   "theme": "college"
+  },
   {
    "id": "Q_dCj-4Lyg0",
    "title": "IIT Bombay placements for thermal roles: Micron, Hitachi",
@@ -391,6 +398,13 @@
    "published": "2026-11-12",
    "seconds": 257,
    "theme": "compilations"
+  },
+  {
+   "id": "VkShjKzP1K0",
+   "title": "Learning Apache Camel? \"If you know Java,\" you are already 80% there",
+   "published": "2026-11-12",
+   "seconds": 31,
+   "theme": "money"
   },
   {
    "id": "dwV4x8w97Dg",
@@ -2493,6 +2507,13 @@
    "theme": "money"
   },
   {
+   "id": "H1u6A39kwB0",
+   "title": "IIT BHU Software Engineer: How much tax do you pay per year? (10-15 Lakhs)",
+   "published": "2026-07-25",
+   "seconds": 10,
+   "theme": "money"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3102,13 +3123,6 @@
    "theme": "life"
   },
   {
-   "id": "Z17spe88Dx4",
-   "title": "Beyond Basics: Unexpected Perks in Corporate",
-   "published": "2026-05-16",
-   "seconds": 44,
-   "theme": "work"
-  },
-  {
    "id": "pv_MbPHUDOk",
    "title": "From 6 LPA to 15-20 LPA: My CTC Growth Story",
    "published": "2026-05-16",
@@ -3450,13 +3464,6 @@
    "published": "2026-04-24",
    "seconds": 38,
    "theme": "money"
-  },
-  {
-   "id": "dKdzzUTTHww",
-   "title": "Master the DSA Interview! 💻 Essential Tips for Data Structures & Algorithms Prep",
-   "published": "2026-04-24",
-   "seconds": 46,
-   "theme": "hiring"
   },
   {
    "id": "Ci-fMtF3V3k",
