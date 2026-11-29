@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 63
+   "count": 62
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 117
+   "count": 119
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "U3_0Drg32wA",
+   "title": "Study software in 2026? \"You'd need to be techno managerial\"",
+   "published": "2026-11-29",
+   "seconds": 29,
+   "theme": "work"
+  },
   {
    "id": "rdr-WHhtVDU",
    "title": "Work a couple of years, then apply for a US master's",
@@ -386,11 +393,11 @@
    "theme": "money"
   },
   {
-   "id": "hSJNzTef688",
-   "title": "He cracked Google on his fourth try: the rounds",
-   "published": "2026-11-13",
-   "seconds": 21,
-   "theme": "hiring"
+   "id": "QLAkVorUBoE",
+   "title": "Getting into Google: he kept applying on the careers portal",
+   "published": "2026-11-12",
+   "seconds": 24,
+   "theme": "work"
   },
   {
    "id": "1ojtgB8F-q4",
