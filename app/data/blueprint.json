@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 119
+   "count": 120
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "_w7mxriXk08",
+   "title": "A ServiceNow developer's dream company? \"ServiceNow\"",
+   "published": "2026-11-30",
+   "seconds": 25,
+   "theme": "work"
+  },
   {
    "id": "PENVL75g9ds",
    "title": "How to prepare for ServiceNow jobs: \"start learning JavaScript\"",
@@ -386,10 +393,10 @@
    "theme": "ai"
   },
   {
-   "id": "F0Uq54NX8zo",
-   "title": "Full stack interview prep: \"six to seven months\" from zero",
+   "id": "hSJNzTef688",
+   "title": "He cracked Google on his fourth try: the rounds",
    "published": "2026-11-13",
-   "seconds": 40,
+   "seconds": 21,
    "theme": "hiring"
   },
   {
