@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 58
+   "count": 57
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 138
+   "count": 140
   },
   {
    "slug": "hiring",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "xHQQi8KkZ6Q",
+   "title": "\"12,000 back then\" in 2014, now \"around 60 to 80\" lakhs",
+   "published": "2026-11-30",
+   "seconds": 29,
+   "theme": "money"
+  },
   {
    "id": "_w7mxriXk08",
    "title": "A ServiceNow developer's dream company? \"ServiceNow\"",
@@ -386,11 +393,11 @@
    "theme": "work"
   },
   {
-   "id": "K1R3_kHkZfA",
-   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
-   "published": "2026-11-14",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "WAbi9GI8Ybk",
+   "title": "Google interview prep, all free: \"I didn't pay for anything\"",
+   "published": "2026-11-13",
+   "seconds": 28,
+   "theme": "money"
   },
   {
    "id": "hSJNzTef688",
