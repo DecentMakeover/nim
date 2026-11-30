@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 57
+   "count": 59
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 140
+   "count": 139
   },
   {
    "slug": "hiring",
@@ -33,15 +33,17 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 119
-  },
-  {
-   "slug": "other",
-   "name": "More",
-   "count": 1
+   "count": 120
   }
  ],
  "videos": [
+  {
+   "id": "gE08XV_R9UE",
+   "title": "ChatGPT or Copilot? A ServiceNow developer's daily AI tools",
+   "published": "2026-11-30",
+   "seconds": 14,
+   "theme": "ai"
+  },
   {
    "id": "xHQQi8KkZ6Q",
    "title": "\"12,000 back then\" in 2014, now \"around 60 to 80\" lakhs",
@@ -365,25 +367,25 @@
    "theme": "work"
   },
   {
-   "id": "xPDCy7dCQQw",
-   "title": "Four similar offers. Why he picked EY: the brand",
-   "published": "2026-11-15",
-   "seconds": 28,
-   "theme": "other"
-  },
-  {
-   "id": "7czBmy4HaRk",
-   "title": "From ECE to data scientist at EY, learning \"only from YouTube\"",
-   "published": "2026-11-14",
-   "seconds": 39,
-   "theme": "money"
-  },
-  {
    "id": "YVmMsAfhLxk",
    "title": "Data scientist: Cognizant on campus, a startup instead, then EY",
    "published": "2026-11-14",
    "seconds": 28,
    "theme": "hiring"
+  },
+  {
+   "id": "AVimtkj8B4w",
+   "title": "What skills do you need to be a full stack developer? \"Only coding\"",
+   "published": "2026-11-14",
+   "seconds": 20,
+   "theme": "work"
+  },
+  {
+   "id": "K1R3_kHkZfA",
+   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
+   "published": "2026-11-14",
+   "seconds": 20,
+   "theme": "ai"
   },
   {
    "id": "F0Uq54NX8zo",
