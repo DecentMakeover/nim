@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 65
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 120
+   "count": 119
   },
   {
    "slug": "other",
@@ -386,11 +386,11 @@
    "theme": "hiring"
   },
   {
-   "id": "AVimtkj8B4w",
-   "title": "What skills do you need to be a full stack developer? \"Only coding\"",
-   "published": "2026-11-14",
-   "seconds": 20,
-   "theme": "work"
+   "id": "F0Uq54NX8zo",
+   "title": "Full stack interview prep: \"six to seven months\" from zero",
+   "published": "2026-11-13",
+   "seconds": 40,
+   "theme": "hiring"
   },
   {
    "id": "WAbi9GI8Ybk",
