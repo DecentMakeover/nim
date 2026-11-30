@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 139
+   "count": 140
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 120
+   "count": 119
   }
  ],
  "videos": [
@@ -360,11 +360,11 @@
    "theme": "ai"
   },
   {
-   "id": "gUsXMVwHoaQ",
-   "title": "EY's ladder, from a data scientist: staff to manager in five to six years",
-   "published": "2026-11-15",
-   "seconds": 26,
-   "theme": "work"
+   "id": "7czBmy4HaRk",
+   "title": "From ECE to data scientist at EY, learning \"only from YouTube\"",
+   "published": "2026-11-14",
+   "seconds": 39,
+   "theme": "money"
   },
   {
    "id": "YVmMsAfhLxk",
