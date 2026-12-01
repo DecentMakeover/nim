@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 140
+   "count": 142
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 64
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 121
+   "count": 120
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "3OnqfNNVE7w",
+   "title": "Where a developer's salary goes: 10-15% rent, around 30% saved",
+   "published": "2026-12-01",
+   "seconds": 30,
+   "theme": "money"
+  },
   {
    "id": "SkiY-Ip7BvE",
    "title": "From ASP.NET developer to engineering architect: always a side project",
@@ -358,11 +365,11 @@
    "theme": "hiring"
   },
   {
-   "id": "pQV4obASkJU",
-   "title": "Rejected in MathWorks' last round, then selected at Qualcomm",
+   "id": "UO37U4RVT-o",
+   "title": "Qualcomm hardware engineer: \"25 to 30\" CTC as a fresher",
    "published": "2026-11-16",
-   "seconds": 25,
-   "theme": "hiring"
+   "seconds": 19,
+   "theme": "money"
   },
   {
    "id": "WIWiIzhmHrY",
@@ -3436,13 +3443,6 @@
    "published": "2026-05-01",
    "seconds": 24,
    "theme": "hiring"
-  },
-  {
-   "id": "qtFmna9OuSA",
-   "title": "Restarting My Career: Balancing Passion and Practicality",
-   "published": "2026-04-30",
-   "seconds": 32,
-   "theme": "work"
   },
   {
    "id": "jpoi5uJ-QVs",
