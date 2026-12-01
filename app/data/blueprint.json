@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 56
+   "count": 59
   },
   {
    "slug": "money",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 49
+   "count": 48
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 120
+   "count": 119
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "EIBqzRPOaFk",
+   "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
+   "published": "2026-12-01",
+   "seconds": 27,
+   "theme": "ai"
+  },
   {
    "id": "9P7AwZwx8lw",
    "title": "First salary at a cement firm: \"fourteen thousand per month\"",
@@ -358,18 +365,18 @@
    "theme": "money"
   },
   {
-   "id": "WIWiIzhmHrY",
-   "title": "What to know before joining EY: work-life balance and two office days",
-   "published": "2026-11-15",
-   "seconds": 21,
-   "theme": "life"
-  },
-  {
    "id": "uRw5Dww_Tf0",
    "title": "AI at Work: Faster Code, Fewer Tasks, More Job Anxiety",
    "published": "2026-11-15",
    "seconds": 551,
    "theme": "compilations"
+  },
+  {
+   "id": "o-biDde6DIw",
+   "title": "AI got this tier-three college grad into a startup. Now Claude writes his boilerplate.",
+   "published": "2026-11-15",
+   "seconds": 32,
+   "theme": "ai"
   },
   {
    "id": "gUsXMVwHoaQ",
@@ -3095,11 +3102,11 @@
    "theme": "life"
   },
   {
-   "id": "hwvUtARxzJk",
-   "title": "Paytm Analyst: Top Skill is Constant Self-Upgrade",
-   "published": "2026-05-21",
-   "seconds": 18,
-   "theme": "work"
+   "id": "h_COk34NPS8",
+   "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
+   "published": "2026-05-20",
+   "seconds": 21,
+   "theme": "ai"
   },
   {
    "id": "Uwkpo5cA6kE",
