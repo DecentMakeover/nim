@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 59
+   "count": 60
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 141
+   "count": 140
   },
   {
    "slug": "hiring",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 48
+   "count": 49
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 119
+   "count": 121
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "SkiY-Ip7BvE",
+   "title": "From ASP.NET developer to engineering architect: always a side project",
+   "published": "2026-12-01",
+   "seconds": 49,
+   "theme": "work"
+  },
   {
    "id": "EIBqzRPOaFk",
    "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
@@ -358,11 +365,11 @@
    "theme": "hiring"
   },
   {
-   "id": "UO37U4RVT-o",
-   "title": "Qualcomm hardware engineer: \"25 to 30\" CTC as a fresher",
-   "published": "2026-11-16",
-   "seconds": 19,
-   "theme": "money"
+   "id": "WIWiIzhmHrY",
+   "title": "What to know before joining EY: work-life balance and two office days",
+   "published": "2026-11-15",
+   "seconds": 21,
+   "theme": "life"
   },
   {
    "id": "uRw5Dww_Tf0",
@@ -3102,6 +3109,13 @@
    "theme": "life"
   },
   {
+   "id": "hwvUtARxzJk",
+   "title": "Paytm Analyst: Top Skill is Constant Self-Upgrade",
+   "published": "2026-05-21",
+   "seconds": 18,
+   "theme": "work"
+  },
+  {
    "id": "h_COk34NPS8",
    "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
    "published": "2026-05-20",
@@ -3457,6 +3471,13 @@
    "published": "2026-04-29",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "Wa-97O9zMIA",
+   "title": "AI's Impact on Jobs: Productivity and Fundamental Knowledge",
+   "published": "2026-04-29",
+   "seconds": 47,
+   "theme": "ai"
   },
   {
    "id": "XD8V0unY2Ag",
