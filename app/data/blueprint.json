@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 57
+   "count": 56
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 140
+   "count": 141
   },
   {
    "slug": "hiring",
@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 64
+   "count": 65
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 119
+   "count": 120
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "9P7AwZwx8lw",
+   "title": "First salary at a cement firm: \"fourteen thousand per month\"",
+   "published": "2026-12-01",
+   "seconds": 15,
+   "theme": "money"
+  },
   {
    "id": "4BvNVETbEXQ",
    "title": "Dating life as a software engineer? \"Mostly I've had pros only\"",
@@ -363,6 +370,13 @@
    "published": "2026-11-15",
    "seconds": 551,
    "theme": "compilations"
+  },
+  {
+   "id": "gUsXMVwHoaQ",
+   "title": "EY's ladder, from a data scientist: staff to manager in five to six years",
+   "published": "2026-11-15",
+   "seconds": 26,
+   "theme": "work"
   },
   {
    "id": "xPDCy7dCQQw",
@@ -3088,11 +3102,11 @@
    "theme": "work"
   },
   {
-   "id": "h_COk34NPS8",
-   "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
+   "id": "Uwkpo5cA6kE",
+   "title": "MBA Career Paths: Paytm Analyst Swarna on Teaching & Accounts Roles",
    "published": "2026-05-20",
-   "seconds": 21,
-   "theme": "ai"
+   "seconds": 29,
+   "theme": "college"
   },
   {
    "id": "-NrPtY9egLc",
