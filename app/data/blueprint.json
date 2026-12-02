@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 120
+   "count": 121
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "nuHpHHFkrAA",
+   "title": "\"Think like a manager, not like just a developer\" | Becoming an architect",
+   "published": "2026-12-02",
+   "seconds": 37,
+   "theme": "work"
+  },
   {
    "id": "3OnqfNNVE7w",
    "title": "Where a developer's salary goes: 10-15% rent, around 30% saved",
@@ -358,10 +365,10 @@
    "theme": "hiring"
   },
   {
-   "id": "nYp6cGMjGRQ",
-   "title": "How a Qualcomm hardware intern prepared, from the second year",
+   "id": "pQV4obASkJU",
+   "title": "Rejected in MathWorks' last round, then selected at Qualcomm",
    "published": "2026-11-16",
-   "seconds": 44,
+   "seconds": 25,
    "theme": "hiring"
   },
   {
@@ -3095,13 +3102,6 @@
    "theme": "ai"
   },
   {
-   "id": "JTy8hzOD7oY",
-   "title": "Advice for Aspiring Finance Professionals",
-   "published": "2026-05-22",
-   "seconds": 33,
-   "theme": "work"
-  },
-  {
    "id": "83RDQNqAyCg",
    "title": "Is College Study Relevant for Your Job? A B.Com Hons Perspective",
    "published": "2026-05-21",
@@ -3443,6 +3443,13 @@
    "published": "2026-05-01",
    "seconds": 24,
    "theme": "hiring"
+  },
+  {
+   "id": "qtFmna9OuSA",
+   "title": "Restarting My Career: Balancing Passion and Practicality",
+   "published": "2026-04-30",
+   "seconds": 32,
+   "theme": "work"
   },
   {
    "id": "jpoi5uJ-QVs",
