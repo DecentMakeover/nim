@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 142
+   "count": 143
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 65
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "D2W5wruy1Bs",
+   "title": "Swiggy and Zomato every month? \"Too much. Probably, like, 10, 10K\"",
+   "published": "2026-12-02",
+   "seconds": 19,
+   "theme": "money"
+  },
   {
    "id": "m_uMMYVDuHU",
    "title": "Architect interview: algorithms, system design and cloud",
@@ -358,10 +365,10 @@
    "theme": "ai"
   },
   {
-   "id": "EZhKnlMsgdk",
-   "title": "NIT Allahabad to a Qualcomm hardware internship, on campus",
-   "published": "2026-11-17",
-   "seconds": 20,
+   "id": "FPuwsO-tDzw",
+   "title": "Qualcomm intern stipend: \"45,000 per month\"",
+   "published": "2026-11-16",
+   "seconds": 15,
    "theme": "hiring"
   },
   {
@@ -3450,6 +3457,13 @@
    "published": "2026-05-01",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "W1OAjQpXRyc",
+   "title": "Switching Jobs vs. Staying in a Company for Career Growth",
+   "published": "2026-05-01",
+   "seconds": 24,
+   "theme": "hiring"
   },
   {
    "id": "qtFmna9OuSA",
