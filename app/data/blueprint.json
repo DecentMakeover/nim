@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 143
+   "count": 142
   },
   {
    "slug": "hiring",
@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "d32A1m-Ld4s",
+   "title": "Does your college tier matter at work? \"Still, I think it does\"",
+   "published": "2026-12-03",
+   "seconds": 32,
+   "theme": "college"
+  },
   {
    "id": "5zIZ1W19yes",
    "title": "AI tools at work? \"Currently we are not using any\"",
@@ -365,10 +372,10 @@
    "theme": "work"
   },
   {
-   "id": "Vbc2VPo4TRA",
-   "title": "Uber, Zomato, Amazon came for placements, but not Google",
+   "id": "cmcSN5_SlXo",
+   "title": "Amazon SDE internship rounds: OA, DSA and a dry run",
    "published": "2026-11-18",
-   "seconds": 27,
+   "seconds": 43,
    "theme": "hiring"
   },
   {
@@ -2890,13 +2897,6 @@
    "published": "2026-06-13",
    "seconds": 14,
    "theme": "life"
-  },
-  {
-   "id": "kUcDb-82JQI",
-   "title": "Industrial Engineer's Rs 10k Monthly Food Delivery Bill",
-   "published": "2026-06-13",
-   "seconds": 9,
-   "theme": "money"
   },
   {
    "id": "O0PEDsDzzh0",
