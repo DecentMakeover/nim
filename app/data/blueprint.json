@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 143
+   "count": 144
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 122
+   "count": 121
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Gjy84tQCcRs",
+   "title": "EMIs \"like one-fifth\" of salary, subscriptions ₹1,000 at most",
+   "published": "2026-12-03",
+   "seconds": 27,
+   "theme": "money"
+  },
   {
    "id": "Pcdk9WEIljs",
    "title": "Two kids and a full-time job: \"Make a plan and schedule a time\"",
@@ -365,10 +372,10 @@
    "theme": "hiring"
   },
   {
-   "id": "BEPY7GbcTaQ",
-   "title": "\"LeetCode contest helped me a lot\" | DSA prep from an Amazon intern",
+   "id": "JITfhUmeucQ",
+   "title": "Lost the hackathon, still got an Amazon SDE internship",
    "published": "2026-11-17",
-   "seconds": 39,
+   "seconds": 44,
    "theme": "hiring"
   },
   {
@@ -3450,13 +3457,6 @@
    "published": "2026-05-05",
    "seconds": 19,
    "theme": "ai"
-  },
-  {
-   "id": "aXTRgh39hzY",
-   "title": "Career Options for Growth Marketers",
-   "published": "2026-05-05",
-   "seconds": 21,
-   "theme": "work"
   },
   {
    "id": "1zNxES6Pk6k",
