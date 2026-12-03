@@ -8,7 +8,7 @@
   {
    "slug": "india",
    "name": "India, Economy & Work",
-   "count": 15
+   "count": 16
   },
   {
    "slug": "startups",
@@ -29,6 +29,17 @@
   "fuVeqmYUonk"
  ],
  "episodes": [
+  {
+   "id": "bgbxc6LeEZg",
+   "title": "Should Bangalore Keep Its Own Taxes?",
+   "guest": "M. Govinda Rao",
+   "detail": "PM's Economic Advisory Council (2004–2013)",
+   "published": "2026-12-03",
+   "minutes": 66,
+   "topics": [
+    "india"
+   ]
+  },
   {
    "id": "MIFzpy9JBE4",
    "title": "How India Is Building Its Chip Industry (Part 2)",
