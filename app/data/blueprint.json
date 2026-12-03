@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 59
+   "count": 60
   },
   {
    "slug": "money",
@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 65
   },
   {
    "slug": "college",
@@ -28,7 +28,7 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 49
+   "count": 50
   },
   {
    "slug": "work",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Pcdk9WEIljs",
+   "title": "Two kids and a full-time job: \"Make a plan and schedule a time\"",
+   "published": "2026-12-03",
+   "seconds": 29,
+   "theme": "life"
+  },
   {
    "id": "Lr3QlgxFe7U",
    "title": "Careers after an MBA? \"Teaching field has a more value\"",
@@ -365,11 +372,11 @@
    "theme": "hiring"
   },
   {
-   "id": "JITfhUmeucQ",
-   "title": "Lost the hackathon, still got an Amazon SDE internship",
+   "id": "4NcFqKgbbWE",
+   "title": "\"I have three AI agents running\" | AI tools an Amazon SDE intern uses",
    "published": "2026-11-17",
-   "seconds": 44,
-   "theme": "hiring"
+   "seconds": 32,
+   "theme": "ai"
   },
   {
    "id": "EZhKnlMsgdk",
