@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 60
+   "count": 61
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 144
+   "count": 143
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 121
+   "count": 122
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "5zIZ1W19yes",
+   "title": "AI tools at work? \"Currently we are not using any\"",
+   "published": "2026-12-03",
+   "seconds": 20,
+   "theme": "ai"
+  },
   {
    "id": "Gjy84tQCcRs",
    "title": "EMIs \"like one-fifth\" of salary, subscriptions ₹1,000 at most",
@@ -365,10 +372,10 @@
    "theme": "hiring"
   },
   {
-   "id": "cmcSN5_SlXo",
-   "title": "Amazon SDE internship rounds: OA, DSA and a dry run",
-   "published": "2026-11-18",
-   "seconds": 43,
+   "id": "BEPY7GbcTaQ",
+   "title": "\"LeetCode contest helped me a lot\" | DSA prep from an Amazon intern",
+   "published": "2026-11-17",
+   "seconds": 39,
    "theme": "hiring"
   },
   {
@@ -706,13 +713,6 @@
    "published": "2026-11-06",
    "seconds": 243,
    "theme": "compilations"
-  },
-  {
-   "id": "UBmsZzjqKNw",
-   "title": "The 9-month course she paid about 5,000 for",
-   "published": "2026-11-06",
-   "seconds": 33,
-   "theme": "money"
   },
   {
    "id": "PATtjDtcAYk",
@@ -3457,6 +3457,13 @@
    "published": "2026-05-05",
    "seconds": 19,
    "theme": "ai"
+  },
+  {
+   "id": "aXTRgh39hzY",
+   "title": "Career Options for Growth Marketers",
+   "published": "2026-05-05",
+   "seconds": 21,
+   "theme": "work"
   },
   {
    "id": "1zNxES6Pk6k",
