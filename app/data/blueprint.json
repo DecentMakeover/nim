@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 61
+   "count": 60
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 144
+   "count": 143
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 67
+   "count": 68
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 120
+   "count": 121
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "BoyWHzH2KbM",
+   "title": "Consulting without an MBA: \"good aptitude skills and good communication\"",
+   "published": "2026-12-04",
+   "seconds": 30,
+   "theme": "college"
+  },
   {
    "id": "2Oqks3Q7PHY",
    "title": "Married in corporate life? \"If you're single, you are free to travel\"",
@@ -713,13 +720,6 @@
    "published": "2026-11-07",
    "seconds": 33,
    "theme": "ai"
-  },
-  {
-   "id": "YXXmFNIzww0",
-   "title": "Amazon culture, from an SDE 1: \"it's chill\" and \"a lot of learning\"",
-   "published": "2026-11-07",
-   "seconds": 28,
-   "theme": "money"
   },
   {
    "id": "lPi8flQAnpA",
@@ -1394,11 +1394,11 @@
    "theme": "hiring"
   },
   {
-   "id": "lpz_D6ZCBPY",
-   "title": "BCG researcher on AI: \"It's you who are losing out\"",
+   "id": "-xH33sCKzmo",
+   "title": "Apply to at least 100 jobs: a BCG apprentice's advice for freshers",
    "published": "2026-10-13",
-   "seconds": 48,
-   "theme": "ai"
+   "seconds": 52,
+   "theme": "hiring"
   },
   {
    "id": "U77XLJwi4aw",
@@ -3428,6 +3428,13 @@
    "title": "Corporate to Patisserie: Why I Switched to Baking",
    "published": "2026-05-07",
    "seconds": 19,
+   "theme": "work"
+  },
+  {
+   "id": "RXU1gm9Bc6k",
+   "title": "Patisserie Business in Bangalore: Competition & Creativity",
+   "published": "2026-05-07",
+   "seconds": 38,
    "theme": "work"
   },
   {
