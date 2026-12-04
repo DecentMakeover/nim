@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 63
   },
   {
    "slug": "college",
@@ -28,7 +28,7 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 50
+   "count": 51
   },
   {
    "slug": "work",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "2Oqks3Q7PHY",
+   "title": "Married in corporate life? \"If you're single, you are free to travel\"",
+   "published": "2026-12-04",
+   "seconds": 27,
+   "theme": "life"
+  },
   {
    "id": "628Vk6tW828",
    "title": "School to MBA: \"roughly ten lakhs\", and \"ROI is pretty good\"",
@@ -370,6 +377,13 @@
    "published": "2026-11-18",
    "seconds": 764,
    "theme": "compilations"
+  },
+  {
+   "id": "YUpW_eB_xiY",
+   "title": "\"You never know which job application gets you response back\"",
+   "published": "2026-11-18",
+   "seconds": 34,
+   "theme": "work"
   },
   {
    "id": "Vbc2VPo4TRA",
@@ -706,13 +720,6 @@
    "published": "2026-11-07",
    "seconds": 28,
    "theme": "money"
-  },
-  {
-   "id": "R_GQNpmsbIY",
-   "title": "Amazon SDE on FAANG interview prep: start with a list, then company questions",
-   "published": "2026-11-07",
-   "seconds": 37,
-   "theme": "hiring"
   },
   {
    "id": "lPi8flQAnpA",
@@ -1394,11 +1401,11 @@
    "theme": "ai"
   },
   {
-   "id": "-xH33sCKzmo",
-   "title": "Apply to at least 100 jobs: a BCG apprentice's advice for freshers",
-   "published": "2026-10-13",
-   "seconds": 52,
-   "theme": "hiring"
+   "id": "U77XLJwi4aw",
+   "title": "\"You can never get a no\": what it's like working at EY GDS",
+   "published": "2026-10-12",
+   "seconds": 38,
+   "theme": "work"
   },
   {
    "id": "DKUfwXTkI98",
@@ -2878,13 +2885,6 @@
    "theme": "work"
   },
   {
-   "id": "VwZ_HGjLilE",
-   "title": "Data Scientist at HSBC: How to Get Started",
-   "published": "2026-06-14",
-   "seconds": 24,
-   "theme": "work"
-  },
-  {
    "id": "MG3gZbsqAhk",
    "title": "Industrial Engineer at Target Shares His Last Vacation",
    "published": "2026-06-13",
@@ -3428,13 +3428,6 @@
    "title": "Corporate to Patisserie: Why I Switched to Baking",
    "published": "2026-05-07",
    "seconds": 19,
-   "theme": "work"
-  },
-  {
-   "id": "RXU1gm9Bc6k",
-   "title": "Patisserie Business in Bangalore: Competition & Creativity",
-   "published": "2026-05-07",
-   "seconds": 38,
    "theme": "work"
   },
   {
