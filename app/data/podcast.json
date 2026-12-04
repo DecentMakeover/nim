@@ -3,17 +3,17 @@
   {
    "slug": "ai",
    "name": "AI & Technology",
-   "count": 11
+   "count": 10
   },
   {
    "slug": "india",
    "name": "India, Economy & Work",
-   "count": 16
+   "count": 15
   },
   {
    "slug": "startups",
    "name": "Startups, Business & Investing",
-   "count": 19
+   "count": 16
   },
   {
    "slug": "culture",
@@ -233,17 +233,6 @@
    ]
   },
   {
-   "id": "SesEB_jwrfQ",
-   "title": "Career Breaks in India: Runway, Guilt & Coming Back",
-   "guest": "Adhar Masand",
-   "detail": null,
-   "published": "2026-07-25",
-   "minutes": 63,
-   "topics": [
-    "india"
-   ]
-  },
-  {
    "id": "k2pn2bSRuNE",
    "title": "The AI Arms Race Begins: Sovereign AI, China, India & Frontier Models",
    "guest": "Raghav Toshniwal",
@@ -263,18 +252,6 @@
    "minutes": 67,
    "topics": [
     "india"
-   ]
-  },
-  {
-   "id": "sM4Bl_d7lZg",
-   "title": "The Real AI Goldmine Isn't Foundation Models",
-   "guest": "Bhavik Vasa",
-   "detail": "GetVantage",
-   "published": "2026-05-28",
-   "minutes": 43,
-   "topics": [
-    "ai",
-    "startups"
    ]
   },
   {
@@ -361,17 +338,6 @@
    "detail": "Founder, RateGain",
    "published": "2025-09-26",
    "minutes": 31,
-   "topics": [
-    "startups"
-   ]
-  },
-  {
-   "id": "U9wwiOs5TTA",
-   "title": "Scaling to $10M ARR in under 13 months",
-   "guest": "Alan Dsouza",
-   "detail": "Outbox Labs",
-   "published": "2025-09-09",
-   "minutes": 34,
    "topics": [
     "startups"
    ]
@@ -494,17 +460,6 @@
    "detail": null,
    "published": "2023-10-15",
    "minutes": 71,
-   "topics": [
-    "startups"
-   ]
-  },
-  {
-   "id": "77QOI7IQyQ8",
-   "title": "Round 2",
-   "guest": "Tanay Pratap",
-   "detail": "Ex Microsoft, founder of Invact",
-   "published": "2023-09-25",
-   "minutes": 55,
    "topics": [
     "startups"
    ]
