@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "rpJaljB3p3E",
+   "title": "Is Bangalore Worth the Move? Jobs, Rent and Real Life",
+   "published": "2026-12-05",
+   "seconds": 512,
+   "theme": "compilations"
+  },
   {
    "id": "3cBT7nMpbCc",
    "title": "Zero spent on Swiggy and Zomato: \"We'll prepare food at home\"",
