@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 122
+   "count": 123
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "d6CxTCB2Gcg",
+   "title": "Corporate life: a nine-to-five, but \"you kind of get lost in it\"",
+   "published": "2026-12-05",
+   "seconds": 24,
+   "theme": "work"
+  },
   {
    "id": "a2thrvbUN-s",
    "title": "First job: startup or MNC? \"You're gonna really learn a lot\"",
@@ -715,10 +722,10 @@
    "theme": "hiring"
   },
   {
-   "id": "CHIsvOMLtr4",
-   "title": "Amazon SDE internship: LeetCode two hours a day for two months",
-   "published": "2026-11-08",
-   "seconds": 36,
+   "id": "R_GQNpmsbIY",
+   "title": "Amazon SDE on FAANG interview prep: start with a list, then company questions",
+   "published": "2026-11-07",
+   "seconds": 37,
    "theme": "hiring"
   },
   {
@@ -1387,10 +1394,10 @@
    "theme": "hiring"
   },
   {
-   "id": "HRupLliW6ic",
-   "title": "A gold medalist's study routine: \"I used to party\"",
-   "published": "2026-10-14",
-   "seconds": 51,
+   "id": "FaoBKWJ0aCY",
+   "title": "First benchers vs back benchers: \"not a first rank Raju\"",
+   "published": "2026-10-13",
+   "seconds": 40,
    "theme": "college"
   },
   {
