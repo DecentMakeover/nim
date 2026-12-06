@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 59
+   "count": 60
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 145
+   "count": 146
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 64
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 67
+   "count": 69
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "X5yv_j4CvyM",
+   "title": "Is a master's worth it today? \"Work ex is obviously better\"",
+   "published": "2026-12-06",
+   "seconds": 26,
+   "theme": "college"
+  },
   {
    "id": "d6TWJgGO-uE",
    "title": "\"Unlimited leaves\" at a startup, and \"maybe 15 to 20\" taken",
@@ -722,11 +729,11 @@
    "theme": "ai"
   },
   {
-   "id": "ejaxGsG_PSE",
-   "title": "Into Amazon after about 100 LeetCode questions",
-   "published": "2026-11-08",
-   "seconds": 19,
-   "theme": "hiring"
+   "id": "dnrg0DJ2EdY",
+   "title": "Master's in AI/ML at Buffalo, then back to India to join Amazon",
+   "published": "2026-11-07",
+   "seconds": 20,
+   "theme": "ai"
   },
   {
    "id": "TOpp3-Vclac",
@@ -1394,11 +1401,11 @@
    "theme": "money"
   },
   {
-   "id": "bRQS0rP2Bvk",
-   "title": "A Morgan Stanley analyst on AI: \"It could do our job easily\"",
+   "id": "jes0q4oZTi8",
+   "title": "What she misses most about college: the time she complained about",
    "published": "2026-10-14",
-   "seconds": 36,
-   "theme": "ai"
+   "seconds": 30,
+   "theme": "college"
   },
   {
    "id": "vqQNwXQ-p5E",
@@ -3095,6 +3102,13 @@
    "theme": "college"
   },
   {
+   "id": "X34neh9ygUw",
+   "title": "CA at Standard Chartered: ChatGPT, Claude, or Gemini?",
+   "published": "2026-05-30",
+   "seconds": 16,
+   "theme": "ai"
+  },
+  {
    "id": "7iq2FqwwSiQ",
    "title": "CA at Standard Chartered: Monthly Expenses & Savings",
    "published": "2026-05-30",
@@ -3429,6 +3443,13 @@
    "published": "2026-05-09",
    "seconds": 22,
    "theme": "work"
+  },
+  {
+   "id": "PH0ETYcXoH4",
+   "title": "OTC Salary Range in India (Fresher & Experienced)",
+   "published": "2026-05-09",
+   "seconds": 40,
+   "theme": "money"
   },
   {
    "id": "cMe9sDp0mPY",
