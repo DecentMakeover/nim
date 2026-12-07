@@ -13,17 +13,17 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 146
+   "count": 148
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 64
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Rcy79YGlt38",
+   "title": "How AI helps an IT support engineer: Copilot for troubleshooting",
+   "published": "2026-12-07",
+   "seconds": 20,
+   "theme": "ai"
+  },
   {
    "id": "657prdSRHzw",
    "title": "Google engineer on splitting 50/50: \"It completely depends\" on who earns",
@@ -722,11 +729,11 @@
    "theme": "compilations"
   },
   {
-   "id": "gSpQOEXBjow",
-   "title": "\"You don't really need an MBA\" to be a good problem solver",
-   "published": "2026-11-09",
-   "seconds": 39,
-   "theme": "college"
+   "id": "CqpR3ch-v1c",
+   "title": "Amazon SDE intern pay: \"around 13 LPA\" if you extrapolate to a year",
+   "published": "2026-11-08",
+   "seconds": 32,
+   "theme": "money"
   },
   {
    "id": "DwqqHSSAYas",
@@ -1394,11 +1401,11 @@
    "theme": "college"
   },
   {
-   "id": "Oolc8Uz7R5o",
-   "title": "Campus placement to Morgan Stanley: aptitude, technical, HR",
+   "id": "dAvk6P0PU9k",
+   "title": "Why this Morgan Stanley analyst doesn't invest in stocks",
    "published": "2026-10-15",
-   "seconds": 42,
-   "theme": "hiring"
+   "seconds": 22,
+   "theme": "money"
   },
   {
    "id": "l9yCXAXGnzU",
@@ -3422,13 +3429,6 @@
    "published": "2026-05-12",
    "seconds": 25,
    "theme": "money"
-  },
-  {
-   "id": "mMURNgWkhuA",
-   "title": "Manual Work Over AI, Except for Recipes",
-   "published": "2026-05-12",
-   "seconds": 34,
-   "theme": "ai"
   },
   {
    "id": "yqv-watrmy0",
