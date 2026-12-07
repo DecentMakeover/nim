@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 61
+   "count": 62
   },
   {
    "slug": "money",
@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "hK0BGmPUcp8",
+   "title": "Goldman Sachs: BCom \"not particularly relevant\", CFA \"very useful\"",
+   "published": "2026-12-07",
+   "seconds": 21,
+   "theme": "college"
+  },
   {
    "id": "vXTA5RI5p70",
    "title": "Goldman Sachs finance pro: learn the basics, then get experience",
@@ -722,18 +729,18 @@
    "theme": "hiring"
   },
   {
-   "id": "wdZP7V-FwYI",
-   "title": "Engineer plus MBA is common in product strategy, but not \"the magic combination\"",
-   "published": "2026-11-10",
-   "seconds": 25,
-   "theme": "college"
-  },
-  {
    "id": "yqaXUruoDw8",
    "title": "Does College Tier Follow You to Work? 8 Professionals Answer",
    "published": "2026-11-09",
    "seconds": 191,
    "theme": "compilations"
+  },
+  {
+   "id": "8O7vUi9ENE0",
+   "title": "Google interview prep: you're \"measured on how Googly you are\"",
+   "published": "2026-11-09",
+   "seconds": 44,
+   "theme": "hiring"
   },
   {
    "id": "FR-neh2ff_E",
@@ -1401,10 +1408,10 @@
    "theme": "money"
   },
   {
-   "id": "jFgtQDpaLZk",
-   "title": "Zara and H&M, but cutting down on fast fashion",
+   "id": "EZcmjLtEqbI",
+   "title": "Full work from home or office? \"I think home\"",
    "published": "2026-10-16",
-   "seconds": 31,
+   "seconds": 29,
    "theme": "life"
   },
   {
@@ -3107,6 +3114,13 @@
    "published": "2026-06-01",
    "seconds": 33,
    "theme": "money"
+  },
+  {
+   "id": "UzbVvAP0nWk",
+   "title": "Accenture Senior Manager's Go-To AI: Microsoft CoPilot",
+   "published": "2026-06-01",
+   "seconds": 31,
+   "theme": "ai"
   },
   {
    "id": "xYxTz2AW2To",
