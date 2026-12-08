@@ -13,22 +13,22 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 149
+   "count": 146
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 67
+   "count": 68
   },
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 52
+   "count": 53
   },
   {
    "slug": "work",
@@ -38,10 +38,17 @@
   {
    "slug": "other",
    "name": "More",
-   "count": 1
+   "count": 2
   }
  ],
  "videos": [
+  {
+   "id": "H46aod-kIUg",
+   "title": "Goldman Sachs pro: 90% in 12th, but \"people are able to score 98, 99\"",
+   "published": "2026-12-08",
+   "seconds": 20,
+   "theme": "other"
+  },
   {
    "id": "hK0BGmPUcp8",
    "title": "Goldman Sachs: BCom \"not particularly relevant\", CFA \"very useful\"",
@@ -722,18 +729,18 @@
    "theme": "hiring"
   },
   {
-   "id": "q7Aig2RAvTU",
-   "title": "Amazon business research analyst intern: 70,000 a month plus relocation",
-   "published": "2026-11-10",
-   "seconds": 20,
-   "theme": "hiring"
-  },
-  {
    "id": "yqaXUruoDw8",
    "title": "Does College Tier Follow You to Work? 8 Professionals Answer",
    "published": "2026-11-09",
    "seconds": 191,
    "theme": "compilations"
+  },
+  {
+   "id": "gSpQOEXBjow",
+   "title": "\"You don't really need an MBA\" to be a good problem solver",
+   "published": "2026-11-09",
+   "seconds": 39,
+   "theme": "college"
   },
   {
    "id": "8O7vUi9ENE0",
@@ -1401,11 +1408,11 @@
    "theme": "compilations"
   },
   {
-   "id": "NSs-_qFMaf4",
-   "title": "300% hike from Cognizant to EY: what this AI engineer changed",
+   "id": "jFgtQDpaLZk",
+   "title": "Zara and H&M, but cutting down on fast fashion",
    "published": "2026-10-16",
-   "seconds": 51,
-   "theme": "money"
+   "seconds": 31,
+   "theme": "life"
   },
   {
    "id": "EZcmjLtEqbI",
@@ -2752,13 +2759,6 @@
    "theme": "money"
   },
   {
-   "id": "H1u6A39kwB0",
-   "title": "IIT BHU Software Engineer: How much tax do you pay per year? (10-15 Lakhs)",
-   "published": "2026-07-25",
-   "seconds": 10,
-   "theme": "money"
-  },
-  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3436,13 +3436,6 @@
    "published": "2026-05-13",
    "seconds": 37,
    "theme": "work"
-  },
-  {
-   "id": "b3rkCcPRb6U",
-   "title": "Straight Talk: Education Cost vs. Current Earnings in India",
-   "published": "2026-05-13",
-   "seconds": 24,
-   "theme": "money"
   },
   {
    "id": "yoMQ67delh4",
