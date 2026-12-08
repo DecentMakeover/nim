@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 61
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 147
+   "count": 146
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 69
+   "count": 70
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "IbP3WURWZOQ",
+   "title": "Is a BCom enough? \"Just B.Com is not recommendable\"",
+   "published": "2026-12-08",
+   "seconds": 46,
+   "theme": "college"
+  },
   {
    "id": "xhnmYftDJkI",
    "title": "From ₹2 Lakh to ₹1 Crore: Was Their Education Worth It?",
@@ -729,11 +736,11 @@
    "theme": "money"
   },
   {
-   "id": "oUbkQD0BE_E",
-   "title": "Amazon HR round: how would his LLM backdoor-attack project work at Amazon?",
-   "published": "2026-11-11",
-   "seconds": 24,
-   "theme": "ai"
+   "id": "q7Aig2RAvTU",
+   "title": "Amazon business research analyst intern: 70,000 a month plus relocation",
+   "published": "2026-11-10",
+   "seconds": 20,
+   "theme": "hiring"
   },
   {
    "id": "wdZP7V-FwYI",
@@ -2766,13 +2773,6 @@
    "theme": "college"
   },
   {
-   "id": "2K_qRt06pvk",
-   "title": "IIT BHU Engineer Reveals Education Cost | FIITJEE & College Fees",
-   "published": "2026-07-25",
-   "seconds": 38,
-   "theme": "money"
-  },
-  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -2910,6 +2910,13 @@
    "title": "Senior Data Engineer: College Cost & 1st Year Salary ROI",
    "published": "2026-06-30",
    "seconds": 34,
+   "theme": "money"
+  },
+  {
+   "id": "LaYQgGJe4-Q",
+   "title": "Senior Data Engineer on Government vs Private Schools: The Cost vs. Quality Debate",
+   "published": "2026-06-30",
+   "seconds": 27,
    "theme": "money"
   },
   {
@@ -3422,13 +3429,6 @@
    "published": "2026-05-14",
    "seconds": 18,
    "theme": "work"
-  },
-  {
-   "id": "5RMIyrOhAkY",
-   "title": "Monthly Expense Breakdown in Bangalore",
-   "published": "2026-05-13",
-   "seconds": 20,
-   "theme": "money"
   },
   {
    "id": "2SMbqCP6Ujs",
