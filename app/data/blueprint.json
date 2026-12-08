@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "xhnmYftDJkI",
+   "title": "From ₹2 Lakh to ₹1 Crore: Was Their Education Worth It?",
+   "published": "2026-12-08",
+   "seconds": 658,
+   "theme": "compilations"
+  },
   {
    "id": "ijvItdiAPjo",
    "title": "Google engineer on savings by 30: \"25, I think, like, crore\"",
