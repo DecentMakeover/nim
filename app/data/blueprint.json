@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 61
+   "count": 62
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 146
+   "count": 147
   },
   {
    "slug": "hiring",
@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 70
+   "count": 71
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Ko6ZNuDyFpg",
+   "title": "Walmart staff data scientist: data science pay \"might be\" 40 lakhs to 1 crore",
+   "published": "2026-12-09",
+   "seconds": 17,
+   "theme": "money"
+  },
   {
    "id": "IbP3WURWZOQ",
    "title": "Is a BCom enough? \"Just B.Com is not recommendable\"",
@@ -715,25 +722,25 @@
    "theme": "money"
   },
   {
-   "id": "dwV4x8w97Dg",
-   "title": "Apache Camel developers are rare: \"whatever I demanded, they gave me\"",
+   "id": "oUbkQD0BE_E",
+   "title": "Amazon HR round: how would his LLM backdoor-attack project work at Amazon?",
    "published": "2026-11-11",
-   "seconds": 40,
-   "theme": "work"
+   "seconds": 24,
+   "theme": "ai"
   },
   {
-   "id": "ZwxYaR-7FmU",
-   "title": "Bangalore traffic, from a new Amazon intern: 4 minutes becomes an hour",
-   "published": "2026-11-11",
-   "seconds": 19,
+   "id": "F5g5lWriJsQ",
+   "title": "Maths and computing at IIT Patna: quant, software or data science roles",
+   "published": "2026-11-10",
+   "seconds": 26,
+   "theme": "college"
+  },
+  {
+   "id": "l8hFYLVGOAQ",
+   "title": "200 applied for this Amazon internship at IIT Patna. One got in.",
+   "published": "2026-11-10",
+   "seconds": 47,
    "theme": "hiring"
-  },
-  {
-   "id": "ennUN6ROUqE",
-   "title": "IIT Patna placements, as he heard them: LinkedIn \"1 crore 20\"",
-   "published": "2026-11-11",
-   "seconds": 28,
-   "theme": "money"
   },
   {
    "id": "q7Aig2RAvTU",
@@ -3428,6 +3435,20 @@
    "title": "The Daily Responsibilities of an Assistant Manager",
    "published": "2026-05-14",
    "seconds": 18,
+   "theme": "work"
+  },
+  {
+   "id": "5RMIyrOhAkY",
+   "title": "Monthly Expense Breakdown in Bangalore",
+   "published": "2026-05-13",
+   "seconds": 20,
+   "theme": "money"
+  },
+  {
+   "id": "KcwU0WI-1lc",
+   "title": "Key Skills for Managers: Listening & Guiding Team Success",
+   "published": "2026-05-13",
+   "seconds": 21,
    "theme": "work"
   },
   {
