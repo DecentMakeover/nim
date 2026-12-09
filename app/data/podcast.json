@@ -8,7 +8,7 @@
   {
    "slug": "india",
    "name": "India, Economy & Work",
-   "count": 15
+   "count": 16
   },
   {
    "slug": "startups",
@@ -29,6 +29,17 @@
   "fuVeqmYUonk"
  ],
  "episodes": [
+  {
+   "id": "AUXYW0_VDcM",
+   "title": "Can India Build Its Own Defense Tech?",
+   "guest": "Mayuresh Raut",
+   "detail": "Seafund",
+   "published": "2026-12-09",
+   "minutes": 69,
+   "topics": [
+    "india"
+   ]
+  },
   {
    "id": "bgbxc6LeEZg",
    "title": "Why Is North Karnataka Still Behind?",

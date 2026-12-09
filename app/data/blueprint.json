@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 148
+   "count": 150
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Zi70q-qUzU0",
+   "title": "Google engineer on money vs chemistry: \"Chemistry is way more important\"",
+   "published": "2026-12-09",
+   "seconds": 23,
+   "theme": "money"
+  },
   {
    "id": "Wv0FWtQWwnU",
    "title": "What does a portfolio surveillance job at Goldman Sachs involve?",
@@ -715,11 +722,11 @@
    "theme": "work"
   },
   {
-   "id": "hcu6gOIeoO0",
-   "title": "From a tier-three college to senior software engineer at Google",
-   "published": "2026-11-12",
-   "seconds": 22,
-   "theme": "college"
+   "id": "ZwxYaR-7FmU",
+   "title": "Bangalore traffic, from a new Amazon intern: 4 minutes becomes an hour",
+   "published": "2026-11-11",
+   "seconds": 19,
+   "theme": "hiring"
   },
   {
    "id": "ennUN6ROUqE",
@@ -2794,6 +2801,13 @@
    "theme": "money"
   },
   {
+   "id": "JkgLA7U77nc",
+   "title": "How to get a high package as a Software Engineer (IIT BHU)",
+   "published": "2026-07-25",
+   "seconds": 29,
+   "theme": "money"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3107,6 +3121,13 @@
    "published": "2026-06-04",
    "seconds": 15,
    "theme": "ai"
+  },
+  {
+   "id": "3ni43zMYgks",
+   "title": "Accenture Manager: Can You Join Consulting Without an MBA?",
+   "published": "2026-06-04",
+   "seconds": 30,
+   "theme": "college"
   },
   {
    "id": "0_Rdm8U1QXE",
