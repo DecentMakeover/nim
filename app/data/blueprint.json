@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 150
+   "count": 151
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 124
+   "count": 125
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "cDkbshebWjw",
+   "title": "Hotel management isn't just for chefs: the careers it opens",
+   "published": "2026-12-09",
+   "seconds": 23,
+   "theme": "work"
+  },
   {
    "id": "Zi70q-qUzU0",
    "title": "Google engineer on money vs chemistry: \"Chemistry is way more important\"",
@@ -715,10 +722,10 @@
    "theme": "compilations"
   },
   {
-   "id": "XfTBruNr5lU",
-   "title": "Google remembers the questions from your earlier attempts",
-   "published": "2026-11-12",
-   "seconds": 36,
+   "id": "dwV4x8w97Dg",
+   "title": "Apache Camel developers are rare: \"whatever I demanded, they gave me\"",
+   "published": "2026-11-11",
+   "seconds": 40,
    "theme": "work"
   },
   {
@@ -2805,6 +2812,13 @@
    "title": "How to get a high package as a Software Engineer (IIT BHU)",
    "published": "2026-07-25",
    "seconds": 29,
+   "theme": "money"
+  },
+  {
+   "id": "zp7G6lwcaWo",
+   "title": "IIT BHU Software Engineer: Academic Roadmap for a High Package",
+   "published": "2026-07-25",
+   "seconds": 56,
    "theme": "money"
   },
   {
