@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 155
+   "count": 156
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 64
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 125
+   "count": 126
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "GlesJJ2lPuM",
+   "title": "Walmart data scientist: cabs and autos \"twelve to fifteen thousand\" a month",
+   "published": "2026-12-10",
+   "seconds": 19,
+   "theme": "money"
+  },
   {
    "id": "hWxAuehhvjo",
    "title": "ChatGPT, Claude or Gemini? A Google engineer picks Gemini, and why",
@@ -715,11 +722,11 @@
    "theme": "money"
   },
   {
-   "id": "hSJNzTef688",
-   "title": "He cracked Google on his fourth try: the rounds",
-   "published": "2026-11-13",
-   "seconds": 21,
-   "theme": "hiring"
+   "id": "QLAkVorUBoE",
+   "title": "Getting into Google: he kept applying on the careers portal",
+   "published": "2026-11-12",
+   "seconds": 24,
+   "theme": "work"
   },
   {
    "id": "1ojtgB8F-q4",
