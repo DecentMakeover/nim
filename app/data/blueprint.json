@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "money",
@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 65
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 123
+   "count": 125
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "hWxAuehhvjo",
+   "title": "ChatGPT, Claude or Gemini? A Google engineer picks Gemini, and why",
+   "published": "2026-12-10",
+   "seconds": 19,
+   "theme": "ai"
+  },
   {
    "id": "fKgH6Z_Iu2k",
    "title": "Swiggy, Zomato spend: \"like five hundred a day\", then a cook",
@@ -715,18 +722,18 @@
    "theme": "hiring"
   },
   {
-   "id": "ay68KiFSsQ4",
-   "title": "Google team matching took four months after the interviews",
-   "published": "2026-11-13",
-   "seconds": 33,
-   "theme": "hiring"
-  },
-  {
    "id": "1ojtgB8F-q4",
    "title": "Over 400 Applications: How Professionals Get Interviews",
    "published": "2026-11-12",
    "seconds": 257,
    "theme": "compilations"
+  },
+  {
+   "id": "XfTBruNr5lU",
+   "title": "Google remembers the questions from your earlier attempts",
+   "published": "2026-11-12",
+   "seconds": 36,
+   "theme": "work"
   },
   {
    "id": "hcu6gOIeoO0",
@@ -3459,6 +3466,13 @@
    "theme": "life"
   },
   {
+   "id": "Z17spe88Dx4",
+   "title": "Beyond Basics: Unexpected Perks in Corporate",
+   "published": "2026-05-16",
+   "seconds": 44,
+   "theme": "work"
+  },
+  {
    "id": "pv_MbPHUDOk",
    "title": "From 6 LPA to 15-20 LPA: My CTC Growth Story",
    "published": "2026-05-16",
@@ -3785,13 +3799,6 @@
    "title": "AI Engineer Campus Placement after Masters in Data Science",
    "published": "2026-04-26",
    "seconds": 21,
-   "theme": "hiring"
-  },
-  {
-   "id": "Rjl08yuJCSk",
-   "title": "Why I Chose EY: Big 4, Global Clients, and Projects",
-   "published": "2026-04-24",
-   "seconds": 45,
    "theme": "hiring"
   },
   {
