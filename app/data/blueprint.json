@@ -8,17 +8,17 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 156
+   "count": 155
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 66
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "-7Dd26fh748",
+   "title": "What AI tools do Google engineers use? Google's own internal ones",
+   "published": "2026-12-11",
+   "seconds": 15,
+   "theme": "ai"
+  },
   {
    "id": "GlesJJ2lPuM",
    "title": "Walmart data scientist: cabs and autos \"twelve to fifteen thousand\" a month",
@@ -715,11 +722,11 @@
    "theme": "hiring"
   },
   {
-   "id": "WAbi9GI8Ybk",
-   "title": "Google interview prep, all free: \"I didn't pay for anything\"",
+   "id": "ay68KiFSsQ4",
+   "title": "Google team matching took four months after the interviews",
    "published": "2026-11-13",
-   "seconds": 28,
-   "theme": "money"
+   "seconds": 33,
+   "theme": "hiring"
   },
   {
    "id": "QLAkVorUBoE",
@@ -3806,6 +3813,13 @@
    "title": "AI Engineer Campus Placement after Masters in Data Science",
    "published": "2026-04-26",
    "seconds": 21,
+   "theme": "hiring"
+  },
+  {
+   "id": "Rjl08yuJCSk",
+   "title": "Why I Chose EY: Big 4, Global Clients, and Projects",
+   "published": "2026-04-24",
+   "seconds": 45,
    "theme": "hiring"
   },
   {
