@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "J41ePm51aYw",
+   "title": "Claude, ChatGPT or Gemini? What Professionals Actually Use",
+   "published": "2026-12-11",
+   "seconds": 215,
+   "theme": "compilations"
+  },
   {
    "id": "jxrxKj-gnQM",
    "title": "Thrive in corporate: be curious, and make friends, not connections",
