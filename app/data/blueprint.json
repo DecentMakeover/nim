@@ -8,17 +8,17 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 62
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 156
+   "count": 157
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 128
+   "count": 127
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "8TGqXoOyLns",
+   "title": "Alvarez & Marsal consultant: rent or buy? \"I feel buying makes more sense\"",
+   "published": "2026-12-11",
+   "seconds": 24,
+   "theme": "money"
+  },
   {
    "id": "J41ePm51aYw",
    "title": "Claude, ChatGPT or Gemini? What Professionals Actually Use",
@@ -370,13 +377,6 @@
    "published": "2026-11-30",
    "seconds": 20,
    "theme": "life"
-  },
-  {
-   "id": "gE08XV_R9UE",
-   "title": "ChatGPT or Copilot? A ServiceNow developer's daily AI tools",
-   "published": "2026-11-30",
-   "seconds": 14,
-   "theme": "ai"
   },
   {
    "id": "xHQQi8KkZ6Q",
@@ -722,11 +722,11 @@
    "theme": "hiring"
   },
   {
-   "id": "AVimtkj8B4w",
-   "title": "What skills do you need to be a full stack developer? \"Only coding\"",
-   "published": "2026-11-14",
-   "seconds": 20,
-   "theme": "work"
+   "id": "F0Uq54NX8zo",
+   "title": "Full stack interview prep: \"six to seven months\" from zero",
+   "published": "2026-11-13",
+   "seconds": 40,
+   "theme": "hiring"
   },
   {
    "id": "WAbi9GI8Ybk",
