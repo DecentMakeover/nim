@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 155
+   "count": 156
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 127
+   "count": 128
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "jxrxKj-gnQM",
+   "title": "Thrive in corporate: be curious, and make friends, not connections",
+   "published": "2026-12-11",
+   "seconds": 39,
+   "theme": "work"
+  },
   {
    "id": "Q9sg4rEBQZ8",
    "title": "Corporate advice: state your goals clearly, work hard early",
@@ -715,11 +722,11 @@
    "theme": "work"
   },
   {
-   "id": "K1R3_kHkZfA",
-   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
-   "published": "2026-11-14",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "WAbi9GI8Ybk",
+   "title": "Google interview prep, all free: \"I didn't pay for anything\"",
+   "published": "2026-11-13",
+   "seconds": 28,
+   "theme": "money"
   },
   {
    "id": "hSJNzTef688",
