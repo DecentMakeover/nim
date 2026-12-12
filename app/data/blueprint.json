@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 156
+   "count": 157
   },
   {
    "slug": "hiring",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 52
+   "count": 53
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 128
+   "count": 126
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "-yQypAk9oIc",
+   "title": "Worth moving to Bangalore? \"It's only because of my job that I'm here\"",
+   "published": "2026-12-12",
+   "seconds": 13,
+   "theme": "life"
+  },
   {
    "id": "oVnxrGsVOcg",
    "title": "Don't chase early money: \"five lakhs, 20 years later... just one lakh\"",
@@ -356,13 +363,6 @@
    "published": "2026-12-01",
    "seconds": 30,
    "theme": "money"
-  },
-  {
-   "id": "SkiY-Ip7BvE",
-   "title": "From ASP.NET developer to engineering architect: always a side project",
-   "published": "2026-12-01",
-   "seconds": 49,
-   "theme": "work"
   },
   {
    "id": "gE08XV_R9UE",
@@ -687,11 +687,11 @@
    "theme": "ai"
   },
   {
-   "id": "gUsXMVwHoaQ",
-   "title": "EY's ladder, from a data scientist: staff to manager in five to six years",
-   "published": "2026-11-15",
-   "seconds": 26,
-   "theme": "work"
+   "id": "7czBmy4HaRk",
+   "title": "From ECE to data scientist at EY, learning \"only from YouTube\"",
+   "published": "2026-11-14",
+   "seconds": 39,
+   "theme": "money"
   },
   {
    "id": "YVmMsAfhLxk",
