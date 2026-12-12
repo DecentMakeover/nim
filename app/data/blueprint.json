@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 61
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 157
+   "count": 156
   },
   {
    "slug": "hiring",
@@ -23,25 +23,32 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 70
   },
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 53
+   "count": 54
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 126
+   "count": 127
   },
   {
    "slug": "other",
    "name": "More",
-   "count": 1
+   "count": 2
   }
  ],
  "videos": [
+  {
+   "id": "gdaOf2nNouk",
+   "title": "Google engineer: not financially stable at 27? \"Maybe that's a red flag\"",
+   "published": "2026-12-12",
+   "seconds": 17,
+   "theme": "work"
+  },
   {
    "id": "-yQypAk9oIc",
    "title": "Worth moving to Bangalore? \"It's only because of my job that I'm here\"",
@@ -358,11 +365,11 @@
    "theme": "work"
   },
   {
-   "id": "3OnqfNNVE7w",
-   "title": "Where a developer's salary goes: 10-15% rent, around 30% saved",
-   "published": "2026-12-01",
-   "seconds": 30,
-   "theme": "money"
+   "id": "4BvNVETbEXQ",
+   "title": "Dating life as a software engineer? \"Mostly I've had pros only\"",
+   "published": "2026-11-30",
+   "seconds": 20,
+   "theme": "life"
   },
   {
    "id": "gE08XV_R9UE",
@@ -680,11 +687,11 @@
    "theme": "compilations"
   },
   {
-   "id": "o-biDde6DIw",
-   "title": "AI got this tier-three college grad into a startup. Now Claude writes his boilerplate.",
+   "id": "xPDCy7dCQQw",
+   "title": "Four similar offers. Why he picked EY: the brand",
    "published": "2026-11-15",
-   "seconds": 32,
-   "theme": "ai"
+   "seconds": 28,
+   "theme": "other"
   },
   {
    "id": "7czBmy4HaRk",
@@ -3410,13 +3417,6 @@
    "theme": "ai"
   },
   {
-   "id": "Uwkpo5cA6kE",
-   "title": "MBA Career Paths: Paytm Analyst Swarna on Teaching & Accounts Roles",
-   "published": "2026-05-20",
-   "seconds": 29,
-   "theme": "college"
-  },
-  {
    "id": "-NrPtY9egLc",
    "title": "Software Engineer Prakhar Shares His Salary Savings Strategy",
    "published": "2026-05-20",
@@ -3758,13 +3758,6 @@
    "published": "2026-04-29",
    "seconds": 19,
    "theme": "work"
-  },
-  {
-   "id": "Wa-97O9zMIA",
-   "title": "AI's Impact on Jobs: Productivity and Fundamental Knowledge",
-   "published": "2026-04-29",
-   "seconds": 47,
-   "theme": "ai"
   },
   {
    "id": "XD8V0unY2Ag",
