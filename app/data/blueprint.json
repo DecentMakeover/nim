@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 157
+   "count": 156
   },
   {
    "slug": "hiring",
@@ -28,20 +28,27 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 53
+   "count": 52
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 127
+   "count": 128
   },
   {
    "slug": "other",
    "name": "More",
-   "count": 2
+   "count": 1
   }
  ],
  "videos": [
+  {
+   "id": "oVnxrGsVOcg",
+   "title": "Don't chase early money: \"five lakhs, 20 years later... just one lakh\"",
+   "published": "2026-12-12",
+   "seconds": 39,
+   "theme": "money"
+  },
   {
    "id": "8TGqXoOyLns",
    "title": "Alvarez & Marsal consultant: rent or buy? \"I feel buying makes more sense\"",
@@ -358,25 +365,11 @@
    "theme": "work"
   },
   {
-   "id": "EIBqzRPOaFk",
-   "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
-   "published": "2026-12-01",
-   "seconds": 27,
-   "theme": "ai"
-  },
-  {
-   "id": "9P7AwZwx8lw",
-   "title": "First salary at a cement firm: \"fourteen thousand per month\"",
-   "published": "2026-12-01",
-   "seconds": 15,
-   "theme": "money"
-  },
-  {
-   "id": "4BvNVETbEXQ",
-   "title": "Dating life as a software engineer? \"Mostly I've had pros only\"",
+   "id": "gE08XV_R9UE",
+   "title": "ChatGPT or Copilot? A ServiceNow developer's daily AI tools",
    "published": "2026-11-30",
-   "seconds": 20,
-   "theme": "life"
+   "seconds": 14,
+   "theme": "ai"
   },
   {
    "id": "xHQQi8KkZ6Q",
@@ -701,25 +694,25 @@
    "theme": "work"
   },
   {
-   "id": "xPDCy7dCQQw",
-   "title": "Four similar offers. Why he picked EY: the brand",
-   "published": "2026-11-15",
-   "seconds": 28,
-   "theme": "other"
-  },
-  {
-   "id": "7czBmy4HaRk",
-   "title": "From ECE to data scientist at EY, learning \"only from YouTube\"",
-   "published": "2026-11-14",
-   "seconds": 39,
-   "theme": "money"
-  },
-  {
    "id": "YVmMsAfhLxk",
    "title": "Data scientist: Cognizant on campus, a startup instead, then EY",
    "published": "2026-11-14",
    "seconds": 28,
    "theme": "hiring"
+  },
+  {
+   "id": "AVimtkj8B4w",
+   "title": "What skills do you need to be a full stack developer? \"Only coding\"",
+   "published": "2026-11-14",
+   "seconds": 20,
+   "theme": "work"
+  },
+  {
+   "id": "K1R3_kHkZfA",
+   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
+   "published": "2026-11-14",
+   "seconds": 20,
+   "theme": "ai"
   },
   {
    "id": "F0Uq54NX8zo",
