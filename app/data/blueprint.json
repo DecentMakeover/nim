@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 70
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 128
+   "count": 130
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "GmbCcbx1rPM",
+   "title": "Should you learn programming in 2026? \"It will make mistakes\"",
+   "published": "2026-12-13",
+   "seconds": 19,
+   "theme": "work"
+  },
   {
    "id": "Mje8Tzgc9kI",
    "title": "What's it like working at Google? \"The more fun part\" isn't the perks",
@@ -358,18 +365,18 @@
    "theme": "life"
   },
   {
-   "id": "Lr3QlgxFe7U",
-   "title": "Careers after an MBA? \"Teaching field has a more value\"",
-   "published": "2026-12-02",
-   "seconds": 37,
-   "theme": "college"
-  },
-  {
    "id": "Vd-97iyfRS8",
    "title": "80% on EMIs, 50% Saved: Where Does Their Salary Go?",
    "published": "2026-12-02",
    "seconds": 450,
    "theme": "compilations"
+  },
+  {
+   "id": "nuHpHHFkrAA",
+   "title": "\"Think like a manager, not like just a developer\" | Becoming an architect",
+   "published": "2026-12-02",
+   "seconds": 37,
+   "theme": "work"
   },
   {
    "id": "3OnqfNNVE7w",
@@ -687,10 +694,10 @@
    "theme": "hiring"
   },
   {
-   "id": "nYp6cGMjGRQ",
-   "title": "How a Qualcomm hardware intern prepared, from the second year",
+   "id": "pQV4obASkJU",
+   "title": "Rejected in MathWorks' last round, then selected at Qualcomm",
    "published": "2026-11-16",
-   "seconds": 44,
+   "seconds": 25,
    "theme": "hiring"
   },
   {
@@ -3424,13 +3431,6 @@
    "theme": "ai"
   },
   {
-   "id": "JTy8hzOD7oY",
-   "title": "Advice for Aspiring Finance Professionals",
-   "published": "2026-05-22",
-   "seconds": 33,
-   "theme": "work"
-  },
-  {
    "id": "83RDQNqAyCg",
    "title": "Is College Study Relevant for Your Job? A B.Com Hons Perspective",
    "published": "2026-05-21",
@@ -3772,6 +3772,13 @@
    "published": "2026-05-01",
    "seconds": 24,
    "theme": "hiring"
+  },
+  {
+   "id": "qtFmna9OuSA",
+   "title": "Restarting My Career: Balancing Passion and Practicality",
+   "published": "2026-04-30",
+   "seconds": 32,
+   "theme": "work"
   },
   {
    "id": "jpoi5uJ-QVs",
