@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 60
+   "count": 64
   },
   {
    "slug": "money",
@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 66
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 127
+   "count": 128
   },
   {
    "slug": "other",
@@ -42,6 +42,20 @@
   }
  ],
  "videos": [
+  {
+   "id": "48tTvGSG3_M",
+   "title": "Glean engineer on campus placements: pay \"up to two crores, at times\"",
+   "published": "2026-12-13",
+   "seconds": 23,
+   "theme": "money"
+  },
+  {
+   "id": "r4_DvBMXvqU",
+   "title": "Tier-two MBA placements: \"around 17 LPA\" highest, 8-9 LPA average",
+   "published": "2026-12-13",
+   "seconds": 12,
+   "theme": "money"
+  },
   {
    "id": "y-8_fGrFQtg",
    "title": "Who should do a PhD? A staff data scientist with one answers",
@@ -351,18 +365,18 @@
    "theme": "compilations"
   },
   {
-   "id": "D2W5wruy1Bs",
-   "title": "Swiggy and Zomato every month? \"Too much. Probably, like, 10, 10K\"",
-   "published": "2026-12-02",
-   "seconds": 19,
-   "theme": "money"
+   "id": "SkiY-Ip7BvE",
+   "title": "From ASP.NET developer to engineering architect: always a side project",
+   "published": "2026-12-01",
+   "seconds": 49,
+   "theme": "work"
   },
   {
-   "id": "m_uMMYVDuHU",
-   "title": "Architect interview: algorithms, system design and cloud",
-   "published": "2026-12-02",
-   "seconds": 48,
-   "theme": "hiring"
+   "id": "EIBqzRPOaFk",
+   "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
+   "published": "2026-12-01",
+   "seconds": 27,
+   "theme": "ai"
   },
   {
    "id": "9P7AwZwx8lw",
@@ -673,13 +687,6 @@
    "theme": "hiring"
   },
   {
-   "id": "UO37U4RVT-o",
-   "title": "Qualcomm hardware engineer: \"25 to 30\" CTC as a fresher",
-   "published": "2026-11-16",
-   "seconds": 19,
-   "theme": "money"
-  },
-  {
    "id": "WIWiIzhmHrY",
    "title": "What to know before joining EY: work-life balance and two office days",
    "published": "2026-11-15",
@@ -692,6 +699,13 @@
    "published": "2026-11-15",
    "seconds": 551,
    "theme": "compilations"
+  },
+  {
+   "id": "o-biDde6DIw",
+   "title": "AI got this tier-three college grad into a startup. Now Claude writes his boilerplate.",
+   "published": "2026-11-15",
+   "seconds": 32,
+   "theme": "ai"
   },
   {
    "id": "gUsXMVwHoaQ",
@@ -3424,6 +3438,13 @@
    "theme": "work"
   },
   {
+   "id": "h_COk34NPS8",
+   "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
+   "published": "2026-05-20",
+   "seconds": 21,
+   "theme": "ai"
+  },
+  {
    "id": "Uwkpo5cA6kE",
    "title": "MBA Career Paths: Paytm Analyst Swarna on Teaching & Accounts Roles",
    "published": "2026-05-20",
@@ -3772,6 +3793,13 @@
    "published": "2026-04-29",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "Wa-97O9zMIA",
+   "title": "AI's Impact on Jobs: Productivity and Fundamental Knowledge",
+   "published": "2026-04-29",
+   "seconds": 47,
+   "theme": "ai"
   },
   {
    "id": "XD8V0unY2Ag",
