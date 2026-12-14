@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "qSSP087Ti2A",
+   "title": "Asking Bangalore Professionals \"What Does Your Job Pay?\"",
+   "published": "2026-12-14",
+   "seconds": 202,
+   "theme": "compilations"
+  },
   {
    "id": "yarveOQoSH4",
    "title": "Alvarez & Marsal consultant: assets after 12 years of consulting",
