@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 62
   },
   {
    "slug": "money",
@@ -18,12 +18,12 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 70
+   "count": 71
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 131
+   "count": 132
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "yarveOQoSH4",
+   "title": "Alvarez & Marsal consultant: assets after 12 years of consulting",
+   "published": "2026-12-14",
+   "seconds": 30,
+   "theme": "work"
+  },
   {
    "id": "grd2hZKsOq4",
    "title": "Wipro engineer: degree \"around some 10 lakhs\", first salary \"half of it\"",
@@ -358,11 +365,11 @@
    "theme": "college"
   },
   {
-   "id": "5zIZ1W19yes",
-   "title": "AI tools at work? \"Currently we are not using any\"",
-   "published": "2026-12-03",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "Lr3QlgxFe7U",
+   "title": "Careers after an MBA? \"Teaching field has a more value\"",
+   "published": "2026-12-02",
+   "seconds": 37,
+   "theme": "college"
   },
   {
    "id": "Vd-97iyfRS8",
@@ -687,11 +694,11 @@
    "theme": "hiring"
   },
   {
-   "id": "4NcFqKgbbWE",
-   "title": "\"I have three AI agents running\" | AI tools an Amazon SDE intern uses",
+   "id": "EZhKnlMsgdk",
+   "title": "NIT Allahabad to a Qualcomm hardware internship, on campus",
    "published": "2026-11-17",
-   "seconds": 32,
-   "theme": "ai"
+   "seconds": 20,
+   "theme": "hiring"
   },
   {
    "id": "FPuwsO-tDzw",
