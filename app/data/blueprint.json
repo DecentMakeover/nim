@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 159
+   "count": 160
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 66
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "grd2hZKsOq4",
+   "title": "Wipro engineer: degree \"around some 10 lakhs\", first salary \"half of it\"",
+   "published": "2026-12-14",
+   "seconds": 17,
+   "theme": "money"
+  },
   {
    "id": "Vy1YYXgj5WU",
    "title": "Consultant on married life: \"so-called 70-hour, 80-hour weeks\"",
@@ -358,18 +365,18 @@
    "theme": "ai"
   },
   {
-   "id": "Gjy84tQCcRs",
-   "title": "EMIs \"like one-fifth\" of salary, subscriptions ₹1,000 at most",
-   "published": "2026-12-03",
-   "seconds": 27,
-   "theme": "money"
-  },
-  {
    "id": "Vd-97iyfRS8",
    "title": "80% on EMIs, 50% Saved: Where Does Their Salary Go?",
    "published": "2026-12-02",
    "seconds": 450,
    "theme": "compilations"
+  },
+  {
+   "id": "D2W5wruy1Bs",
+   "title": "Swiggy and Zomato every month? \"Too much. Probably, like, 10, 10K\"",
+   "published": "2026-12-02",
+   "seconds": 19,
+   "theme": "money"
   },
   {
    "id": "m_uMMYVDuHU",
@@ -687,10 +694,10 @@
    "theme": "ai"
   },
   {
-   "id": "EZhKnlMsgdk",
-   "title": "NIT Allahabad to a Qualcomm hardware internship, on campus",
-   "published": "2026-11-17",
-   "seconds": 20,
+   "id": "FPuwsO-tDzw",
+   "title": "Qualcomm intern stipend: \"45,000 per month\"",
+   "published": "2026-11-16",
+   "seconds": 15,
    "theme": "hiring"
   },
   {
@@ -3779,6 +3786,13 @@
    "published": "2026-05-01",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "W1OAjQpXRyc",
+   "title": "Switching Jobs vs. Staying in a Company for Career Growth",
+   "published": "2026-05-01",
+   "seconds": 24,
+   "theme": "hiring"
   },
   {
    "id": "qtFmna9OuSA",
