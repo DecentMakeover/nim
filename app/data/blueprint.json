@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 161
+   "count": 162
   },
   {
    "slug": "hiring",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 132
+   "count": 131
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "S3PdipteHJQ",
+   "title": "Chemistry over money, and split expenses by salary, not 50/50",
+   "published": "2026-12-15",
+   "seconds": 24,
+   "theme": "money"
+  },
   {
    "id": "-RFuArKLu1Q",
    "title": "Family offices in India: Premji Invest and Claypond Capital",
@@ -365,10 +372,10 @@
    "theme": "life"
   },
   {
-   "id": "628Vk6tW828",
-   "title": "School to MBA: \"roughly ten lakhs\", and \"ROI is pretty good\"",
-   "published": "2026-12-04",
-   "seconds": 37,
+   "id": "Gjy84tQCcRs",
+   "title": "EMIs \"like one-fifth\" of salary, subscriptions ₹1,000 at most",
+   "published": "2026-12-03",
+   "seconds": 27,
    "theme": "money"
   },
   {
@@ -694,10 +701,10 @@
    "theme": "hiring"
   },
   {
-   "id": "BEPY7GbcTaQ",
-   "title": "\"LeetCode contest helped me a lot\" | DSA prep from an Amazon intern",
+   "id": "JITfhUmeucQ",
+   "title": "Lost the hackathon, still got an Amazon SDE internship",
    "published": "2026-11-17",
-   "seconds": 39,
+   "seconds": 44,
    "theme": "hiring"
   },
   {
@@ -3779,13 +3786,6 @@
    "published": "2026-05-05",
    "seconds": 19,
    "theme": "ai"
-  },
-  {
-   "id": "aXTRgh39hzY",
-   "title": "Career Options for Growth Marketers",
-   "published": "2026-05-05",
-   "seconds": 21,
-   "theme": "work"
   },
   {
    "id": "1zNxES6Pk6k",
