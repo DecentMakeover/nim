@@ -13,7 +13,7 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 161
+   "count": 160
   },
   {
    "slug": "hiring",
@@ -28,7 +28,7 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 54
+   "count": 55
   },
   {
    "slug": "work",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "r0e4mNYZU1M",
+   "title": "Is Bangalore still worth moving to for tech? A Google engineer says yes",
+   "published": "2026-12-15",
+   "seconds": 21,
+   "theme": "life"
+  },
   {
    "id": "omwSaJ1Pqw4",
    "title": "\"Don't be ashamed of getting embarrassed\" - corporate advice",
@@ -365,10 +372,10 @@
    "theme": "money"
   },
   {
-   "id": "BoyWHzH2KbM",
-   "title": "Consulting without an MBA: \"good aptitude skills and good communication\"",
-   "published": "2026-12-04",
-   "seconds": 30,
+   "id": "d32A1m-Ld4s",
+   "title": "Does your college tier matter at work? \"Still, I think it does\"",
+   "published": "2026-12-03",
+   "seconds": 32,
    "theme": "college"
   },
   {
@@ -694,10 +701,10 @@
    "theme": "work"
   },
   {
-   "id": "Vbc2VPo4TRA",
-   "title": "Uber, Zomato, Amazon came for placements, but not Google",
+   "id": "cmcSN5_SlXo",
+   "title": "Amazon SDE internship rounds: OA, DSA and a dry run",
    "published": "2026-11-18",
-   "seconds": 27,
+   "seconds": 43,
    "theme": "hiring"
   },
   {
@@ -3219,13 +3226,6 @@
    "published": "2026-06-13",
    "seconds": 14,
    "theme": "life"
-  },
-  {
-   "id": "kUcDb-82JQI",
-   "title": "Industrial Engineer's Rs 10k Monthly Food Delivery Bill",
-   "published": "2026-06-13",
-   "seconds": 9,
-   "theme": "money"
   },
   {
    "id": "O0PEDsDzzh0",
