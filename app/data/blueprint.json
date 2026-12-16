@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 162
+   "count": 161
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 70
+   "count": 71
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 132
+   "count": 133
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "3vHp2Xd7aoc",
+   "title": "How to get into Google: \"All I did was a lot of LeetCode\"",
+   "published": "2026-12-16",
+   "seconds": 22,
+   "theme": "work"
+  },
   {
    "id": "ZDC8YTr2Al8",
    "title": "Andhra college placements: top package \"some around 10 LPA to 15 LPA\"",
@@ -365,11 +372,11 @@
    "theme": "money"
   },
   {
-   "id": "d6CxTCB2Gcg",
-   "title": "Corporate life: a nine-to-five, but \"you kind of get lost in it\"",
-   "published": "2026-12-05",
-   "seconds": 24,
-   "theme": "work"
+   "id": "BoyWHzH2KbM",
+   "title": "Consulting without an MBA: \"good aptitude skills and good communication\"",
+   "published": "2026-12-04",
+   "seconds": 30,
+   "theme": "college"
   },
   {
    "id": "2Oqks3Q7PHY",
@@ -1044,13 +1051,6 @@
    "theme": "ai"
   },
   {
-   "id": "YXXmFNIzww0",
-   "title": "Amazon culture, from an SDE 1: \"it's chill\" and \"a lot of learning\"",
-   "published": "2026-11-07",
-   "seconds": 28,
-   "theme": "money"
-  },
-  {
    "id": "lPi8flQAnpA",
    "title": "Rent in Bangalore: ₹8K Rooms and a ₹1.2L Shared Flat",
    "published": "2026-11-06",
@@ -1723,11 +1723,11 @@
    "theme": "hiring"
   },
   {
-   "id": "lpz_D6ZCBPY",
-   "title": "BCG researcher on AI: \"It's you who are losing out\"",
+   "id": "-xH33sCKzmo",
+   "title": "Apply to at least 100 jobs: a BCG apprentice's advice for freshers",
    "published": "2026-10-13",
-   "seconds": 48,
-   "theme": "ai"
+   "seconds": 52,
+   "theme": "hiring"
   },
   {
    "id": "U77XLJwi4aw",
@@ -3757,6 +3757,13 @@
    "title": "Corporate to Patisserie: Why I Switched to Baking",
    "published": "2026-05-07",
    "seconds": 19,
+   "theme": "work"
+  },
+  {
+   "id": "RXU1gm9Bc6k",
+   "title": "Patisserie Business in Bangalore: Competition & Creativity",
+   "published": "2026-05-07",
+   "seconds": 38,
    "theme": "work"
   },
   {
