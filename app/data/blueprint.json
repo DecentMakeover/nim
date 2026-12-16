@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 161
+   "count": 163
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 133
+   "count": 134
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "3OaDgW-PJQs",
+   "title": "What is a family office? \"It doesn't have any external money\"",
+   "published": "2026-12-16",
+   "seconds": 36,
+   "theme": "money"
+  },
   {
    "id": "3vHp2Xd7aoc",
    "title": "How to get into Google: \"All I did was a lot of LeetCode\"",
@@ -365,10 +372,10 @@
    "theme": "compilations"
   },
   {
-   "id": "3cBT7nMpbCc",
-   "title": "Zero spent on Swiggy and Zomato: \"We'll prepare food at home\"",
-   "published": "2026-12-05",
-   "seconds": 18,
+   "id": "gaHSgPIEgG4",
+   "title": "Saving 25-30% \"just in case\" there's a recession | A developer's plan",
+   "published": "2026-12-04",
+   "seconds": 42,
    "theme": "money"
   },
   {
@@ -1044,18 +1051,18 @@
    "theme": "ai"
   },
   {
-   "id": "TOpp3-Vclac",
-   "title": "How AI changed the day job of an Amazon developer",
-   "published": "2026-11-07",
-   "seconds": 33,
-   "theme": "ai"
-  },
-  {
    "id": "lPi8flQAnpA",
    "title": "Rent in Bangalore: ₹8K Rooms and a ₹1.2L Shared Flat",
    "published": "2026-11-06",
    "seconds": 243,
    "theme": "compilations"
+  },
+  {
+   "id": "UBmsZzjqKNw",
+   "title": "The 9-month course she paid about 5,000 for",
+   "published": "2026-11-06",
+   "seconds": 33,
+   "theme": "money"
   },
   {
    "id": "PATtjDtcAYk",
@@ -1716,11 +1723,11 @@
    "theme": "college"
   },
   {
-   "id": "EbCSqRJSWk4",
-   "title": "Impulsive spender vs the 50/30/20 rule, 8 months into a first job",
+   "id": "lpz_D6ZCBPY",
+   "title": "BCG researcher on AI: \"It's you who are losing out\"",
    "published": "2026-10-13",
-   "seconds": 44,
-   "theme": "hiring"
+   "seconds": 48,
+   "theme": "ai"
   },
   {
    "id": "-xH33sCKzmo",
@@ -3211,6 +3218,13 @@
    "title": "HSBC Data Scientist: The Reality of Working with Banking Tech",
    "published": "2026-06-14",
    "seconds": 27,
+   "theme": "work"
+  },
+  {
+   "id": "VwZ_HGjLilE",
+   "title": "Data Scientist at HSBC: How to Get Started",
+   "published": "2026-06-14",
+   "seconds": 24,
    "theme": "work"
   },
   {
