@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 164
+   "count": 166
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 64
   },
   {
    "slug": "college",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 136
+   "count": 137
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "N22AOwoONzk",
+   "title": "Best area to live in Bangalore? Indiranagar and HSR, for walkability",
+   "published": "2026-12-17",
+   "seconds": 13,
+   "theme": "work"
+  },
   {
    "id": "xK2j4C-UPqo",
    "title": "Best coffee shop in Bangalore? \"I wanna gatekeep this, but...\"",
@@ -365,18 +372,18 @@
    "theme": "money"
   },
   {
-   "id": "X5yv_j4CvyM",
-   "title": "Is a master's worth it today? \"Work ex is obviously better\"",
-   "published": "2026-12-06",
-   "seconds": 26,
-   "theme": "college"
-  },
-  {
    "id": "rpJaljB3p3E",
    "title": "Is Bangalore Worth the Move? Jobs, Rent and Real Life",
    "published": "2026-12-05",
    "seconds": 512,
    "theme": "compilations"
+  },
+  {
+   "id": "3cBT7nMpbCc",
+   "title": "Zero spent on Swiggy and Zomato: \"We'll prepare food at home\"",
+   "published": "2026-12-05",
+   "seconds": 18,
+   "theme": "money"
   },
   {
    "id": "d6CxTCB2Gcg",
@@ -1051,11 +1058,11 @@
    "theme": "money"
   },
   {
-   "id": "DwqqHSSAYas",
-   "title": "Amazon SDE intern rounds: two rounds, four LeetCode mediums",
-   "published": "2026-11-08",
-   "seconds": 30,
-   "theme": "hiring"
+   "id": "YXXmFNIzww0",
+   "title": "Amazon culture, from an SDE 1: \"it's chill\" and \"a lot of learning\"",
+   "published": "2026-11-07",
+   "seconds": 28,
+   "theme": "money"
   },
   {
    "id": "R_GQNpmsbIY",
@@ -1723,11 +1730,11 @@
    "theme": "college"
   },
   {
-   "id": "vqQNwXQ-p5E",
-   "title": "How she got into BCG: about 100 selected from all over India",
+   "id": "HRupLliW6ic",
+   "title": "A gold medalist's study routine: \"I used to party\"",
    "published": "2026-10-14",
-   "seconds": 25,
-   "theme": "hiring"
+   "seconds": 51,
+   "theme": "college"
   },
   {
    "id": "FaoBKWJ0aCY",
