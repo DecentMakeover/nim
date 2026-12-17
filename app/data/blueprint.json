@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 11
+   "count": 12
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "ksiL2haHOJs",
+   "title": "Asking Bangalore Techies \"How Do You Prepare for Interviews?\"",
+   "published": "2026-12-17",
+   "seconds": 224,
+   "theme": "compilations"
+  },
   {
    "id": "PIPFIPWjUvk",
    "title": "Becoming a family office analyst: CA, MBA, banking, VC, a startup",
