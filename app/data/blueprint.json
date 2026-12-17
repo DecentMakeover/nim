@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 56
+   "count": 55
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 134
+   "count": 136
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "xK2j4C-UPqo",
+   "title": "Best coffee shop in Bangalore? \"I wanna gatekeep this, but...\"",
+   "published": "2026-12-17",
+   "seconds": 18,
+   "theme": "work"
+  },
   {
    "id": "iN2RgIv7nCQ",
    "title": "Saks Global manager: 6 LPA at the start, \"close to 15 to 20 now\"",
@@ -365,18 +372,18 @@
    "theme": "college"
   },
   {
-   "id": "d6TWJgGO-uE",
-   "title": "\"Unlimited leaves\" at a startup, and \"maybe 15 to 20\" taken",
-   "published": "2026-12-05",
-   "seconds": 16,
-   "theme": "life"
-  },
-  {
    "id": "rpJaljB3p3E",
    "title": "Is Bangalore Worth the Move? Jobs, Rent and Real Life",
    "published": "2026-12-05",
    "seconds": 512,
    "theme": "compilations"
+  },
+  {
+   "id": "d6CxTCB2Gcg",
+   "title": "Corporate life: a nine-to-five, but \"you kind of get lost in it\"",
+   "published": "2026-12-05",
+   "seconds": 24,
+   "theme": "work"
   },
   {
    "id": "a2thrvbUN-s",
@@ -1051,10 +1058,10 @@
    "theme": "hiring"
   },
   {
-   "id": "CHIsvOMLtr4",
-   "title": "Amazon SDE internship: LeetCode two hours a day for two months",
-   "published": "2026-11-08",
-   "seconds": 36,
+   "id": "R_GQNpmsbIY",
+   "title": "Amazon SDE on FAANG interview prep: start with a list, then company questions",
+   "published": "2026-11-07",
+   "seconds": 37,
    "theme": "hiring"
   },
   {
@@ -1723,10 +1730,10 @@
    "theme": "hiring"
   },
   {
-   "id": "HRupLliW6ic",
-   "title": "A gold medalist's study routine: \"I used to party\"",
-   "published": "2026-10-14",
-   "seconds": 51,
+   "id": "FaoBKWJ0aCY",
+   "title": "First benchers vs back benchers: \"not a first rank Raju\"",
+   "published": "2026-10-13",
+   "seconds": 40,
    "theme": "college"
   },
   {
