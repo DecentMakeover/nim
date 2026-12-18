@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 166
+   "count": 168
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 70
+   "count": 69
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "i7szU7Vey_E",
+   "title": "Wipro engineer's PG in Bangalore: \"around 10 to 12K per month\", two sharing",
+   "published": "2026-12-18",
+   "seconds": 15,
+   "theme": "money"
+  },
   {
    "id": "mghMsbRTQEE",
    "title": "Family office analyst's hours: \"40 to 50 hours a week\", but \"I never stop\"",
@@ -372,11 +379,11 @@
    "theme": "other"
   },
   {
-   "id": "hK0BGmPUcp8",
-   "title": "Goldman Sachs: BCom \"not particularly relevant\", CFA \"very useful\"",
+   "id": "TXhxIVVQmP0",
+   "title": "Saks Global manager: \"a whopping 80% of my salary goes into my EMIs\"",
    "published": "2026-12-07",
-   "seconds": 21,
-   "theme": "college"
+   "seconds": 13,
+   "theme": "money"
   },
   {
    "id": "Rcy79YGlt38",
@@ -1065,6 +1072,13 @@
    "theme": "compilations"
   },
   {
+   "id": "ejaxGsG_PSE",
+   "title": "Into Amazon after about 100 LeetCode questions",
+   "published": "2026-11-08",
+   "seconds": 19,
+   "theme": "hiring"
+  },
+  {
    "id": "CqpR3ch-v1c",
    "title": "Amazon SDE intern pay: \"around 13 LPA\" if you extrapolate to a year",
    "published": "2026-11-08",
@@ -1730,11 +1744,11 @@
    "theme": "life"
   },
   {
-   "id": "346tW6mde-E",
-   "title": "Is an MBA worth it for a finance operations role? An analyst answers",
+   "id": "Oolc8Uz7R5o",
+   "title": "Campus placement to Morgan Stanley: aptitude, technical, HR",
    "published": "2026-10-15",
-   "seconds": 35,
-   "theme": "college"
+   "seconds": 42,
+   "theme": "hiring"
   },
   {
    "id": "dAvk6P0PU9k",
@@ -3249,6 +3263,13 @@
    "theme": "hiring"
   },
   {
+   "id": "L1KlKgUEydM",
+   "title": "Data Scientist: Christ University Masters - Strict Rules & Attendance",
+   "published": "2026-06-18",
+   "seconds": 30,
+   "theme": "college"
+  },
+  {
    "id": "ghxd0eJiThc",
    "title": "HSBC Data Scientist: AI for Banking Automation",
    "published": "2026-06-15",
@@ -3765,6 +3786,13 @@
    "published": "2026-05-12",
    "seconds": 25,
    "theme": "money"
+  },
+  {
+   "id": "mMURNgWkhuA",
+   "title": "Manual Work Over AI, Except for Recipes",
+   "published": "2026-05-12",
+   "seconds": 34,
+   "theme": "ai"
   },
   {
    "id": "yqv-watrmy0",
