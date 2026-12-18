@@ -13,17 +13,17 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 164
+   "count": 166
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 64
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 70
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "mghMsbRTQEE",
+   "title": "Family office analyst's hours: \"40 to 50 hours a week\", but \"I never stop\"",
+   "published": "2026-12-18",
+   "seconds": 38,
+   "theme": "life"
+  },
   {
    "id": "hTjrfMmkYlc",
    "title": "Wipro engineer on retiring by 35: \"somewhere around one crore\"",
@@ -372,11 +379,11 @@
    "theme": "college"
   },
   {
-   "id": "vXTA5RI5p70",
-   "title": "Goldman Sachs finance pro: learn the basics, then get experience",
+   "id": "Rcy79YGlt38",
+   "title": "How AI helps an IT support engineer: Copilot for troubleshooting",
    "published": "2026-12-07",
-   "seconds": 22,
-   "theme": "life"
+   "seconds": 20,
+   "theme": "ai"
   },
   {
    "id": "657prdSRHzw",
@@ -1058,11 +1065,11 @@
    "theme": "compilations"
   },
   {
-   "id": "gSpQOEXBjow",
-   "title": "\"You don't really need an MBA\" to be a good problem solver",
-   "published": "2026-11-09",
-   "seconds": 39,
-   "theme": "college"
+   "id": "CqpR3ch-v1c",
+   "title": "Amazon SDE intern pay: \"around 13 LPA\" if you extrapolate to a year",
+   "published": "2026-11-08",
+   "seconds": 32,
+   "theme": "money"
   },
   {
    "id": "DwqqHSSAYas",
@@ -1730,11 +1737,11 @@
    "theme": "college"
   },
   {
-   "id": "Oolc8Uz7R5o",
-   "title": "Campus placement to Morgan Stanley: aptitude, technical, HR",
+   "id": "dAvk6P0PU9k",
+   "title": "Why this Morgan Stanley analyst doesn't invest in stocks",
    "published": "2026-10-15",
-   "seconds": 42,
-   "theme": "hiring"
+   "seconds": 22,
+   "theme": "money"
   },
   {
    "id": "l9yCXAXGnzU",
@@ -3758,13 +3765,6 @@
    "published": "2026-05-12",
    "seconds": 25,
    "theme": "money"
-  },
-  {
-   "id": "mMURNgWkhuA",
-   "title": "Manual Work Over AI, Except for Recipes",
-   "published": "2026-05-12",
-   "seconds": 34,
-   "theme": "ai"
   },
   {
    "id": "yqv-watrmy0",
