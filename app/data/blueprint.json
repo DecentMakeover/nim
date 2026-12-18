@@ -23,17 +23,17 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 72
+   "count": 71
   },
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 57
+   "count": 58
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 136
+   "count": 137
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "hTjrfMmkYlc",
+   "title": "Wipro engineer on retiring by 35: \"somewhere around one crore\"",
+   "published": "2026-12-18",
+   "seconds": 17,
+   "theme": "money"
+  },
   {
    "id": "OEN8TH2NBEI",
    "title": "Why leave IT? \"I was not that much confident to keep... 10 or 15 years\"",
@@ -372,11 +379,11 @@
    "theme": "life"
   },
   {
-   "id": "TXhxIVVQmP0",
-   "title": "Saks Global manager: \"a whopping 80% of my salary goes into my EMIs\"",
-   "published": "2026-12-07",
-   "seconds": 13,
-   "theme": "money"
+   "id": "657prdSRHzw",
+   "title": "Google engineer on splitting 50/50: \"It completely depends\" on who earns",
+   "published": "2026-12-06",
+   "seconds": 29,
+   "theme": "work"
   },
   {
    "id": "Wyc0bshjqGc",
@@ -1058,10 +1065,10 @@
    "theme": "college"
   },
   {
-   "id": "8O7vUi9ENE0",
-   "title": "Google interview prep: you're \"measured on how Googly you are\"",
-   "published": "2026-11-09",
-   "seconds": 44,
+   "id": "DwqqHSSAYas",
+   "title": "Amazon SDE intern rounds: two rounds, four LeetCode mediums",
+   "published": "2026-11-08",
+   "seconds": 30,
    "theme": "hiring"
   },
   {
@@ -1730,10 +1737,10 @@
    "theme": "hiring"
   },
   {
-   "id": "dAvk6P0PU9k",
-   "title": "Why this Morgan Stanley analyst doesn't invest in stocks",
+   "id": "l9yCXAXGnzU",
+   "title": "50% hike or a promotion? A Morgan Stanley analyst chooses",
    "published": "2026-10-15",
-   "seconds": 22,
+   "seconds": 26,
    "theme": "money"
   },
   {
@@ -3235,13 +3242,6 @@
    "theme": "hiring"
   },
   {
-   "id": "L1KlKgUEydM",
-   "title": "Data Scientist: Christ University Masters - Strict Rules & Attendance",
-   "published": "2026-06-18",
-   "seconds": 30,
-   "theme": "college"
-  },
-  {
    "id": "ghxd0eJiThc",
    "title": "HSBC Data Scientist: AI for Banking Automation",
    "published": "2026-06-15",
@@ -3765,6 +3765,13 @@
    "published": "2026-05-12",
    "seconds": 34,
    "theme": "ai"
+  },
+  {
+   "id": "yqv-watrmy0",
+   "title": "My Parents Wanted Me To Be A Banker",
+   "published": "2026-05-11",
+   "seconds": 14,
+   "theme": "life"
   },
   {
    "id": "tjfusuFvLxM",
