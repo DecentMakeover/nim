@@ -18,7 +18,7 @@
   {
    "slug": "culture",
    "name": "Culture, Philosophy & Ethics",
-   "count": 8
+   "count": 9
   }
  ],
  "start_here": [
@@ -29,6 +29,17 @@
   "fuVeqmYUonk"
  ],
  "episodes": [
+  {
+   "id": "1KJvNqfGzAc",
+   "title": "Why Did Britain Build Hill Stations?",
+   "guest": "Arup K. Chatterjee",
+   "detail": "O.P. Jindal Global University (Part 2)",
+   "published": "2026-12-19",
+   "minutes": 59,
+   "topics": [
+    "culture"
+   ]
+  },
   {
    "id": "J3yl5F5_lnE",
    "title": "Why Do Indians Pay Too Much for Gold?",
