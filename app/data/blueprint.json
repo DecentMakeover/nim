@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 12
+   "count": 13
   },
   {
    "slug": "ai",
@@ -13,17 +13,17 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 166
+   "count": 165
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 70
+   "count": 71
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 136
+   "count": 138
   },
   {
    "slug": "other",
@@ -42,6 +42,20 @@
   }
  ],
  "videos": [
+  {
+   "id": "qtklvCNeDw4",
+   "title": "Wipro engineer: leaving in two months, \"retire myself\" in three years",
+   "published": "2026-12-20",
+   "seconds": 27,
+   "theme": "work"
+  },
+  {
+   "id": "fp2Q0MbG3Ks",
+   "title": "Asking Bangalore Grads \"What's the Placement Package at Your College?\"",
+   "published": "2026-12-20",
+   "seconds": 230,
+   "theme": "compilations"
+  },
   {
    "id": "LEQqM4AtWh0",
    "title": "Family office analyst's rent: 90,000 for a 3BHK villa",
@@ -372,10 +386,10 @@
    "theme": "work"
   },
   {
-   "id": "Zi70q-qUzU0",
-   "title": "Google engineer on money vs chemistry: \"Chemistry is way more important\"",
+   "id": "Ko6ZNuDyFpg",
+   "title": "Walmart staff data scientist: data science pay \"might be\" 40 lakhs to 1 crore",
    "published": "2026-12-09",
-   "seconds": 23,
+   "seconds": 17,
    "theme": "money"
   },
   {
@@ -1058,11 +1072,11 @@
    "theme": "work"
   },
   {
-   "id": "ZwxYaR-7FmU",
-   "title": "Bangalore traffic, from a new Amazon intern: 4 minutes becomes an hour",
-   "published": "2026-11-11",
-   "seconds": 19,
-   "theme": "hiring"
+   "id": "F5g5lWriJsQ",
+   "title": "Maths and computing at IIT Patna: quant, software or data science roles",
+   "published": "2026-11-10",
+   "seconds": 26,
+   "theme": "college"
   },
   {
    "id": "l8hFYLVGOAQ",
@@ -3214,13 +3228,6 @@
    "theme": "hiring"
   },
   {
-   "id": "p2KwuyqyII8",
-   "title": "Wells Fargo Engineer: College Placements & 18 LPA Average Salary",
-   "published": "2026-07-05",
-   "seconds": 42,
-   "theme": "money"
-  },
-  {
    "id": "wAQg66oWEeI",
    "title": "Software Engineer at Wells Fargo: Leaves in Office",
    "published": "2026-07-05",
@@ -3765,6 +3772,13 @@
    "published": "2026-05-13",
    "seconds": 20,
    "theme": "money"
+  },
+  {
+   "id": "KcwU0WI-1lc",
+   "title": "Key Skills for Managers: Listening & Guiding Team Success",
+   "published": "2026-05-13",
+   "seconds": 21,
+   "theme": "work"
   },
   {
    "id": "2SMbqCP6Ujs",
