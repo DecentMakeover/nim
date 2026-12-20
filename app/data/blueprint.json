@@ -18,12 +18,12 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 70
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 138
+   "count": 137
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "h9AkljNQ7vM",
+   "title": "Wipro engineer on job hunting now: \"at least 20 to 30 applications\" a day",
+   "published": "2026-12-20",
+   "seconds": 40,
+   "theme": "hiring"
+  },
   {
    "id": "qqIVSNyo2Hg",
    "title": "Wants a BMW, drives a Dzire: a consultant on cars in Bangalore",
@@ -372,18 +379,18 @@
    "theme": "money"
   },
   {
-   "id": "IbP3WURWZOQ",
-   "title": "Is a BCom enough? \"Just B.Com is not recommendable\"",
-   "published": "2026-12-08",
-   "seconds": 46,
-   "theme": "college"
-  },
-  {
    "id": "xhnmYftDJkI",
    "title": "From ₹2 Lakh to ₹1 Crore: Was Their Education Worth It?",
    "published": "2026-12-08",
    "seconds": 658,
    "theme": "compilations"
+  },
+  {
+   "id": "ijvItdiAPjo",
+   "title": "Google engineer on savings by 30: \"25, I think, like, crore\"",
+   "published": "2026-12-08",
+   "seconds": 18,
+   "theme": "money"
   },
   {
    "id": "aBpLpPndlps",
@@ -1065,10 +1072,10 @@
    "theme": "ai"
   },
   {
-   "id": "F5g5lWriJsQ",
-   "title": "Maths and computing at IIT Patna: quant, software or data science roles",
+   "id": "wdZP7V-FwYI",
+   "title": "Engineer plus MBA is common in product strategy, but not \"the magic combination\"",
    "published": "2026-11-10",
-   "seconds": 26,
+   "seconds": 25,
    "theme": "college"
   },
   {
@@ -3102,13 +3109,6 @@
    "theme": "money"
   },
   {
-   "id": "JkgLA7U77nc",
-   "title": "How to get a high package as a Software Engineer (IIT BHU)",
-   "published": "2026-07-25",
-   "seconds": 29,
-   "theme": "money"
-  },
-  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3765,13 +3765,6 @@
    "published": "2026-05-13",
    "seconds": 20,
    "theme": "money"
-  },
-  {
-   "id": "KcwU0WI-1lc",
-   "title": "Key Skills for Managers: Listening & Guiding Team Success",
-   "published": "2026-05-13",
-   "seconds": 21,
-   "theme": "work"
   },
   {
    "id": "2SMbqCP6Ujs",
