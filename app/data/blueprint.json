@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 72
+   "count": 71
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 136
+   "count": 138
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "rIBRJMzklFw",
+   "title": "Business risk: \"Government can change the export policies anytime\"",
+   "published": "2026-12-21",
+   "seconds": 27,
+   "theme": "work"
+  },
   {
    "id": "A0efYCk1_MU",
    "title": "Rent or buy? A family office analyst: rent until you are settled down",
@@ -379,11 +386,11 @@
    "theme": "money"
   },
   {
-   "id": "bBJnbZQoMD8",
-   "title": "Education cost: cheap school in a small town, 4-5 lakhs for college",
-   "published": "2026-12-10",
-   "seconds": 19,
-   "theme": "money"
+   "id": "Wv0FWtQWwnU",
+   "title": "What does a portfolio surveillance job at Goldman Sachs involve?",
+   "published": "2026-12-09",
+   "seconds": 30,
+   "theme": "work"
   },
   {
    "id": "Ko6ZNuDyFpg",
@@ -1058,10 +1065,10 @@
    "theme": "college"
   },
   {
-   "id": "VkShjKzP1K0",
-   "title": "Learning Apache Camel? \"If you know Java,\" you are already 80% there",
-   "published": "2026-11-12",
-   "seconds": 31,
+   "id": "ennUN6ROUqE",
+   "title": "IIT Patna placements, as he heard them: LinkedIn \"1 crore 20\"",
+   "published": "2026-11-11",
+   "seconds": 28,
    "theme": "money"
   },
   {
@@ -3123,6 +3130,13 @@
    "theme": "college"
   },
   {
+   "id": "2K_qRt06pvk",
+   "title": "IIT BHU Engineer Reveals Education Cost | FIITJEE & College Fees",
+   "published": "2026-07-25",
+   "seconds": 38,
+   "theme": "money"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3436,13 +3450,6 @@
    "published": "2026-06-04",
    "seconds": 15,
    "theme": "ai"
-  },
-  {
-   "id": "3ni43zMYgks",
-   "title": "Accenture Manager: Can You Join Consulting Without an MBA?",
-   "published": "2026-06-04",
-   "seconds": 30,
-   "theme": "college"
   },
   {
    "id": "0_Rdm8U1QXE",
