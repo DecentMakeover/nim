@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 165
+   "count": 167
   },
   {
    "slug": "hiring",
@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 72
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 138
+   "count": 136
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "A0efYCk1_MU",
+   "title": "Rent or buy? A family office analyst: rent until you are settled down",
+   "published": "2026-12-21",
+   "seconds": 25,
+   "theme": "money"
+  },
   {
    "id": "qtklvCNeDw4",
    "title": "Wipro engineer: leaving in two months, \"retire myself\" in three years",
@@ -377,13 +384,6 @@
    "published": "2026-12-10",
    "seconds": 19,
    "theme": "money"
-  },
-  {
-   "id": "cDkbshebWjw",
-   "title": "Hotel management isn't just for chefs: the careers it opens",
-   "published": "2026-12-09",
-   "seconds": 23,
-   "theme": "work"
   },
   {
    "id": "Ko6ZNuDyFpg",
@@ -1065,11 +1065,11 @@
    "theme": "money"
   },
   {
-   "id": "dwV4x8w97Dg",
-   "title": "Apache Camel developers are rare: \"whatever I demanded, they gave me\"",
+   "id": "oUbkQD0BE_E",
+   "title": "Amazon HR round: how would his LLM backdoor-attack project work at Amazon?",
    "published": "2026-11-11",
-   "seconds": 40,
-   "theme": "work"
+   "seconds": 24,
+   "theme": "ai"
   },
   {
    "id": "F5g5lWriJsQ",
@@ -3116,6 +3116,13 @@
    "theme": "money"
   },
   {
+   "id": "rX_dShBNb6M",
+   "title": "Software Engineer (IIT BHU): Tier 1 vs Tier 3 Colleges in the Workplace",
+   "published": "2026-07-25",
+   "seconds": 29,
+   "theme": "college"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3226,6 +3233,13 @@
    "published": "2026-07-05",
    "seconds": 40,
    "theme": "hiring"
+  },
+  {
+   "id": "p2KwuyqyII8",
+   "title": "Wells Fargo Engineer: College Placements & 18 LPA Average Salary",
+   "published": "2026-07-05",
+   "seconds": 42,
+   "theme": "money"
   },
   {
    "id": "wAQg66oWEeI",
