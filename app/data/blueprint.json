@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 167
+   "count": 169
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 68
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 71
+   "count": 72
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 138
+   "count": 140
   },
   {
    "slug": "other",
@@ -42,6 +42,20 @@
   }
  ],
  "videos": [
+  {
+   "id": "MKnRxPbJWQ0",
+   "title": "Starting a business? Know \"each and every bit\" of your machinery",
+   "published": "2026-12-22",
+   "seconds": 20,
+   "theme": "work"
+  },
+  {
+   "id": "0bJl197VBb4",
+   "title": "Should IITians do an M.Tech at IIT? \"Definitely IIT is a great opportunity\"",
+   "published": "2026-12-22",
+   "seconds": 21,
+   "theme": "college"
+  },
   {
    "id": "rIBRJMzklFw",
    "title": "Business risk: \"Government can change the export policies anytime\"",
@@ -372,17 +386,17 @@
    "theme": "money"
   },
   {
-   "id": "hWxAuehhvjo",
-   "title": "ChatGPT, Claude or Gemini? A Google engineer picks Gemini, and why",
-   "published": "2026-12-10",
-   "seconds": 19,
-   "theme": "ai"
+   "id": "cDkbshebWjw",
+   "title": "Hotel management isn't just for chefs: the careers it opens",
+   "published": "2026-12-09",
+   "seconds": 23,
+   "theme": "work"
   },
   {
-   "id": "fKgH6Z_Iu2k",
-   "title": "Swiggy, Zomato spend: \"like five hundred a day\", then a cook",
-   "published": "2026-12-10",
-   "seconds": 15,
+   "id": "Zi70q-qUzU0",
+   "title": "Google engineer on money vs chemistry: \"Chemistry is way more important\"",
+   "published": "2026-12-09",
+   "seconds": 23,
    "theme": "money"
   },
   {
@@ -1051,18 +1065,18 @@
    "theme": "compilations"
   },
   {
-   "id": "XfTBruNr5lU",
-   "title": "Google remembers the questions from your earlier attempts",
-   "published": "2026-11-12",
-   "seconds": 36,
+   "id": "dwV4x8w97Dg",
+   "title": "Apache Camel developers are rare: \"whatever I demanded, they gave me\"",
+   "published": "2026-11-11",
+   "seconds": 40,
    "theme": "work"
   },
   {
-   "id": "hcu6gOIeoO0",
-   "title": "From a tier-three college to senior software engineer at Google",
-   "published": "2026-11-12",
-   "seconds": 22,
-   "theme": "college"
+   "id": "ZwxYaR-7FmU",
+   "title": "Bangalore traffic, from a new Amazon intern: 4 minutes becomes an hour",
+   "published": "2026-11-11",
+   "seconds": 19,
+   "theme": "hiring"
   },
   {
    "id": "ennUN6ROUqE",
@@ -3137,6 +3151,20 @@
    "theme": "money"
   },
   {
+   "id": "JkgLA7U77nc",
+   "title": "How to get a high package as a Software Engineer (IIT BHU)",
+   "published": "2026-07-25",
+   "seconds": 29,
+   "theme": "money"
+  },
+  {
+   "id": "zp7G6lwcaWo",
+   "title": "IIT BHU Software Engineer: Academic Roadmap for a High Package",
+   "published": "2026-07-25",
+   "seconds": 56,
+   "theme": "money"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3450,6 +3478,13 @@
    "published": "2026-06-04",
    "seconds": 15,
    "theme": "ai"
+  },
+  {
+   "id": "3ni43zMYgks",
+   "title": "Accenture Manager: Can You Join Consulting Without an MBA?",
+   "published": "2026-06-04",
+   "seconds": 30,
+   "theme": "college"
   },
   {
    "id": "0_Rdm8U1QXE",
