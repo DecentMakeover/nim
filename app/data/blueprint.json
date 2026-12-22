@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 173
+   "count": 175
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 65
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "YJy-4Eswiko",
+   "title": "Glean engineer's rent: \"seventy-four K\" split, his share \"twenty-five K\"",
+   "published": "2026-12-22",
+   "seconds": 19,
+   "theme": "money"
+  },
   {
    "id": "fy5Lprwpd3o",
    "title": "Glean engineer on yearly tax: \"probably between ten to fifteen lakhs\"",
@@ -365,11 +372,11 @@
    "theme": "compilations"
   },
   {
-   "id": "jxrxKj-gnQM",
-   "title": "Thrive in corporate: be curious, and make friends, not connections",
-   "published": "2026-12-11",
-   "seconds": 39,
-   "theme": "work"
+   "id": "GlesJJ2lPuM",
+   "title": "Walmart data scientist: cabs and autos \"twelve to fifteen thousand\" a month",
+   "published": "2026-12-10",
+   "seconds": 19,
+   "theme": "money"
   },
   {
    "id": "hWxAuehhvjo",
@@ -1044,11 +1051,11 @@
    "theme": "money"
   },
   {
-   "id": "hSJNzTef688",
-   "title": "He cracked Google on his fourth try: the rounds",
-   "published": "2026-11-13",
-   "seconds": 21,
-   "theme": "hiring"
+   "id": "QLAkVorUBoE",
+   "title": "Getting into Google: he kept applying on the careers portal",
+   "published": "2026-11-12",
+   "seconds": 24,
+   "theme": "work"
   },
   {
    "id": "1ojtgB8F-q4",
