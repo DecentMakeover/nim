@@ -13,17 +13,17 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 171
+   "count": 173
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 72
+   "count": 73
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "fy5Lprwpd3o",
+   "title": "Glean engineer on yearly tax: \"probably between ten to fifteen lakhs\"",
+   "published": "2026-12-22",
+   "seconds": 11,
+   "theme": "money"
+  },
   {
    "id": "MKnRxPbJWQ0",
    "title": "Starting a business? Know \"each and every bit\" of your machinery",
@@ -365,18 +372,18 @@
    "theme": "work"
   },
   {
-   "id": "Q9sg4rEBQZ8",
-   "title": "Corporate advice: state your goals clearly, work hard early",
-   "published": "2026-12-11",
-   "seconds": 15,
-   "theme": "work"
+   "id": "hWxAuehhvjo",
+   "title": "ChatGPT, Claude or Gemini? A Google engineer picks Gemini, and why",
+   "published": "2026-12-10",
+   "seconds": 19,
+   "theme": "ai"
   },
   {
-   "id": "-7Dd26fh748",
-   "title": "What AI tools do Google engineers use? Google's own internal ones",
-   "published": "2026-12-11",
+   "id": "fKgH6Z_Iu2k",
+   "title": "Swiggy, Zomato spend: \"like five hundred a day\", then a cook",
+   "published": "2026-12-10",
    "seconds": 15,
-   "theme": "ai"
+   "theme": "money"
   },
   {
    "id": "bBJnbZQoMD8",
@@ -1044,25 +1051,25 @@
    "theme": "hiring"
   },
   {
-   "id": "ay68KiFSsQ4",
-   "title": "Google team matching took four months after the interviews",
-   "published": "2026-11-13",
-   "seconds": 33,
-   "theme": "hiring"
-  },
-  {
-   "id": "QLAkVorUBoE",
-   "title": "Getting into Google: he kept applying on the careers portal",
-   "published": "2026-11-12",
-   "seconds": 24,
-   "theme": "work"
-  },
-  {
    "id": "1ojtgB8F-q4",
    "title": "Over 400 Applications: How Professionals Get Interviews",
    "published": "2026-11-12",
    "seconds": 257,
    "theme": "compilations"
+  },
+  {
+   "id": "XfTBruNr5lU",
+   "title": "Google remembers the questions from your earlier attempts",
+   "published": "2026-11-12",
+   "seconds": 36,
+   "theme": "work"
+  },
+  {
+   "id": "hcu6gOIeoO0",
+   "title": "From a tier-three college to senior software engineer at Google",
+   "published": "2026-11-12",
+   "seconds": 22,
+   "theme": "college"
   },
   {
    "id": "VkShjKzP1K0",
@@ -3788,6 +3795,13 @@
    "theme": "life"
   },
   {
+   "id": "Z17spe88Dx4",
+   "title": "Beyond Basics: Unexpected Perks in Corporate",
+   "published": "2026-05-16",
+   "seconds": 44,
+   "theme": "work"
+  },
+  {
    "id": "pv_MbPHUDOk",
    "title": "From 6 LPA to 15-20 LPA: My CTC Growth Story",
    "published": "2026-05-16",
@@ -4117,18 +4131,18 @@
    "theme": "hiring"
   },
   {
-   "id": "Rjl08yuJCSk",
-   "title": "Why I Chose EY: Big 4, Global Clients, and Projects",
-   "published": "2026-04-24",
-   "seconds": 45,
-   "theme": "hiring"
-  },
-  {
    "id": "BRHrqkPHhQI",
    "title": "How to Prepare for Database Subject?",
    "published": "2026-04-24",
    "seconds": 38,
    "theme": "money"
+  },
+  {
+   "id": "dKdzzUTTHww",
+   "title": "Master the DSA Interview! 💻 Essential Tips for Data Structures & Algorithms Prep",
+   "published": "2026-04-24",
+   "seconds": 46,
+   "theme": "hiring"
   },
   {
    "id": "Ci-fMtF3V3k",
