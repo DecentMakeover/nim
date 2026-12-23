@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 13
+   "count": 14
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "4fxUTYJrYxk",
+   "title": "Asking Bangalore Professionals \"What Do You Spend on Swiggy & Zomato?\"",
+   "published": "2026-12-23",
+   "seconds": 203,
+   "theme": "compilations"
+  },
   {
    "id": "oSO1HP1fz_c",
    "title": "IT support engineer: 10-11 hour workdays, so weekends are for sleep",
