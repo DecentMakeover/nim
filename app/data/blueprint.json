@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 175
+   "count": 174
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 73
+   "count": 74
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 139
+   "count": 140
   },
   {
    "slug": "other",
@@ -42,6 +42,20 @@
   }
  ],
  "videos": [
+  {
+   "id": "hqhSPoHtKy0",
+   "title": "Glean engineer: savings before 30? \"Probably one CR plus, I think\"",
+   "published": "2026-12-23",
+   "seconds": 12,
+   "theme": "money"
+  },
+  {
+   "id": "QcianBM-7eA",
+   "title": "Tier 3 college to Google: \"I would still take that path\"",
+   "published": "2026-12-23",
+   "seconds": 18,
+   "theme": "college"
+  },
   {
    "id": "YJy-4Eswiko",
    "title": "Glean engineer's rent: \"seventy-four K\" split, his share \"twenty-five K\"",
@@ -358,18 +372,25 @@
    "theme": "money"
   },
   {
-   "id": "8TGqXoOyLns",
-   "title": "Alvarez & Marsal consultant: rent or buy? \"I feel buying makes more sense\"",
-   "published": "2026-12-11",
-   "seconds": 24,
-   "theme": "money"
-  },
-  {
    "id": "J41ePm51aYw",
    "title": "Claude, ChatGPT or Gemini? What Professionals Actually Use",
    "published": "2026-12-11",
    "seconds": 215,
    "theme": "compilations"
+  },
+  {
+   "id": "Q9sg4rEBQZ8",
+   "title": "Corporate advice: state your goals clearly, work hard early",
+   "published": "2026-12-11",
+   "seconds": 15,
+   "theme": "work"
+  },
+  {
+   "id": "-7Dd26fh748",
+   "title": "What AI tools do Google engineers use? Google's own internal ones",
+   "published": "2026-12-11",
+   "seconds": 15,
+   "theme": "ai"
   },
   {
    "id": "GlesJJ2lPuM",
@@ -1037,18 +1058,18 @@
    "theme": "ai"
   },
   {
-   "id": "F0Uq54NX8zo",
-   "title": "Full stack interview prep: \"six to seven months\" from zero",
+   "id": "hSJNzTef688",
+   "title": "He cracked Google on his fourth try: the rounds",
    "published": "2026-11-13",
-   "seconds": 40,
+   "seconds": 21,
    "theme": "hiring"
   },
   {
-   "id": "WAbi9GI8Ybk",
-   "title": "Google interview prep, all free: \"I didn't pay for anything\"",
+   "id": "ay68KiFSsQ4",
+   "title": "Google team matching took four months after the interviews",
    "published": "2026-11-13",
-   "seconds": 28,
-   "theme": "money"
+   "seconds": 33,
+   "theme": "hiring"
   },
   {
    "id": "QLAkVorUBoE",
@@ -4135,6 +4156,13 @@
    "title": "AI Engineer Campus Placement after Masters in Data Science",
    "published": "2026-04-26",
    "seconds": 21,
+   "theme": "hiring"
+  },
+  {
+   "id": "Rjl08yuJCSk",
+   "title": "Why I Chose EY: Big 4, Global Clients, and Projects",
+   "published": "2026-04-24",
+   "seconds": 45,
    "theme": "hiring"
   },
   {
