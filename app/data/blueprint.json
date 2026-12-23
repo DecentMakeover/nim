@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "money",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 60
+   "count": 61
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 140
+   "count": 141
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "oSO1HP1fz_c",
+   "title": "IT support engineer: 10-11 hour workdays, so weekends are for sleep",
+   "published": "2026-12-23",
+   "seconds": 15,
+   "theme": "life"
+  },
   {
    "id": "hqhSPoHtKy0",
    "title": "Glean engineer: savings before 30? \"Probably one CR plus, I think\"",
@@ -365,18 +372,18 @@
    "theme": "life"
   },
   {
-   "id": "oVnxrGsVOcg",
-   "title": "Don't chase early money: \"five lakhs, 20 years later... just one lakh\"",
-   "published": "2026-12-12",
-   "seconds": 39,
-   "theme": "money"
-  },
-  {
    "id": "J41ePm51aYw",
    "title": "Claude, ChatGPT or Gemini? What Professionals Actually Use",
    "published": "2026-12-11",
    "seconds": 215,
    "theme": "compilations"
+  },
+  {
+   "id": "jxrxKj-gnQM",
+   "title": "Thrive in corporate: be curious, and make friends, not connections",
+   "published": "2026-12-11",
+   "seconds": 39,
+   "theme": "work"
   },
   {
    "id": "Q9sg4rEBQZ8",
@@ -1051,11 +1058,11 @@
    "theme": "work"
   },
   {
-   "id": "K1R3_kHkZfA",
-   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
-   "published": "2026-11-14",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "WAbi9GI8Ybk",
+   "title": "Google interview prep, all free: \"I didn't pay for anything\"",
+   "published": "2026-11-13",
+   "seconds": 28,
+   "theme": "money"
   },
   {
    "id": "hSJNzTef688",
