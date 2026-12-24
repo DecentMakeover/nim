@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
@@ -33,15 +33,22 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 139
+   "count": 140
   },
   {
    "slug": "other",
    "name": "More",
-   "count": 3
+   "count": 2
   }
  ],
  "videos": [
+  {
+   "id": "W22t6yu95OM",
+   "title": "\"Starting from 4 LPA\", up to \"50 LPA\": KIIT Bhubaneswar placements",
+   "published": "2026-12-24",
+   "seconds": 13,
+   "theme": "money"
+  },
   {
    "id": "h6nf5RlkgmM",
    "title": "\"8,000 for one RK\" and a 35,000 deposit: a State Street analyst's rent in JP Nagar",
@@ -372,11 +379,11 @@
    "theme": "money"
   },
   {
-   "id": "y-8_fGrFQtg",
-   "title": "Who should do a PhD? A staff data scientist with one answers",
+   "id": "oVnxrGsVOcg",
+   "title": "Don't chase early money: \"five lakhs, 20 years later... just one lakh\"",
    "published": "2026-12-12",
-   "seconds": 19,
-   "theme": "other"
+   "seconds": 39,
+   "theme": "money"
   },
   {
    "id": "8TGqXoOyLns",
@@ -701,11 +708,11 @@
    "theme": "ai"
   },
   {
-   "id": "9P7AwZwx8lw",
-   "title": "First salary at a cement firm: \"fourteen thousand per month\"",
-   "published": "2026-12-01",
-   "seconds": 15,
-   "theme": "money"
+   "id": "gE08XV_R9UE",
+   "title": "ChatGPT or Copilot? A ServiceNow developer's daily AI tools",
+   "published": "2026-11-30",
+   "seconds": 14,
+   "theme": "ai"
   },
   {
    "id": "xHQQi8KkZ6Q",
@@ -1037,11 +1044,11 @@
    "theme": "other"
   },
   {
-   "id": "7czBmy4HaRk",
-   "title": "From ECE to data scientist at EY, learning \"only from YouTube\"",
+   "id": "AVimtkj8B4w",
+   "title": "What skills do you need to be a full stack developer? \"Only coding\"",
    "published": "2026-11-14",
-   "seconds": 39,
-   "theme": "money"
+   "seconds": 20,
+   "theme": "work"
   },
   {
    "id": "K1R3_kHkZfA",
