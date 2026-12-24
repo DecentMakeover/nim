@@ -8,17 +8,17 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 176
+   "count": 177
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "college",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 60
+   "count": 59
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 140
+   "count": 139
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "h6nf5RlkgmM",
+   "title": "\"8,000 for one RK\" and a 35,000 deposit: a State Street analyst's rent in JP Nagar",
+   "published": "2026-12-24",
+   "seconds": 15,
+   "theme": "money"
+  },
   {
    "id": "SuJ9nJqwRTI",
    "title": "State Street portfolio analyst salary: \"starts from six LPA\", up to \"20 LPA\"",
@@ -372,13 +379,6 @@
    "theme": "other"
   },
   {
-   "id": "gdaOf2nNouk",
-   "title": "Google engineer: not financially stable at 27? \"Maybe that's a red flag\"",
-   "published": "2026-12-12",
-   "seconds": 17,
-   "theme": "work"
-  },
-  {
    "id": "8TGqXoOyLns",
    "title": "Alvarez & Marsal consultant: rent or buy? \"I feel buying makes more sense\"",
    "published": "2026-12-11",
@@ -706,13 +706,6 @@
    "published": "2026-12-01",
    "seconds": 15,
    "theme": "money"
-  },
-  {
-   "id": "4BvNVETbEXQ",
-   "title": "Dating life as a software engineer? \"Mostly I've had pros only\"",
-   "published": "2026-11-30",
-   "seconds": 20,
-   "theme": "life"
   },
   {
    "id": "xHQQi8KkZ6Q",
@@ -1051,11 +1044,11 @@
    "theme": "money"
   },
   {
-   "id": "YVmMsAfhLxk",
-   "title": "Data scientist: Cognizant on campus, a startup instead, then EY",
+   "id": "K1R3_kHkZfA",
+   "title": "A full stack developer on AI: faster work now, \"some cut-off\" later",
    "published": "2026-11-14",
-   "seconds": 28,
-   "theme": "hiring"
+   "seconds": 20,
+   "theme": "ai"
   },
   {
    "id": "F0Uq54NX8zo",
