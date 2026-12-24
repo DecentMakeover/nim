@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 63
   },
   {
    "slug": "money",
@@ -18,7 +18,7 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 68
   },
   {
    "slug": "college",
@@ -38,10 +38,17 @@
   {
    "slug": "other",
    "name": "More",
-   "count": 2
+   "count": 1
   }
  ],
  "videos": [
+  {
+   "id": "_bBjYTXcArg",
+   "title": "PG rent in Bellandur, Bangalore: \"12,000\" two sharing, \"20K\" single",
+   "published": "2026-12-24",
+   "seconds": 16,
+   "theme": "money"
+  },
   {
    "id": "W22t6yu95OM",
    "title": "\"Starting from 4 LPA\", up to \"50 LPA\": KIIT Bhubaneswar placements",
@@ -372,13 +379,6 @@
    "theme": "money"
   },
   {
-   "id": "r4_DvBMXvqU",
-   "title": "Tier-two MBA placements: \"around 17 LPA\" highest, 8-9 LPA average",
-   "published": "2026-12-13",
-   "seconds": 12,
-   "theme": "money"
-  },
-  {
    "id": "oVnxrGsVOcg",
    "title": "Don't chase early money: \"five lakhs, 20 years later... just one lakh\"",
    "published": "2026-12-12",
@@ -699,13 +699,6 @@
    "published": "2026-12-01",
    "seconds": 49,
    "theme": "work"
-  },
-  {
-   "id": "EIBqzRPOaFk",
-   "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
-   "published": "2026-12-01",
-   "seconds": 27,
-   "theme": "ai"
   },
   {
    "id": "gE08XV_R9UE",
@@ -1037,11 +1030,11 @@
    "theme": "work"
   },
   {
-   "id": "xPDCy7dCQQw",
-   "title": "Four similar offers. Why he picked EY: the brand",
-   "published": "2026-11-15",
+   "id": "YVmMsAfhLxk",
+   "title": "Data scientist: Cognizant on campus, a startup instead, then EY",
+   "published": "2026-11-14",
    "seconds": 28,
-   "theme": "other"
+   "theme": "hiring"
   },
   {
    "id": "AVimtkj8B4w",
