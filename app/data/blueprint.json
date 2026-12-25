@@ -8,17 +8,17 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 60
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 180
+   "count": 182
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "college",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 61
+   "count": 59
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 137
+   "count": 136
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "bl8REvtY40E",
+   "title": "Wedding budget? \"Better if you become a businessman than become bankrupt\"",
+   "published": "2026-12-25",
+   "seconds": 22,
+   "theme": "money"
+  },
   {
    "id": "6qHQGRxNg3c",
    "title": "How much should you save by 30? \"At least save like 50 lakhs\"",
@@ -372,11 +379,11 @@
    "theme": "money"
   },
   {
-   "id": "Vy1YYXgj5WU",
-   "title": "Consultant on married life: \"so-called 70-hour, 80-hour weeks\"",
-   "published": "2026-12-14",
-   "seconds": 31,
-   "theme": "life"
+   "id": "r4_DvBMXvqU",
+   "title": "Tier-two MBA placements: \"around 17 LPA\" highest, 8-9 LPA average",
+   "published": "2026-12-13",
+   "seconds": 12,
+   "theme": "money"
   },
   {
    "id": "y-8_fGrFQtg",
@@ -694,11 +701,11 @@
    "theme": "money"
   },
   {
-   "id": "m_uMMYVDuHU",
-   "title": "Architect interview: algorithms, system design and cloud",
-   "published": "2026-12-02",
-   "seconds": 48,
-   "theme": "hiring"
+   "id": "EIBqzRPOaFk",
+   "title": "\"Three days\" of work \"is reduced to one day\" | An architect on AI",
+   "published": "2026-12-01",
+   "seconds": 27,
+   "theme": "ai"
   },
   {
    "id": "9P7AwZwx8lw",
@@ -1016,18 +1023,18 @@
    "theme": "money"
   },
   {
-   "id": "WIWiIzhmHrY",
-   "title": "What to know before joining EY: work-life balance and two office days",
-   "published": "2026-11-15",
-   "seconds": 21,
-   "theme": "life"
-  },
-  {
    "id": "uRw5Dww_Tf0",
    "title": "AI at Work: Faster Code, Fewer Tasks, More Job Anxiety",
    "published": "2026-11-15",
    "seconds": 551,
    "theme": "compilations"
+  },
+  {
+   "id": "o-biDde6DIw",
+   "title": "AI got this tier-three college grad into a startup. Now Claude writes his boilerplate.",
+   "published": "2026-11-15",
+   "seconds": 32,
+   "theme": "ai"
   },
   {
    "id": "gUsXMVwHoaQ",
@@ -3753,11 +3760,11 @@
    "theme": "life"
   },
   {
-   "id": "hwvUtARxzJk",
-   "title": "Paytm Analyst: Top Skill is Constant Self-Upgrade",
-   "published": "2026-05-21",
-   "seconds": 18,
-   "theme": "work"
+   "id": "h_COk34NPS8",
+   "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
+   "published": "2026-05-20",
+   "seconds": 21,
+   "theme": "ai"
   },
   {
    "id": "Uwkpo5cA6kE",
