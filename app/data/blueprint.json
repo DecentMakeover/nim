@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 61
+   "count": 60
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 178
+   "count": 180
   },
   {
    "slug": "hiring",
@@ -23,7 +23,7 @@
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 73
+   "count": 74
   },
   {
    "slug": "life",
@@ -33,15 +33,22 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 138
+   "count": 137
   },
   {
    "slug": "other",
    "name": "More",
-   "count": 2
+   "count": 3
   }
  ],
  "videos": [
+  {
+   "id": "6qHQGRxNg3c",
+   "title": "How much should you save by 30? \"At least save like 50 lakhs\"",
+   "published": "2026-12-25",
+   "seconds": 17,
+   "theme": "money"
+  },
   {
    "id": "aYnd4yEzMTY",
    "title": "\"At least 85 to 1 lakh per month\" to be comfortable: cost of living in Bangalore",
@@ -372,11 +379,11 @@
    "theme": "life"
   },
   {
-   "id": "GmbCcbx1rPM",
-   "title": "Should you learn programming in 2026? \"It will make mistakes\"",
-   "published": "2026-12-13",
+   "id": "y-8_fGrFQtg",
+   "title": "Who should do a PhD? A staff data scientist with one answers",
+   "published": "2026-12-12",
    "seconds": 19,
-   "theme": "work"
+   "theme": "other"
   },
   {
    "id": "gdaOf2nNouk",
@@ -694,11 +701,11 @@
    "theme": "hiring"
   },
   {
-   "id": "nuHpHHFkrAA",
-   "title": "\"Think like a manager, not like just a developer\" | Becoming an architect",
-   "published": "2026-12-02",
-   "seconds": 37,
-   "theme": "work"
+   "id": "9P7AwZwx8lw",
+   "title": "First salary at a cement firm: \"fourteen thousand per month\"",
+   "published": "2026-12-01",
+   "seconds": 15,
+   "theme": "money"
   },
   {
    "id": "4BvNVETbEXQ",
@@ -1021,6 +1028,13 @@
    "published": "2026-11-15",
    "seconds": 551,
    "theme": "compilations"
+  },
+  {
+   "id": "gUsXMVwHoaQ",
+   "title": "EY's ladder, from a data scientist: staff to manager in five to six years",
+   "published": "2026-11-15",
+   "seconds": 26,
+   "theme": "work"
   },
   {
    "id": "xPDCy7dCQQw",
@@ -3746,11 +3760,11 @@
    "theme": "work"
   },
   {
-   "id": "h_COk34NPS8",
-   "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
+   "id": "Uwkpo5cA6kE",
+   "title": "MBA Career Paths: Paytm Analyst Swarna on Teaching & Accounts Roles",
    "published": "2026-05-20",
-   "seconds": 21,
-   "theme": "ai"
+   "seconds": 29,
+   "theme": "college"
   },
   {
    "id": "-NrPtY9egLc",
