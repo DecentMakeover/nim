@@ -8,12 +8,12 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 182
+   "count": 180
   },
   {
    "slug": "hiring",
@@ -28,12 +28,12 @@
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 59
+   "count": 61
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 136
+   "count": 138
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "74TEPYRhOPs",
+   "title": "After fashion design: your own brand, Myntra and Ajio, or design houses",
+   "published": "2026-12-25",
+   "seconds": 25,
+   "theme": "life"
+  },
   {
    "id": "bl8REvtY40E",
    "title": "Wedding budget? \"Better if you become a businessman than become bankrupt\"",
@@ -372,10 +379,10 @@
    "theme": "work"
   },
   {
-   "id": "grd2hZKsOq4",
-   "title": "Wipro engineer: degree \"around some 10 lakhs\", first salary \"half of it\"",
-   "published": "2026-12-14",
-   "seconds": 17,
+   "id": "48tTvGSG3_M",
+   "title": "Glean engineer on campus placements: pay \"up to two crores, at times\"",
+   "published": "2026-12-13",
+   "seconds": 23,
    "theme": "money"
   },
   {
@@ -694,11 +701,11 @@
    "theme": "compilations"
   },
   {
-   "id": "D2W5wruy1Bs",
-   "title": "Swiggy and Zomato every month? \"Too much. Probably, like, 10, 10K\"",
-   "published": "2026-12-02",
-   "seconds": 19,
-   "theme": "money"
+   "id": "SkiY-Ip7BvE",
+   "title": "From ASP.NET developer to engineering architect: always a side project",
+   "published": "2026-12-01",
+   "seconds": 49,
+   "theme": "work"
   },
   {
    "id": "EIBqzRPOaFk",
@@ -1016,11 +1023,11 @@
    "theme": "hiring"
   },
   {
-   "id": "UO37U4RVT-o",
-   "title": "Qualcomm hardware engineer: \"25 to 30\" CTC as a fresher",
-   "published": "2026-11-16",
-   "seconds": 19,
-   "theme": "money"
+   "id": "WIWiIzhmHrY",
+   "title": "What to know before joining EY: work-life balance and two office days",
+   "published": "2026-11-15",
+   "seconds": 21,
+   "theme": "life"
   },
   {
    "id": "uRw5Dww_Tf0",
@@ -3760,6 +3767,13 @@
    "theme": "life"
   },
   {
+   "id": "hwvUtARxzJk",
+   "title": "Paytm Analyst: Top Skill is Constant Self-Upgrade",
+   "published": "2026-05-21",
+   "seconds": 18,
+   "theme": "work"
+  },
+  {
    "id": "h_COk34NPS8",
    "title": "AI Impact on IT Support: An Engineer's Day-to-Day Use",
    "published": "2026-05-20",
@@ -4115,6 +4129,13 @@
    "published": "2026-04-29",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "Wa-97O9zMIA",
+   "title": "AI's Impact on Jobs: Productivity and Fundamental Knowledge",
+   "published": "2026-04-29",
+   "seconds": 47,
+   "theme": "ai"
   },
   {
    "id": "XD8V0unY2Ag",
