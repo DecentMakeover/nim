@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 141
+   "count": 142
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "B2R_mVGOIvk",
+   "title": "NIFT Calcutta placements: 7 to 8 LPA average, max \"10 or 12, not more\"",
+   "published": "2026-12-26",
+   "seconds": 19,
+   "theme": "money"
+  },
   {
    "id": "mbWrqgyH_ns",
    "title": "Dream company? \"I stopped dreaming about companies\"",
@@ -372,18 +379,18 @@
    "theme": "money"
   },
   {
-   "id": "-RFuArKLu1Q",
-   "title": "Family offices in India: Premji Invest and Claypond Capital",
-   "published": "2026-12-14",
-   "seconds": 25,
-   "theme": "money"
-  },
-  {
    "id": "qSSP087Ti2A",
    "title": "Asking Bangalore Professionals \"What Does Your Job Pay?\"",
    "published": "2026-12-14",
    "seconds": 202,
    "theme": "compilations"
+  },
+  {
+   "id": "Vy1YYXgj5WU",
+   "title": "Consultant on married life: \"so-called 70-hour, 80-hour weeks\"",
+   "published": "2026-12-14",
+   "seconds": 31,
+   "theme": "life"
   },
   {
    "id": "GmbCcbx1rPM",
@@ -701,18 +708,18 @@
    "theme": "money"
   },
   {
-   "id": "Pcdk9WEIljs",
-   "title": "Two kids and a full-time job: \"Make a plan and schedule a time\"",
-   "published": "2026-12-03",
-   "seconds": 29,
-   "theme": "life"
-  },
-  {
    "id": "Vd-97iyfRS8",
    "title": "80% on EMIs, 50% Saved: Where Does Their Salary Go?",
    "published": "2026-12-02",
    "seconds": 450,
    "theme": "compilations"
+  },
+  {
+   "id": "m_uMMYVDuHU",
+   "title": "Architect interview: algorithms, system design and cloud",
+   "published": "2026-12-02",
+   "seconds": 48,
+   "theme": "hiring"
   },
   {
    "id": "nuHpHHFkrAA",
@@ -1030,10 +1037,10 @@
    "theme": "hiring"
   },
   {
-   "id": "FPuwsO-tDzw",
-   "title": "Qualcomm intern stipend: \"45,000 per month\"",
+   "id": "nYp6cGMjGRQ",
+   "title": "How a Qualcomm hardware intern prepared, from the second year",
    "published": "2026-11-16",
-   "seconds": 15,
+   "seconds": 44,
    "theme": "hiring"
   },
   {
@@ -3774,6 +3781,13 @@
    "theme": "ai"
   },
   {
+   "id": "JTy8hzOD7oY",
+   "title": "Advice for Aspiring Finance Professionals",
+   "published": "2026-05-22",
+   "seconds": 33,
+   "theme": "work"
+  },
+  {
    "id": "83RDQNqAyCg",
    "title": "Is College Study Relevant for Your Job? A B.Com Hons Perspective",
    "published": "2026-05-21",
@@ -4108,13 +4122,6 @@
    "published": "2026-05-01",
    "seconds": 19,
    "theme": "work"
-  },
-  {
-   "id": "W1OAjQpXRyc",
-   "title": "Switching Jobs vs. Staying in a Company for Career Growth",
-   "published": "2026-05-01",
-   "seconds": 24,
-   "theme": "hiring"
   },
   {
    "id": "qtFmna9OuSA",
