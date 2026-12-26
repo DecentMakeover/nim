@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 182
+   "count": 183
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 67
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "_gl5dpG4w1o",
+   "title": "Comfortable in Bangalore on 50K to 60K? \"You don't need lakhs of money\"",
+   "published": "2026-12-26",
+   "seconds": 14,
+   "theme": "money"
+  },
   {
    "id": "z5Y3YA_Z4Mw",
    "title": "Asking Bangalore Professionals \"Was Your Degree Worth It?\"",
@@ -379,18 +386,18 @@
    "theme": "work"
   },
   {
-   "id": "S3PdipteHJQ",
-   "title": "Chemistry over money, and split expenses by salary, not 50/50",
-   "published": "2026-12-15",
-   "seconds": 24,
-   "theme": "money"
-  },
-  {
    "id": "qSSP087Ti2A",
    "title": "Asking Bangalore Professionals \"What Does Your Job Pay?\"",
    "published": "2026-12-14",
    "seconds": 202,
    "theme": "compilations"
+  },
+  {
+   "id": "grd2hZKsOq4",
+   "title": "Wipro engineer: degree \"around some 10 lakhs\", first salary \"half of it\"",
+   "published": "2026-12-14",
+   "seconds": 17,
+   "theme": "money"
   },
   {
    "id": "Vy1YYXgj5WU",
@@ -708,18 +715,18 @@
    "theme": "ai"
   },
   {
-   "id": "Gjy84tQCcRs",
-   "title": "EMIs \"like one-fifth\" of salary, subscriptions ₹1,000 at most",
-   "published": "2026-12-03",
-   "seconds": 27,
-   "theme": "money"
-  },
-  {
    "id": "Vd-97iyfRS8",
    "title": "80% on EMIs, 50% Saved: Where Does Their Salary Go?",
    "published": "2026-12-02",
    "seconds": 450,
    "theme": "compilations"
+  },
+  {
+   "id": "D2W5wruy1Bs",
+   "title": "Swiggy and Zomato every month? \"Too much. Probably, like, 10, 10K\"",
+   "published": "2026-12-02",
+   "seconds": 19,
+   "theme": "money"
   },
   {
    "id": "m_uMMYVDuHU",
@@ -1037,10 +1044,10 @@
    "theme": "ai"
   },
   {
-   "id": "EZhKnlMsgdk",
-   "title": "NIT Allahabad to a Qualcomm hardware internship, on campus",
-   "published": "2026-11-17",
-   "seconds": 20,
+   "id": "FPuwsO-tDzw",
+   "title": "Qualcomm intern stipend: \"45,000 per month\"",
+   "published": "2026-11-16",
+   "seconds": 15,
    "theme": "hiring"
   },
   {
@@ -4129,6 +4136,13 @@
    "published": "2026-05-01",
    "seconds": 19,
    "theme": "work"
+  },
+  {
+   "id": "W1OAjQpXRyc",
+   "title": "Switching Jobs vs. Staying in a Company for Career Growth",
+   "published": "2026-05-01",
+   "seconds": 24,
+   "theme": "hiring"
   },
   {
    "id": "qtFmna9OuSA",
