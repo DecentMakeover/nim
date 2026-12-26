@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 180
+   "count": 182
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 66
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Y8ocKwSYVBo",
+   "title": "Eldest daughter, put into engineering: \"I was supposed to be a singer\"",
+   "published": "2026-12-26",
+   "seconds": 23,
+   "theme": "work"
+  },
   {
    "id": "74TEPYRhOPs",
    "title": "After fashion design: your own brand, Myntra and Ajio, or design houses",
@@ -372,10 +379,10 @@
    "theme": "compilations"
   },
   {
-   "id": "yarveOQoSH4",
-   "title": "Alvarez & Marsal consultant: assets after 12 years of consulting",
-   "published": "2026-12-14",
-   "seconds": 30,
+   "id": "Mje8Tzgc9kI",
+   "title": "What's it like working at Google? \"The more fun part\" isn't the perks",
+   "published": "2026-12-13",
+   "seconds": 13,
    "theme": "work"
   },
   {
@@ -701,6 +708,13 @@
    "theme": "compilations"
   },
   {
+   "id": "3OnqfNNVE7w",
+   "title": "Where a developer's salary goes: 10-15% rent, around 30% saved",
+   "published": "2026-12-01",
+   "seconds": 30,
+   "theme": "money"
+  },
+  {
    "id": "SkiY-Ip7BvE",
    "title": "From ASP.NET developer to engineering architect: always a side project",
    "published": "2026-12-01",
@@ -1016,11 +1030,11 @@
    "theme": "hiring"
   },
   {
-   "id": "pQV4obASkJU",
-   "title": "Rejected in MathWorks' last round, then selected at Qualcomm",
+   "id": "UO37U4RVT-o",
+   "title": "Qualcomm hardware engineer: \"25 to 30\" CTC as a fresher",
    "published": "2026-11-16",
-   "seconds": 25,
-   "theme": "hiring"
+   "seconds": 19,
+   "theme": "money"
   },
   {
    "id": "WIWiIzhmHrY",
@@ -4094,13 +4108,6 @@
    "published": "2026-05-01",
    "seconds": 24,
    "theme": "hiring"
-  },
-  {
-   "id": "qtFmna9OuSA",
-   "title": "Restarting My Career: Balancing Passion and Practicality",
-   "published": "2026-04-30",
-   "seconds": 32,
-   "theme": "work"
   },
   {
    "id": "jpoi5uJ-QVs",
