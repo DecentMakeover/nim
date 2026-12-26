@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 14
+   "count": 15
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "z5Y3YA_Z4Mw",
+   "title": "Asking Bangalore Professionals \"Was Your Degree Worth It?\"",
+   "published": "2026-12-26",
+   "seconds": 558,
+   "theme": "compilations"
+  },
   {
    "id": "B2R_mVGOIvk",
    "title": "NIFT Calcutta placements: 7 to 8 LPA average, max \"10 or 12, not more\"",
