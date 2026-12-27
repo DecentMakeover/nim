@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 141
+   "count": 140
   },
   {
    "slug": "other",
@@ -372,11 +372,11 @@
    "theme": "money"
   },
   {
-   "id": "3OaDgW-PJQs",
-   "title": "What is a family office? \"It doesn't have any external money\"",
-   "published": "2026-12-16",
-   "seconds": 36,
-   "theme": "money"
+   "id": "zlm9HAwzkHU",
+   "title": "Google engineer on cracking Google: \"around 1,000\" questions, two years",
+   "published": "2026-12-15",
+   "seconds": 19,
+   "theme": "work"
   },
   {
    "id": "r0e4mNYZU1M",
@@ -701,10 +701,10 @@
    "theme": "hiring"
   },
   {
-   "id": "gaHSgPIEgG4",
-   "title": "Saving 25-30% \"just in case\" there's a recession | A developer's plan",
+   "id": "628Vk6tW828",
+   "title": "School to MBA: \"roughly ten lakhs\", and \"ROI is pretty good\"",
    "published": "2026-12-04",
-   "seconds": 42,
+   "seconds": 37,
    "theme": "money"
   },
   {
@@ -1030,11 +1030,11 @@
    "theme": "compilations"
   },
   {
-   "id": "YUpW_eB_xiY",
-   "title": "\"You never know which job application gets you response back\"",
+   "id": "Vbc2VPo4TRA",
+   "title": "Uber, Zomato, Amazon came for placements, but not Google",
    "published": "2026-11-18",
-   "seconds": 34,
-   "theme": "work"
+   "seconds": 27,
+   "theme": "hiring"
   },
   {
    "id": "cmcSN5_SlXo",
@@ -1370,13 +1370,6 @@
    "title": "Amazon SDE on FAANG interview prep: start with a list, then company questions",
    "published": "2026-11-07",
    "seconds": 37,
-   "theme": "hiring"
-  },
-  {
-   "id": "flLo2hL5sG8",
-   "title": "How he got into Amazon: job portal, online assessment, three interviews",
-   "published": "2026-11-06",
-   "seconds": 27,
    "theme": "hiring"
   },
   {
@@ -2064,13 +2057,6 @@
    "published": "2026-10-13",
    "seconds": 52,
    "theme": "hiring"
-  },
-  {
-   "id": "U77XLJwi4aw",
-   "title": "\"You can never get a no\": what it's like working at EY GDS",
-   "published": "2026-10-12",
-   "seconds": 38,
-   "theme": "work"
   },
   {
    "id": "DKUfwXTkI98",
@@ -3562,6 +3548,13 @@
    "published": "2026-06-13",
    "seconds": 14,
    "theme": "life"
+  },
+  {
+   "id": "kUcDb-82JQI",
+   "title": "Industrial Engineer's Rs 10k Monthly Food Delivery Bill",
+   "published": "2026-06-13",
+   "seconds": 9,
+   "theme": "money"
   },
   {
    "id": "O0PEDsDzzh0",
