@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 64
+   "count": 62
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 183
+   "count": 184
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 68
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 73
+   "count": 74
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "-1W_dWibk8A",
+   "title": "Campus placements by day: 50 lakhs+ on day zero, Google, Microsoft",
+   "published": "2026-12-27",
+   "seconds": 51,
+   "theme": "money"
+  },
   {
    "id": "_gl5dpG4w1o",
    "title": "Comfortable in Bangalore on 50K to 60K? \"You don't need lakhs of money\"",
@@ -379,18 +386,18 @@
    "theme": "life"
   },
   {
-   "id": "omwSaJ1Pqw4",
-   "title": "\"Don't be ashamed of getting embarrassed\" - corporate advice",
-   "published": "2026-12-15",
-   "seconds": 24,
-   "theme": "work"
-  },
-  {
    "id": "qSSP087Ti2A",
    "title": "Asking Bangalore Professionals \"What Does Your Job Pay?\"",
    "published": "2026-12-14",
    "seconds": 202,
    "theme": "compilations"
+  },
+  {
+   "id": "yarveOQoSH4",
+   "title": "Alvarez & Marsal consultant: assets after 12 years of consulting",
+   "published": "2026-12-14",
+   "seconds": 30,
+   "theme": "work"
   },
   {
    "id": "grd2hZKsOq4",
@@ -708,11 +715,11 @@
    "theme": "college"
   },
   {
-   "id": "5zIZ1W19yes",
-   "title": "AI tools at work? \"Currently we are not using any\"",
-   "published": "2026-12-03",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "Lr3QlgxFe7U",
+   "title": "Careers after an MBA? \"Teaching field has a more value\"",
+   "published": "2026-12-02",
+   "seconds": 37,
+   "theme": "college"
   },
   {
    "id": "Vd-97iyfRS8",
@@ -1037,11 +1044,11 @@
    "theme": "hiring"
   },
   {
-   "id": "4NcFqKgbbWE",
-   "title": "\"I have three AI agents running\" | AI tools an Amazon SDE intern uses",
+   "id": "EZhKnlMsgdk",
+   "title": "NIT Allahabad to a Qualcomm hardware internship, on campus",
    "published": "2026-11-17",
-   "seconds": 32,
-   "theme": "ai"
+   "seconds": 20,
+   "theme": "hiring"
   },
   {
    "id": "FPuwsO-tDzw",
