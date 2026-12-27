@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 62
+   "count": 63
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 184
+   "count": 186
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 74
+   "count": 73
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "41qnK0F9vkI",
+   "title": "\"About 40%\", 50%, or \"I save zero\": IIT Roorkee grads on savings",
+   "published": "2026-12-27",
+   "seconds": 19,
+   "theme": "money"
+  },
   {
    "id": "-1W_dWibk8A",
    "title": "Campus placements by day: 50 lakhs+ on day zero, Google, Microsoft",
@@ -379,11 +386,11 @@
    "theme": "work"
   },
   {
-   "id": "r0e4mNYZU1M",
-   "title": "Is Bangalore still worth moving to for tech? A Google engineer says yes",
-   "published": "2026-12-15",
-   "seconds": 21,
-   "theme": "life"
+   "id": "-RFuArKLu1Q",
+   "title": "Family offices in India: Premji Invest and Claypond Capital",
+   "published": "2026-12-14",
+   "seconds": 25,
+   "theme": "money"
   },
   {
    "id": "qSSP087Ti2A",
@@ -708,11 +715,11 @@
    "theme": "money"
   },
   {
-   "id": "d32A1m-Ld4s",
-   "title": "Does your college tier matter at work? \"Still, I think it does\"",
+   "id": "Pcdk9WEIljs",
+   "title": "Two kids and a full-time job: \"Make a plan and schedule a time\"",
    "published": "2026-12-03",
-   "seconds": 32,
-   "theme": "college"
+   "seconds": 29,
+   "theme": "life"
   },
   {
    "id": "Lr3QlgxFe7U",
@@ -1037,11 +1044,11 @@
    "theme": "hiring"
   },
   {
-   "id": "JITfhUmeucQ",
-   "title": "Lost the hackathon, still got an Amazon SDE internship",
+   "id": "4NcFqKgbbWE",
+   "title": "\"I have three AI agents running\" | AI tools an Amazon SDE intern uses",
    "published": "2026-11-17",
-   "seconds": 44,
-   "theme": "hiring"
+   "seconds": 32,
+   "theme": "ai"
   },
   {
    "id": "EZhKnlMsgdk",
