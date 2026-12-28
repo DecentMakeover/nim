@@ -8,22 +8,22 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 62
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 188
+   "count": 190
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 64
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 76
+   "count": 74
   },
   {
    "slug": "life",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "afsvyI9LwAQ",
+   "title": "How much should a girl save by 30? \"Around 50 lakhs\"",
+   "published": "2026-12-28",
+   "seconds": 18,
+   "theme": "money"
+  },
   {
    "id": "utEGQ-GhZxc",
    "title": "\"10 to 15 lakhs\" on education, first salary \"a pocket money now\"",
@@ -365,11 +372,11 @@
    "theme": "compilations"
   },
   {
-   "id": "PIPFIPWjUvk",
-   "title": "Becoming a family office analyst: CA, MBA, banking, VC, a startup",
-   "published": "2026-12-17",
+   "id": "iN2RgIv7nCQ",
+   "title": "Saks Global manager: 6 LPA at the start, \"close to 15 to 20 now\"",
+   "published": "2026-12-16",
    "seconds": 19,
-   "theme": "college"
+   "theme": "money"
   },
   {
    "id": "3OaDgW-PJQs",
@@ -699,6 +706,13 @@
    "published": "2026-12-05",
    "seconds": 512,
    "theme": "compilations"
+  },
+  {
+   "id": "a2thrvbUN-s",
+   "title": "First job: startup or MNC? \"You're gonna really learn a lot\"",
+   "published": "2026-12-05",
+   "seconds": 24,
+   "theme": "hiring"
   },
   {
    "id": "gaHSgPIEgG4",
@@ -1373,11 +1387,11 @@
    "theme": "hiring"
   },
   {
-   "id": "dnrg0DJ2EdY",
-   "title": "Master's in AI/ML at Buffalo, then back to India to join Amazon",
-   "published": "2026-11-07",
-   "seconds": 20,
-   "theme": "ai"
+   "id": "flLo2hL5sG8",
+   "title": "How he got into Amazon: job portal, online assessment, three interviews",
+   "published": "2026-11-06",
+   "seconds": 27,
+   "theme": "hiring"
   },
   {
    "id": "lPi8flQAnpA",
@@ -2045,11 +2059,11 @@
    "theme": "college"
   },
   {
-   "id": "FaoBKWJ0aCY",
-   "title": "First benchers vs back benchers: \"not a first rank Raju\"",
+   "id": "EbCSqRJSWk4",
+   "title": "Impulsive spender vs the 50/30/20 rule, 8 months into a first job",
    "published": "2026-10-13",
-   "seconds": 40,
-   "theme": "college"
+   "seconds": 44,
+   "theme": "hiring"
   },
   {
    "id": "lpz_D6ZCBPY",
