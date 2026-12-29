@@ -13,12 +13,12 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 194
+   "count": 192
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 65
+   "count": 66
   },
   {
    "slug": "college",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "fFsOuI0UTpI",
+   "title": "How much should a woman save by 30? \"5 to 10 lakhs should be your zone\"",
+   "published": "2026-12-29",
+   "seconds": 21,
+   "theme": "money"
+  },
   {
    "id": "VYf1Qxd-Jcw",
    "title": "Who hires? Apparel houses, buying houses, Aditya Birla: NIFT Calcutta placements",
@@ -365,18 +372,18 @@
    "theme": "money"
   },
   {
-   "id": "OEN8TH2NBEI",
-   "title": "Why leave IT? \"I was not that much confident to keep... 10 or 15 years\"",
-   "published": "2026-12-18",
-   "seconds": 17,
-   "theme": "life"
-  },
-  {
    "id": "ksiL2haHOJs",
    "title": "Asking Bangalore Techies \"How Do You Prepare for Interviews?\"",
    "published": "2026-12-17",
    "seconds": 224,
    "theme": "compilations"
+  },
+  {
+   "id": "PIPFIPWjUvk",
+   "title": "Becoming a family office analyst: CA, MBA, banking, VC, a startup",
+   "published": "2026-12-17",
+   "seconds": 19,
+   "theme": "college"
   },
   {
    "id": "N22AOwoONzk",
@@ -701,11 +708,11 @@
    "theme": "work"
   },
   {
-   "id": "Wyc0bshjqGc",
-   "title": "Consultant's tax last year: \"much more than what my first salary was\"",
-   "published": "2026-12-06",
-   "seconds": 10,
-   "theme": "money"
+   "id": "d6TWJgGO-uE",
+   "title": "\"Unlimited leaves\" at a startup, and \"maybe 15 to 20\" taken",
+   "published": "2026-12-05",
+   "seconds": 16,
+   "theme": "life"
   },
   {
    "id": "rpJaljB3p3E",
@@ -1387,11 +1394,11 @@
    "theme": "hiring"
   },
   {
-   "id": "CqpR3ch-v1c",
-   "title": "Amazon SDE intern pay: \"around 13 LPA\" if you extrapolate to a year",
-   "published": "2026-11-08",
-   "seconds": 32,
-   "theme": "money"
+   "id": "TOpp3-Vclac",
+   "title": "How AI changed the day job of an Amazon developer",
+   "published": "2026-11-07",
+   "seconds": 33,
+   "theme": "ai"
   },
   {
    "id": "YXXmFNIzww0",
@@ -2059,11 +2066,11 @@
    "theme": "ai"
   },
   {
-   "id": "jes0q4oZTi8",
-   "title": "What she misses most about college: the time she complained about",
+   "id": "vqQNwXQ-p5E",
+   "title": "How she got into BCG: about 100 selected from all over India",
    "published": "2026-10-14",
-   "seconds": 30,
-   "theme": "college"
+   "seconds": 25,
+   "theme": "hiring"
   },
   {
    "id": "HRupLliW6ic",
@@ -3753,13 +3760,6 @@
    "theme": "college"
   },
   {
-   "id": "X34neh9ygUw",
-   "title": "CA at Standard Chartered: ChatGPT, Claude, or Gemini?",
-   "published": "2026-05-30",
-   "seconds": 16,
-   "theme": "ai"
-  },
-  {
    "id": "7iq2FqwwSiQ",
    "title": "CA at Standard Chartered: Monthly Expenses & Savings",
    "published": "2026-05-30",
@@ -4094,13 +4094,6 @@
    "published": "2026-05-09",
    "seconds": 22,
    "theme": "work"
-  },
-  {
-   "id": "PH0ETYcXoH4",
-   "title": "OTC Salary Range in India (Fresher & Experienced)",
-   "published": "2026-05-09",
-   "seconds": 40,
-   "theme": "money"
   },
   {
    "id": "cMe9sDp0mPY",
