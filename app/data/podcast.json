@@ -3,7 +3,7 @@
   {
    "slug": "ai",
    "name": "AI & Technology",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "india",
@@ -29,6 +29,17 @@
   "fuVeqmYUonk"
  ],
  "episodes": [
+  {
+   "id": "4a29bjo5jXw",
+   "title": "Why Doesn't India Have Its Own OpenAI?",
+   "guest": "Subho Majumdar",
+   "detail": "IIM Bangalore",
+   "published": "2026-12-29",
+   "minutes": 38,
+   "topics": [
+    "ai"
+   ]
+  },
   {
    "id": "gsDdlHXvwVA",
    "title": "Why Did India Miss the Manufacturing Bus?",
