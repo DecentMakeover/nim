@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 15
+   "count": 16
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "Yv8Pl8y72jQ",
+   "title": "Asking Bangalore Professionals \"How Much Leave Do You Actually Take?\"",
+   "published": "2026-12-29",
+   "seconds": 438,
+   "theme": "compilations"
+  },
   {
    "id": "fFsOuI0UTpI",
    "title": "How much should a woman save by 30? \"5 to 10 lakhs should be your zone\"",
