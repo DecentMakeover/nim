@@ -1,20 +1,28 @@
 'use client'
 import { usePathname } from 'next/navigation'
-import { SITE_LINKS } from './links'
+import { LINKS, SITE_LINKS } from './links'
+
+const SERVICE_LINKS = [
+  { label: 'LinkedIn', href: LINKS.linkedin },
+  { label: 'GitHub', href: 'https://github.com/DecentMakeover' },
+  { label: 'Email Ryan', href: 'mailto:decentmakeover13@gmail.com' },
+]
 
 export function Footer() {
-  if (usePathname() === '/') return null
+  const path = usePathname()
+  if (path === '/') return null
+  const links = path === '/ai' ? SERVICE_LINKS : SITE_LINKS
 
   return (
-    <footer className="mt-28 border-t border-hairline py-10">
-      <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray">
-        {SITE_LINKS.map((l) => (
+    <footer className="border-hairline mt-28 border-t py-10">
+      <ul className="text-gray flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+        {links.map((l) => (
           <li key={l.label}>
             <a
               href={l.href}
               target="_blank"
               rel="noreferrer"
-              className="transition-colors hover:text-terracotta"
+              className="hover:text-terracotta transition-colors"
             >
               {l.label}
             </a>
