@@ -13,27 +13,27 @@
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 193
+   "count": 194
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 66
+   "count": 65
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 76
+   "count": 74
   },
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 60
+   "count": 61
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 143
+   "count": 144
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "wDl63_zVmWo",
+   "title": "Wedding budget \"not more than 5 lakhs\": saving for a house by 35 instead",
+   "published": "2026-12-30",
+   "seconds": 21,
+   "theme": "money"
+  },
   {
    "id": "kLUcXhl0Pa4",
    "title": "No dream company: \"it's all the same freak show everywhere\"",
@@ -365,17 +372,17 @@
    "theme": "money"
   },
   {
-   "id": "xLK7Kye2QEs",
-   "title": "A problem money cannot solve? \"I think Bangalore traffic\"",
-   "published": "2026-12-19",
-   "seconds": 14,
-   "theme": "money"
+   "id": "mghMsbRTQEE",
+   "title": "Family office analyst's hours: \"40 to 50 hours a week\", but \"I never stop\"",
+   "published": "2026-12-18",
+   "seconds": 38,
+   "theme": "life"
   },
   {
-   "id": "i7szU7Vey_E",
-   "title": "Wipro engineer's PG in Bangalore: \"around 10 to 12K per month\", two sharing",
+   "id": "hTjrfMmkYlc",
+   "title": "Wipro engineer on retiring by 35: \"somewhere around one crore\"",
    "published": "2026-12-18",
-   "seconds": 15,
+   "seconds": 17,
    "theme": "money"
   },
   {
@@ -701,18 +708,18 @@
    "theme": "college"
   },
   {
-   "id": "vXTA5RI5p70",
-   "title": "Goldman Sachs finance pro: learn the basics, then get experience",
+   "id": "Rcy79YGlt38",
+   "title": "How AI helps an IT support engineer: Copilot for troubleshooting",
    "published": "2026-12-07",
-   "seconds": 22,
-   "theme": "life"
+   "seconds": 20,
+   "theme": "ai"
   },
   {
-   "id": "TXhxIVVQmP0",
-   "title": "Saks Global manager: \"a whopping 80% of my salary goes into my EMIs\"",
-   "published": "2026-12-07",
-   "seconds": 13,
-   "theme": "money"
+   "id": "657prdSRHzw",
+   "title": "Google engineer on splitting 50/50: \"It completely depends\" on who earns",
+   "published": "2026-12-06",
+   "seconds": 29,
+   "theme": "work"
   },
   {
    "id": "Wyc0bshjqGc",
@@ -1387,17 +1394,17 @@
    "theme": "compilations"
   },
   {
-   "id": "gSpQOEXBjow",
-   "title": "\"You don't really need an MBA\" to be a good problem solver",
-   "published": "2026-11-09",
-   "seconds": 39,
-   "theme": "college"
+   "id": "CqpR3ch-v1c",
+   "title": "Amazon SDE intern pay: \"around 13 LPA\" if you extrapolate to a year",
+   "published": "2026-11-08",
+   "seconds": 32,
+   "theme": "money"
   },
   {
-   "id": "8O7vUi9ENE0",
-   "title": "Google interview prep: you're \"measured on how Googly you are\"",
-   "published": "2026-11-09",
-   "seconds": 44,
+   "id": "DwqqHSSAYas",
+   "title": "Amazon SDE intern rounds: two rounds, four LeetCode mediums",
+   "published": "2026-11-08",
+   "seconds": 30,
    "theme": "hiring"
   },
   {
@@ -2059,17 +2066,17 @@
    "theme": "college"
   },
   {
-   "id": "Oolc8Uz7R5o",
-   "title": "Campus placement to Morgan Stanley: aptitude, technical, HR",
-   "published": "2026-10-15",
-   "seconds": 42,
-   "theme": "hiring"
-  },
-  {
    "id": "dAvk6P0PU9k",
    "title": "Why this Morgan Stanley analyst doesn't invest in stocks",
    "published": "2026-10-15",
    "seconds": 22,
+   "theme": "money"
+  },
+  {
+   "id": "l9yCXAXGnzU",
+   "title": "50% hike or a promotion? A Morgan Stanley analyst chooses",
+   "published": "2026-10-15",
+   "seconds": 26,
    "theme": "money"
   },
   {
@@ -3571,13 +3578,6 @@
    "theme": "hiring"
   },
   {
-   "id": "L1KlKgUEydM",
-   "title": "Data Scientist: Christ University Masters - Strict Rules & Attendance",
-   "published": "2026-06-18",
-   "seconds": 30,
-   "theme": "college"
-  },
-  {
    "id": "ghxd0eJiThc",
    "title": "HSBC Data Scientist: AI for Banking Automation",
    "published": "2026-06-15",
@@ -4096,11 +4096,11 @@
    "theme": "money"
   },
   {
-   "id": "mMURNgWkhuA",
-   "title": "Manual Work Over AI, Except for Recipes",
-   "published": "2026-05-12",
-   "seconds": 34,
-   "theme": "ai"
+   "id": "yqv-watrmy0",
+   "title": "My Parents Wanted Me To Be A Banker",
+   "published": "2026-05-11",
+   "seconds": 14,
+   "theme": "life"
   },
   {
    "id": "tjfusuFvLxM",
