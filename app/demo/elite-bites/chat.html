@@ -1,0 +1,1617 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,interactive-widget=resizes-content"
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#103e34" />
+    <title>Elite Bites · Catering chat demo by Ryan Dsouza</title>
+    <meta
+      name="description"
+      content="Try a sample catering enquiry, change the headcount and review a draft quote. A demo by Ryan Dsouza."
+    />
+    <meta property="og:title" content="A catering chat demo for Elite Bites" />
+    <meta
+      property="og:description"
+      content="Try an office lunch enquiry and see how the quote changes. Built by Ryan Dsouza with sample prices."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.ryandsouza.org/demo/elite-bites"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23ffcb86'/%3E%3Cpath d='M10 40h40M13 35a17 17 0 0 1 34 0ZM30 18v-5M27 13h6M20 30q1-4 6-6' fill='none' stroke='%23133e34' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        --ink: #153d32;
+        --green: #08664c;
+        --hair: #dedfd4;
+        --muted: #526860;
+        --warm: #ffca88;
+        --paper: #f9f8f3;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #efeee6;
+        color: var(--ink);
+        font:
+          16px/1.46 'Avenir Next',
+          'Segoe UI',
+          sans-serif;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+        background: none;
+        border: 0;
+        padding: 0;
+        font-weight: 600;
+      }
+      button:hover {
+        filter: brightness(0.94);
+      }
+      :focus-visible {
+        outline: 3px solid #bd6b2a;
+        outline-offset: 2px;
+      }
+      main {
+        height: 100vh;
+        height: 100dvh;
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        padding: 0 32px;
+      }
+      header,
+      .row,
+      .id,
+      footer,
+      .top,
+      .actions,
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      header {
+        padding: clamp(16px, 3.6vh, 42px) 0 22px;
+      }
+      .brand {
+        gap: 15px;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font:
+          normal clamp(30px, 3vw, 43px)/1.14 Georgia,
+          serif;
+        letter-spacing: -1.35px;
+      }
+      .tag,
+      .mini {
+        text-transform: uppercase;
+        letter-spacing: 1.7px;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .tag {
+        padding: 6px 11px;
+        border: 1px solid #b4bfb3;
+        border-radius: 6px;
+      }
+      .reset {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 15px;
+        padding: 9px;
+      }
+      .workspace {
+        display: grid;
+        grid-template-columns: minmax(0, 1.65fr) minmax(318px, 1fr);
+        flex: 1;
+        min-height: 0;
+        border: 1px solid #d2d7cc;
+        border-radius: 22px;
+        overflow: hidden;
+        box-shadow: 0 16px 42px #22311f0d;
+      }
+      .chat {
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        background: #f2ebdd;
+        position: relative;
+      }
+      .top {
+        background: #103e34;
+        color: white;
+        padding: 16px 23px;
+        position: relative;
+        z-index: 2;
+      }
+      .id {
+        justify-content: flex-start;
+        gap: 14px;
+      }
+      .logo {
+        width: 50px;
+        height: 50px;
+        flex-shrink: 0;
+      }
+      h2 {
+        font-size: 20px;
+        font-weight: 650;
+        line-height: 1.26;
+      }
+      .top p {
+        font-size: 14px;
+        color: #d3e8de;
+      }
+      #summary,
+      .close {
+        display: none;
+      }
+      #thread {
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        position: relative;
+        flex: 1;
+        min-height: 0;
+        scrollbar-width: thin;
+        padding: 22px 24px 18px;
+      }
+      .bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+      .bubble {
+        position: relative;
+        border-radius: 2px 17px 17px 17px;
+        background: #fff;
+        color: #192f29;
+        max-width: min(86%, 445px);
+        width: fit-content;
+        padding: 13px 17px 9px;
+        box-shadow: 0 1px 2px #342a201e;
+        margin: 0 0 14px;
+        overflow-wrap: anywhere;
+        white-space: pre-line;
+        animation: up 0.23s ease-out;
+      }
+      .mine {
+        margin-left: auto;
+        background: #cef1d7;
+        border-radius: 17px 2px 17px 17px;
+      }
+      .time {
+        display: block;
+        font-size: 12px;
+        color: #596d64;
+        text-align: right;
+        margin-top: 5px;
+        line-height: 1.1;
+        white-space: nowrap;
+      }
+      .welcome {
+        width: min(93%, 420px);
+        max-width: 100%;
+        padding: 6px 6px 9px;
+      }
+      .welcome > p,
+      .welcome > .time {
+        margin: 10px 10px 2px;
+      }
+      .welcome em {
+        font-family: Georgia, serif;
+      }
+      .art {
+        display: block;
+        height: auto;
+        aspect-ratio: 420/155;
+        width: 100%;
+        border-radius: 10px 10px 4px 4px;
+      }
+      .choices {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        position: relative;
+        margin-bottom: 2px;
+      }
+      .choices button {
+        padding: 10px 15px;
+        background: #fff;
+        border: 1px solid #b7c9ba;
+        border-radius: 22px;
+        color: var(--green);
+        font-size: 15px;
+        transition: transform 0.16s;
+      }
+      .choices button:hover {
+        transform: translateY(-2px);
+        background: #effcf2;
+      }
+      form {
+        position: relative;
+        background: #fbfbf8;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 14px 18px;
+        border-top: 1px solid #dddcd2;
+      }
+      textarea {
+        padding: 13px 18px;
+        display: block;
+        resize: none;
+        flex: 1;
+        background: #fff;
+        border-radius: 25px;
+        min-width: 0;
+        min-height: 50px;
+        max-height: 104px;
+        line-height: 22px;
+        border: 1px solid #ccd7cf;
+      }
+      textarea::placeholder {
+        color: #64756e;
+      }
+      .send {
+        flex: none;
+        width: 49px;
+        height: 49px;
+        background: var(--green);
+        color: #fff;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+      }
+      .send:disabled {
+        background: #536f64;
+      }
+      aside {
+        min-height: 0;
+        overflow: auto;
+        scrollbar-width: thin;
+        background: #f9faf6;
+        border-left: 1px solid #d9dfd6;
+        padding: clamp(18px, 2.4vw, 32px);
+      }
+      aside h2 {
+        font:
+          normal 29px/1.15 Georgia,
+          serif;
+        letter-spacing: -0.8px;
+      }
+      aside > .mini {
+        color: #617367;
+        margin-bottom: 8px;
+      }
+      aside > p {
+        color: var(--muted);
+        font-size: 15px;
+        margin: 9px 0 18px;
+      }
+      .ticket {
+        background: white;
+        position: relative;
+        border: 1px solid var(--hair);
+        border-top: 4px solid #187056;
+        border-radius: 4px;
+        padding: 6px 20px 20px;
+      }
+      .ticket:after {
+        content: '';
+        position: absolute;
+        bottom: -7px;
+        height: 8px;
+        background: radial-gradient(
+            circle at 7px 8px,
+            transparent 5px,
+            #d8dcd1 5.5px,
+            white 6.5px
+          )
+          repeat-x;
+        background-size: 14px 8px;
+        left: 0;
+        right: 0;
+      }
+      .row {
+        padding: 12px 0;
+        border-bottom: 1px solid #eceee9;
+        align-items: baseline;
+        font-size: 15px;
+      }
+      .row span {
+        color: #53685f;
+        flex-shrink: 0;
+      }
+      .row b {
+        text-align: right;
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+      .row b.empty {
+        color: #697971;
+        font-weight: 400;
+      }
+      #math {
+        border-top: 1px dashed #bac3bb;
+        margin-top: -1px;
+        padding-top: 9px;
+      }
+      #math .row {
+        border: 0;
+        padding: 3px 0;
+        font-size: 14px;
+      }
+      .sum {
+        font:
+          normal 29px Georgia,
+          serif;
+      }
+      .total {
+        margin-top: 13px;
+      }
+      .total small {
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .note {
+        font-size: 13px;
+        color: #596a62;
+        margin: 9px 0 0;
+      }
+      #next {
+        padding: 22px 0 15px;
+        font-size: 15px;
+      }
+      #next strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .action {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background: var(--green);
+        color: white;
+        border-radius: 10px;
+        padding: 13px;
+        font-size: 15px;
+      }
+      .action:disabled {
+        background: #dce6df;
+        color: #53685f;
+        cursor: default;
+      }
+      #fallback {
+        width: 100%;
+        border-radius: 8px;
+        margin-top: 8px;
+      }
+      footer {
+        padding: 15px 1px 19px;
+        color: #56685e;
+        font-size: 13px;
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 3px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @keyframes up {
+        from {
+          opacity: 0.5;
+          transform: translateY(7px);
+        }
+      }
+      @keyframes pop {
+        from {
+          background: #fce5ba;
+        }
+      }
+      .changed {
+        animation: pop 0.7s ease;
+      }
+      @media (min-width: 761px) and (max-height: 930px) {
+        aside {
+          padding: 20px 24px;
+        }
+        .ticket .row {
+          padding: 7px 0;
+        }
+        #next {
+          padding: 17px 0 10px;
+        }
+        aside > p {
+          margin: 6px 0 11px;
+        }
+        .ticket {
+          padding-bottom: 12px;
+        }
+        #math:empty {
+          padding: 0;
+        }
+        .action {
+          padding: 10px;
+        }
+      }
+      @media (max-width: 760px) {
+        main {
+          padding: 0;
+        }
+        .workspace {
+          display: flex;
+          border: none;
+          border-radius: 0;
+        }
+        .chat {
+          width: 100%;
+        }
+        header {
+          display: none;
+        }
+        .top {
+          padding: 11px 14px;
+        }
+        .id {
+          gap: 9px;
+        }
+        .logo {
+          height: 42px;
+          width: 42px;
+        }
+        .id h2 {
+          font-size: 18px;
+        }
+        .id p {
+          font-size: 13px;
+        }
+        #summary {
+          display: block;
+          background: #ffffff1a;
+          border: 1px solid #80a198;
+          color: white;
+          font-size: 14px;
+          padding: 8px 12px;
+          border-radius: 30px;
+        }
+        .top .mini {
+          display: none;
+        }
+        #thread {
+          padding: 16px 14px;
+        }
+        .welcome {
+          width: 100%;
+        }
+        .choices {
+          gap: 7px;
+        }
+        .choices button {
+          font-size: 14px;
+          padding: 9px 12px;
+        }
+        form {
+          padding: 10px 12px 9px;
+          gap: 8px;
+        }
+        footer {
+          padding: 8px 12px calc(9px + env(safe-area-inset-bottom));
+          font-size: 12px;
+          gap: 8px;
+        }
+        footer .source {
+          display: none;
+        }
+        footer .author {
+          white-space: nowrap;
+        }
+        aside {
+          display: none;
+          position: fixed;
+          inset: 0;
+          z-index: 5;
+          border: 0;
+          padding: 24px 24px calc(30px + env(safe-area-inset-bottom));
+        }
+        aside.open {
+          display: block;
+        }
+        .close {
+          display: block;
+          padding: 7px;
+          font-size: 16px;
+        }
+        .bottomReset {
+          display: block !important;
+          margin: 22px auto;
+        }
+      }
+      @media (max-height: 690px) {
+        .art {
+          max-height: 106px;
+          object-fit: cover;
+        }
+        #thread {
+          padding-block: 12px;
+        }
+        header {
+          padding: 9px 0;
+        }
+        footer {
+          padding-block: 6px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <h1>Catering enquiries</h1>
+          <span class="tag">Demo</span>
+        </div>
+        <button class="reset" id="reset">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M3 4v6h6M4 9a9 9 0 1 1 0 7" /></svg
+          >Start over
+        </button>
+      </header>
+      <div class="workspace">
+        <section class="chat" aria-label="Try a customer conversation">
+          <svg class="bg" aria-hidden="true">
+            <defs>
+              <pattern
+                id="pattern"
+                width="196"
+                height="170"
+                patternUnits="userSpaceOnUse"
+              >
+                <g
+                  fill="none"
+                  stroke="#8a7040"
+                  stroke-width="1.4"
+                  opacity=".115"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <g transform="translate(19 23) rotate(-18)">
+                    <path
+                      d="M0 0h31q-2 17-15 17T0 0m5 20h21M10-4q4-3 0-8m9 8q4-3 0-8"
+                    />
+                  </g>
+                  <path
+                    d="M120 19q20 3 26 29-24-2-26-29m5 8 21 21m-14-13v-7m6 14h-9M55 110q19-7 27 11-14 10-27-11zm16 8 18 6"
+                  />
+                  <g transform="translate(137 107) rotate(15)">
+                    <path
+                      d="M0 23h39M3 19a16 16 0 0 1 32 0ZM17 2q2-8 4 0m-13 11 4-4"
+                    />
+                  </g>
+                  <path
+                    d="M11 122q20 3 20 26a21 21 0 0 1-20-26zm5 6 8 13M85 57v16m-8-8h16M35 75v8m-4-4h8m139-15h9m-5-5v10M99 147v10m-5-5h10"
+                  />
+                  <circle cx="64" cy="19" r="4" />
+                  <circle cx="27" cy="96" r="3" />
+                  <circle cx="136" cy="74" r="5" />
+                </g>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#pattern)" />
+          </svg>
+          <div class="top">
+            <div class="id">
+              <svg class="logo" viewBox="0 0 60 60" aria-hidden="true">
+                <circle cx="30" cy="30" r="30" fill="#ffcb86" />
+                <path
+                  d="M10 40h40M13 35a17 17 0 0 1 34 0ZM30 18v-5M27 13h6M20 30q1-4 6-6"
+                  fill="none"
+                  stroke="#133e34"
+                  stroke-width="2.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div>
+                <h2>Elite Bites</h2>
+                <p>Catering assistant · Demo</p>
+              </div>
+            </div>
+            <span class="mini" style="color: #ffdcad">Bengaluru</span
+            ><button id="summary" aria-controls="receipt" aria-expanded="false">
+              Order details
+            </button>
+          </div>
+          <div
+            id="thread"
+            role="log"
+            aria-label="Messages"
+            aria-live="polite"
+          ></div>
+          <form>
+            <textarea
+              aria-label="Message"
+              placeholder="Type a customer message…"
+              maxlength="520"
+              rows="1"
+              id="text"
+            ></textarea
+            ><button
+              disabled
+              type="submit"
+              class="send"
+              aria-label="Send message"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M2 3.3a.8.8 0 0 1 1.1-.8L22 11.2a.86.86 0 0 1 0 1.6L3.1 21.5a.8.8 0 0 1-1.1-.8l1.3-7.1 11-1.6-11-1.6Z"
+                />
+              </svg>
+            </button>
+          </form>
+        </section>
+        <aside id="receipt" aria-label="Catering team view">
+          <div class="mini">Team view</div>
+          <div class="row" style="padding: 0; border: 0; align-items: center">
+            <h2>Order details</h2>
+            <button class="close" id="close">Back to chat</button>
+          </div>
+          <p id="hint">
+            Try an enquiry in the chat. The details will fill in here as you go.
+          </p>
+          <div class="ticket">
+            <div id="fields"></div>
+            <div id="math"></div>
+            <div class="row total" style="border: 0; padding: 0">
+              <small>Sample estimate</small
+              ><span id="amount" class="sum">—</span>
+            </div>
+            <p class="note">
+              Illustrative rates only. Elite Bites confirms final pricing and
+              availability.
+            </p>
+          </div>
+          <div id="next"></div>
+          <button class="action" id="copy">Copy enquiry</button
+          ><textarea
+            id="fallback"
+            hidden
+            readonly
+            aria-label="Enquiry to copy"
+          ></textarea>
+          <button
+            class="reset bottomReset"
+            style="display: none"
+            id="mobileReset"
+          >
+            Start over
+          </button>
+        </aside>
+      </div>
+      <footer>
+        <span>Demo only · No orders or messages are sent.</span
+        ><a
+          class="source"
+          href="https://www.elitebites.in/"
+          target="_blank"
+          rel="noreferrer"
+          >Service details</a
+        ><a class="author" href="/ai" target="_blank" rel="noreferrer"
+          >By Ryan Dsouza</a
+        >
+      </footer>
+    </main>
+    <template id="welcome"
+      ><div class="bubble welcome">
+        <svg
+          viewBox="0 0 420 155"
+          class="art"
+          role="img"
+          aria-label="Illustration of an Indian lunch with rice, roti and curries"
+        >
+          <rect width="420" height="155" fill="#ffce88" />
+          <path d="M0 133Q100 81 193 145L200 165H0" fill="#fdba69" />
+          <g transform="translate(329 79) rotate(-19)">
+            <circle r="120" fill="#c77536" />
+            <circle r="116" fill="#f7f1d7" />
+            <circle r="104" fill="#e6d7ae" />
+            <g fill="#246648">
+              <path d="M-89 28Q-71-99 48-86Q100-37 79 56Q-10 104-89 28Z" />
+              <path d="M-74 28 63-50" stroke="#4f9367" stroke-width="2" />
+            </g>
+            <circle
+              cx="-34"
+              cy="17"
+              r="50"
+              fill="#f4ce87"
+              stroke="#bb7133"
+              stroke-width="3"
+            />
+            <path
+              d="M-80 5Q-20-6 8 45Q-55 82-80 5"
+              fill="#f9df9e"
+              stroke="#b36c34"
+              stroke-width="2"
+            />
+            <g fill="#ac612c">
+              <circle cx="-57" cy="22" r="4" />
+              <circle cx="-25" cy="35" r="5" />
+              <circle cx="-15" cy="18" r="3" />
+              <circle cx="-46" cy="40" r="2" />
+            </g>
+            <g stroke="#fff6dc" stroke-width="6">
+              <circle cx="-46" cy="-53" r="34" fill="#bc421e" />
+              <circle cx="31" cy="-54" r="34" fill="#e9971d" />
+              <circle cx="52" cy="22" r="41" fill="#fcf8e7" />
+            </g>
+            <path
+              d="M-62-63h14v13h-14zm23 3h11v14h-11zm-14 17h13v10h-13z"
+              fill="#ffd986"
+            />
+            <path
+              d="M16-60q19 0 25 19M26-45q1-17 20-21M48 4l5 11-12-3m13 12 8 8"
+              stroke="#387140"
+              fill="none"
+              stroke-width="4"
+            />
+            <path
+              d="M30 19l4 3m15 20 3-4m15-24-3 5m-22 3 2 3m-13 7-4 4m37 12 5-2m4-19 5 2"
+              stroke="#dcc89b"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <circle
+              cx="8"
+              cy="71"
+              r="21"
+              fill="#f1acb4"
+              stroke="white"
+              stroke-width="2"
+            />
+            <circle
+              cx="8"
+              cy="71"
+              r="13"
+              fill="none"
+              stroke="#fff4e0"
+              stroke-width="3"
+            />
+          </g>
+          <g fill="#103e34">
+            <text
+              x="22"
+              y="48"
+              font-size="12"
+              font-weight="bold"
+              letter-spacing="2"
+            >
+              NORTH INDIAN
+            </text>
+            <text x="20" y="94" font-family="Georgia,serif" font-size="40">
+              Elite Bites
+            </text>
+            <text x="22" y="121" font-size="15">Bengaluru catering</text>
+          </g>
+        </svg>
+        <p>
+          Hi! Planning an office lunch or a party? Ask me about menus, delivery
+          or prices, or tell me how many people you’re feeding.
+        </p>
+      </div></template
+    >
+    <script>
+      const $ = (id) => document.getElementById(id),
+        box = $('text'),
+        stream = $('thread')
+      const money = (n) => '₹' + n.toLocaleString('en-IN'),
+        rates = { Veg: 180, Jain: 200, Vegan: 210, 'Non-veg': 230 },
+        fee = 500
+      const areas = [
+        'Electronic City',
+        'HSR Layout',
+        'Bellandur',
+        'Marathahalli',
+        'Sarjapur Road',
+        'Hosa Road',
+        'BTM Layout',
+      ]
+      const example =
+        'Lunch for 85 tomorrow in Electronic City. 15 Jain, rest veg.'
+      const initial = [
+        'What services do you offer?',
+        'Get a lunch quote',
+        'Where do you deliver?',
+      ]
+      let order,
+        waiting,
+        historyToken = 0,
+        summaryText = '',
+        timer
+      // Small local intent classifier. The examples below are paraphrases of common questions.
+      const training = {
+        services: [
+          'what do you do',
+          'what do you provide',
+          'what do you offer',
+          'what services are available',
+          'tell me about your catering',
+          'what kind of events do you handle',
+          'what are my options',
+          'what can you help me with',
+        ],
+        menu: [
+          'what dishes do you serve',
+          'can i see the menu',
+          'send the food options',
+          'what can we eat',
+          'share menu card',
+          'cuisine choices',
+          'what food do you make',
+        ],
+        area: [
+          'what areas do you cover',
+          'where do you deliver',
+          'what are your delivery locations',
+          'can you come to my area',
+          'where are you based',
+          'which locations are covered',
+        ],
+        price: [
+          'how much does it cost',
+          'what is the rate per plate',
+          'how expensive is it',
+          'tell me your prices',
+          'how much per person',
+          'what are your charges',
+        ],
+        min: [
+          'what is your minimum order',
+          'smallest order accepted',
+          'how few people can i order for',
+          'is there a minimum number of plates',
+        ],
+        contact: [
+          'how can i speak to someone',
+          'call your team',
+          'speak to a human',
+          'talk to a person',
+          'connect me with the owner',
+        ],
+        timing: [
+          'what are your hours',
+          'what time is lunch served',
+          'what are your timings',
+          'when can you deliver',
+          'what time do you serve breakfast',
+        ],
+        recurring: [
+          'can i get a meal plan',
+          'do you deliver lunch every day',
+          'can you cater regularly',
+          'do you have a monthly subscription',
+        ],
+        turnaround: [
+          'how long does a quote take',
+          'how quickly can you send an estimate',
+          'when will i get a quotation',
+          'how soon can i expect a reply',
+        ],
+      }
+      function tokens(s) {
+        return (
+          s
+            .toLowerCase()
+            .match(/[a-z]{2,}/g)
+            ?.filter(
+              (t) =>
+                ![
+                  'is',
+                  'to',
+                  'can',
+                  'my',
+                  'do',
+                  'the',
+                  'an',
+                  'you',
+                  'your',
+                  'are',
+                  'for',
+                  'we',
+                  'it',
+                  'of',
+                  'me',
+                ].includes(t),
+            ) || []
+        )
+      }
+      const samples = Object.entries(training).flatMap(([type, arr]) =>
+        arr.map((q) => ({ type, words: new Set(tokens(q)) })),
+      )
+      function classify(s) {
+        let words = new Set(tokens(s)),
+          best = 0.49,
+          intent = ''
+        for (let sample of samples) {
+          const overlap = [...words].filter((w) => sample.words.has(w)).length
+          const score = overlap / Math.sqrt(words.size * sample.words.size)
+          if (score > best && (overlap > 1 || sample.words.size === 1)) {
+            intent = sample.type
+            best = score
+          }
+        }
+        return intent
+      }
+      const facts = {
+        services:
+          'We cater office meals, conferences, offsites and private parties across Bengaluru. You can choose packed boxes, thalis or a buffet. What are you planning?',
+        area: 'We cover Electronic City, HSR Layout, BTM Layout, Hosa Road, Sarjapur Road, Bellandur and Marathahalli. The team confirms the exact address.',
+        menu: 'The menu is North Indian, with thalis, packed meals, buffets and snacks. You can mix veg, Jain, vegan and non-veg meals. The team can share dish choices for your date.',
+        diet: 'Yes, you can combine vegetarian, Jain, vegan and non-vegetarian meals in one order. How many of each do you need?',
+        price:
+          'Prices start at ₹140 per plate for 10 or more people. Menu, location and frequency affect the final price. I can show you a sample estimate.',
+        min: 'The minimum is 10 plates. For a large event the team will help plan the service.',
+        recurring:
+          'There are one-time, daily, weekly and monthly options for offices. I can estimate one delivery, then the team can price the full plan.',
+        timing:
+          'The published meal slots are breakfast 7–10 am, lunch noon–3 pm, snacks 4–6 pm and dinner 7–10 pm. Exact slots need confirmation.',
+        turnaround:
+          'The team usually replies with a custom quote within two hours. This demo can show a sample estimate straight away.',
+        contact:
+          'For a real order, call Elite Bites on +91 87921 22626 or email info@elitebites.in. This demo stays on this device.',
+      }
+      const labels = {
+        count: 'How many people should I allow for?',
+        meal: 'Which meal would you like?',
+        date: 'What day is it for?',
+        area: 'Which area in Bengaluru?',
+        mix: 'How many veg, Jain, vegan or non-veg meals would you like?',
+        format: 'Would you prefer packed boxes, thalis or a buffet?',
+        time: 'What time would you like delivery?',
+        gate: 'Which gate or reception desk should the team use?',
+      }
+      const prompts = {
+        count: ['60 people', '85 people', '100 people'],
+        meal: ['Breakfast', 'Lunch', 'Snacks', 'Dinner'],
+        date: ['Tomorrow', 'Next Friday'],
+        area: ['Electronic City', 'HSR Layout', 'Bellandur'],
+        mix: ['All veg', '15 Jain, rest veg', 'All vegan'],
+        format: ['Packed boxes', 'Thalis', 'Buffet'],
+        time: ['12:30 pm', '1 pm'],
+        gate: ['Gate 2', 'Main reception'],
+      }
+      function qty() {
+        return Object.values(order.mix).reduce((a, b) => a + b, 0)
+      }
+      function portions() {
+        return Object.entries(order.mix).filter(([, v]) => v > 0)
+      }
+      function split() {
+        return portions()
+          .map(([k, v]) => v + ' ' + (k === 'Jain' ? k : k.toLowerCase()))
+          .join(' and ')
+      }
+      function valid() {
+        return (
+          !!order.count &&
+          order.count >= 10 &&
+          order.count === qty() &&
+          !order.problem
+        )
+      }
+      function estimate() {
+        return valid() &&
+          order.meal === 'Lunch' &&
+          order.format !== 'Buffet' &&
+          order.format !== 'Thalis'
+          ? portions().reduce((s, [k, v]) => s + v * rates[k], fee)
+          : null
+      }
+      function missing() {
+        if (order.problem) return 'mix'
+        if (!order.count || order.count < 10) return 'count'
+        for (let k of ['meal', 'date', 'area', 'mix', 'format', 'time', 'gate'])
+          if (k === 'mix' ? !valid() : !order[k]) return k
+        return ''
+      }
+      function next() {
+        return (
+          order.problem ||
+          labels[missing()] ||
+          'The team can now review the details. Nothing has been booked.'
+        )
+      }
+      function parse(raw) {
+        const s = raw
+          .toLowerCase()
+          .replace(/non[ -]?veg(?:etarian)?s?\b/g, 'nonveg')
+          .replace(/vegetarians?/g, 'veg')
+          .replace(/\b(?:tmrw|tmr|tomorow|tom)\b/g, 'tomorrow')
+          .replace(/\b(?:e[ -]?city|electronics city)\b/g, 'electronic city')
+          .replace(/(\d),(\d{3})/g, '$1$2')
+        let prev = JSON.stringify(order)
+        let match = s.match(/\b(breakfast|lunch|dinner|snacks?|evening tea)\b/)
+        if (match && !/hours|timings|when do|what time do/.test(s))
+          order.meal =
+            match[0].startsWith('snack') || match[0] === 'evening tea'
+              ? 'Snacks'
+              : match[0][0].toUpperCase() + match[0].slice(1)
+        if (/\bbuffet/.test(s)) order.format = 'Buffet'
+        else if (/pack(ed)? (lunch|meals?|boxes)|\bbox(es)?\b/.test(s))
+          order.format = 'Packed boxes'
+        else if (/\bthalis?\b/.test(s)) order.format = 'Thalis'
+        let area = areas.find(
+          (a) =>
+            s.includes(a.toLowerCase().split(' ')[0]) &&
+            (!a.startsWith('Electronic') || s.includes('electronic city')) &&
+            (!a.startsWith('Hosa') || s.includes('hosa road')),
+        )
+        let outside = s.match(
+          /\b(whitefield|indiranagar|koramangala|jayanagar|jp nagar|hebbal|yelahanka|malleshwaram|kormangala|kengeri|mysore|pune|hyderabad|delhi|mumbai)\b/,
+        )
+        if (area || outside) {
+          order.area =
+            area || outside[0].replace(/\b\w/g, (c) => c.toUpperCase())
+          order.other = !area
+        }
+        let date = s.match(
+          /\b(day after tomorrow|tomorrow|today|tonight|(?:next |this )?(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|\d{1,2}(?:st|nd|rd|th)? (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|[0-3]?\d[\/-][01]?\d(?:[\/-]\d{2,4})?)\b/,
+        )
+        if (date) order.date = date[0][0].toUpperCase() + date[0].slice(1)
+        let time = s.match(
+          /\b((?:1[0-2]|[1-9])(?:[.:][0-5]\d)?\s*(?:am|pm)|noon|(?:[01]?\d|2[0-3]):[0-5]\d)\b/,
+        )
+        if (time) order.time = time[0]
+        let gate = s.match(
+          /\b(?:gate\s*(?:no\.?\s*)?[a-z]?\d+[a-z]?|(?:main )?reception|security desk|main gate)\b/,
+        )
+        if (gate) order.gate = gate[0].replace(/^./, (x) => x.toUpperCase())
+        let freq = s.match(/\b(daily|weekly|monthly|every day|one[- ]time)\b/)
+        if (freq) order.freq = freq[0]
+        let q = s
+          .replace(date?.[0] || '~', ' ')
+          .replace(time?.[0] || '~', ' ')
+          .replace(gate?.[0] || '~', ' ')
+          .replace(/instead of \d+|₹\s*\d+/g, '')
+        const n =
+          q.match(
+            /(?:make (?:that|it)|change (?:it )?to|increase (?:it )?to|from \d+ to|revised to|now|total(?: of)?|headcount(?: is)?|we are)\s*(\d{1,5})\b/,
+          ) ||
+          q.match(
+            /(\d{1,5})\s*(?:people|persons?|ppl|boxes|guests?|meals?|plates?|members|pax|lunches|heads|employees|folks|staff|in total|in all)\b/,
+          ) ||
+          q.match(/\bfor\s+(\d{1,5})(?!\d)(?!\s*(?:jain|veg|nonveg))/) ||
+          q.match(/^\s*(\d{1,5})[.!\s]*$/)
+        let old = order.count
+        if (n) {
+          order.count = Number(n[1])
+          order.problem = ''
+        }
+        const name = (x) =>
+          ({ jain: 'Jain', veg: 'Veg', vegan: 'Vegan', nonveg: 'Non-veg' })[x]
+        const entries = [
+          ...q.matchAll(/\b(\d{1,5})\s*(jain|veg|nonveg|vegan)\b/g),
+        ]
+        let rest = q.match(
+          /(?:rest|remaining|others|balance)(?: are| should be| as)?\s+(veg|jain|nonveg|vegan)\b/,
+        )
+        let all = q.match(
+          /\b(?:all |only |pure |fully )?(jain|nonveg|veg|vegan)(?: only)?\b/,
+        )
+        const keepSplit =
+          order.count &&
+          Object.keys(order.mix).length &&
+          /same (?:number|no\b|amount|count|diet|split|jain|veg)|as before|unchanged|keep (?:the )?(?:jain|veg|nonveg|vegan)/.test(
+            q,
+          )
+        if (
+          keepSplit &&
+          all &&
+          Object.keys(order.mix).length === 2 &&
+          order.mix[name(all[1])] != null
+        ) {
+          order.remainder = Object.keys(order.mix).find(
+            (k) => k !== name(all[1]),
+          )
+        } else if (keepSplit) {
+          // Preserve known counts and only recalculate the previously specified remainder.
+        } else if (entries.length) {
+          let mix = {}
+          for (const m of entries)
+            mix[name(m[2])] = (mix[name(m[2])] || 0) + Number(m[1])
+          order.mix = mix
+          order.remainder = rest ? name(rest[1]) : null
+          order.problem = ''
+          if (
+            !n &&
+            !rest &&
+            (!old || (entries.length > 1 && waiting === 'count'))
+          )
+            order.count = qty()
+        } else if (
+          all &&
+          !/can you|do you|is there|options|available|serve|provide|offer|and (?:veg|jain|nonveg|vegan)/.test(
+            q,
+          )
+        ) {
+          order.remainder = name(all[1])
+          order.mix = {}
+          order.problem = ''
+        }
+        if (order.remainder && order.count) {
+          delete order.mix[order.remainder]
+          const rem = order.count - qty()
+          if (rem >= 0) order.mix[order.remainder] = rem
+        }
+        if (order.count && qty() !== order.count && qty() > 0)
+          order.problem =
+            'I have ' +
+            order.count +
+            ' people but the meal counts add up to ' +
+            qty() +
+            '. Could you give me the full split?'
+        else if (order.count && qty() === order.count) order.problem = ''
+        if (order.count === 0)
+          order.problem = 'Please enter a headcount of at least 10.'
+        return prev !== JSON.stringify(order)
+      }
+      function response(raw) {
+        const s = raw.toLowerCase().trim()
+        if (/^(reset|restart|start over|clear chat|new order)[.!]?$/.test(s)) {
+          reset()
+          return null
+        }
+        if (/allerg|celiac|coeliac|nuts?[- ]free|gluten|intoleran/.test(s)) {
+          order.review = true
+          return [
+            'Please discuss allergies and preparation directly with the kitchen before ordering. I can’t verify ingredients or cross-contact. ' +
+              facts.contact,
+            ['Show summary'],
+          ]
+        }
+        if (
+          /human|representative|speak (with|to)|talk to|phone number|contact|call (me|you)|connect me|real person|operator|customer care|manager/.test(
+            s,
+          )
+        )
+          return [facts.contact, ['Show summary', 'Start over']]
+        if (
+          !/\d/.test(s) &&
+          /do you|can you|is there|what are|how much|what time/.test(s)
+        ) {
+          if (/every day|daily|weekly|monthly|subscription/.test(s))
+            return [facts.recurring, ['Get a lunch quote', 'Talk to the team']]
+          if (
+            /menu|cuisine|dishes|what.*serve/.test(s) &&
+            !/jain|veg|time/.test(s)
+          )
+            return [facts.menu, ['Get a lunch quote', 'Where do you deliver?']]
+          if (/how much|charges|rate|price/.test(s))
+            return [facts.price, [example, 'Talk to the team']]
+          if (/time|hour/.test(s))
+            return [facts.timing, ['Get a lunch quote', 'Talk to the team']]
+        }
+        const priorCost = estimate(),
+          priorMix = split()
+        const changed = parse(raw),
+          key = missing(),
+          cost = estimate()
+        let type = classify(s)
+        if (/minimum|smallest|least number|minimum order/.test(s)) type = 'min'
+        else if (
+          /how (fast|soon|quick|long)|turnaround|when.*(quote|reply)/.test(s)
+        )
+          type = 'turnaround'
+        else if (
+          /what (?:all )?(?:do you (?:provide|offer|do)|services)|your services|what.*cater for|what can you do|types of events/.test(
+            s,
+          )
+        )
+          type = 'services'
+        else if (
+          /where.*deliver|which areas|delivery areas|locations|where are you/.test(
+            s,
+          )
+        )
+          type = 'area'
+        else if (/hours|what time do|timings|time slots/.test(s))
+          type = 'timing'
+        else if (
+          /show.*menu|share.*menu|menu options|menu card|what.*serve|cuisine|dishes|^menu$/.test(
+            s,
+          )
+        )
+          type = 'menu'
+        else if (
+          /(daily|weekly|monthly|meal plan|subscription)/.test(s) &&
+          !order.count
+        )
+          type = 'recurring'
+        else if (
+          /(jain|veg|dietary|non-veg).*(option|available)|(?:can you|do you).*(veg|jain|diet)/.test(
+            s,
+          ) &&
+          !changed
+        )
+          type = 'diet'
+        else if (
+          /how much|cost|pricing|price|rate|charges/.test(s) &&
+          !cost &&
+          !changed
+        )
+          type = 'price'
+        const choices = prompts[key] || ['Show summary', 'Talk to the team']
+        const more = () => [...choices].slice(0, 4)
+        if (/show summary|order summary|my order|review order/.test(s))
+          return [
+            summaryText
+              ? summaryText + '\n\n' + next()
+              : 'Try a sample enquiry first.',
+            [example, 'Start over'],
+          ]
+        if (
+          /confirm (it|order|booking)|^book it|place (my |the )?order|pay now|book now|^confirm$/.test(
+            s,
+          )
+        )
+          return [
+            'No booking or payment was made. ' + facts.contact,
+            ['Show summary', 'Start over'],
+          ]
+        if (order.count != null && order.count < 10 && changed)
+          return [
+            'Bulk orders start at 10 plates. Would you like to change the headcount?',
+            prompts.count,
+          ]
+        if (order.problem && changed)
+          return [order.problem, ['All veg', 'Start over']]
+        if (
+          order.other &&
+          (changed ||
+            (type !== 'area' && /deliver|price|estimate|quote/.test(s)))
+        )
+          return [
+            order.area +
+              ' is outside the listed areas. Please check with the team before planning delivery.',
+            ['Where do you deliver?', 'Talk to the team'],
+          ]
+        if (type && facts[type] && !changed && !(cost && type === 'price'))
+          return [
+            facts[type],
+            order.count ? more() : ['Get a lunch quote', example],
+          ]
+        if (
+          !changed &&
+          /^(hi|hello|hey|namaste|hai|good morning|good evening)[!. ]*$/.test(s)
+        )
+          return [
+            'Hi! What are you planning? I can help with menus, delivery areas or an estimate.',
+            initial,
+          ]
+        if (!changed && /thank|^ok$|^okay$/.test(s))
+          return [
+            'You’re welcome! ' +
+              (order.count ? next() : 'Feel free to try a lunch enquiry.'),
+            order.count ? more() : initial,
+          ]
+        if (
+          !changed &&
+          !/quote|estimate|order|book|how much|cost|price|party|event|wedding|lunch|dinner|breakfast|snacks|cater|ready|^yes/.test(
+            s,
+          )
+        )
+          return [
+            'I can help with catering questions or a sample lunch quote. For anything else, ask the team.',
+            ['What services do you offer?', example, 'Talk to the team'],
+          ]
+        let answer = ''
+        if (order.count && valid()) {
+          answer = order.count + ' meals · ' + split() + '.'
+          if (cost && !order.other && !order.review)
+            answer +=
+              '\nSample lunch estimate: ' +
+              money(cost) +
+              ' including ' +
+              money(fee) +
+              ' delivery' +
+              (order.freq ? ' per order' : '') +
+              '.'
+          else if (order.meal)
+            answer += ' The team would confirm a custom price for this request.'
+        } else if (order.count) answer = 'Got it, ' + order.count + ' people.'
+        else if (order.area)
+          answer = order.other
+            ? 'The team needs to check that area.'
+            : 'Yes, ' + order.area + ' is on the delivery list.'
+        else if (/party|event|wedding/.test(s))
+          answer = 'We cater private parties and corporate events.'
+        if (
+          changed &&
+          cost &&
+          cost === priorCost &&
+          priorMix === split() &&
+          !order.review &&
+          !order.other
+        ) {
+          answer =
+            key === 'time'
+              ? 'Got it, ' +
+                order.format.toLowerCase() +
+                ' for ' +
+                order.count +
+                '.'
+              : !key
+                ? 'Thanks! ' +
+                  order.date +
+                  ', ' +
+                  order.time +
+                  ' at ' +
+                  order.gate +
+                  ' in ' +
+                  order.area +
+                  '.'
+                : 'Thanks, I’ve updated the details.'
+        }
+        if (key === 'time' && !order.gate)
+          return [
+            answer +
+              '\n\nWhat time should we deliver, and which gate should we use?',
+            ['12:30 pm, Gate 2', '1 pm, main reception', 'Talk to the team'],
+          ]
+        return [
+          (answer ? answer + '\n\n' : '') + next(),
+          key === 'count' ? [example, '60 people', '100 people'] : more(),
+        ]
+      }
+      function node(tag, cls, txt) {
+        const el = document.createElement(tag)
+        el.className = cls
+        if (txt) el.textContent = txt
+        return el
+      }
+      function update() {
+        const fields = [
+          ['Meal', [order.meal, order.freq].filter(Boolean).join(' · ')],
+          ['Guests', order.count],
+          ['Meal split', split()],
+          ['Service', order.format],
+          ['Delivery', [order.date, order.time].filter(Boolean).join(' · ')],
+          ['Location', [order.area, order.gate].filter(Boolean).join(', ')],
+        ]
+        const has = fields.some((x) => x[1]),
+          old = $('amount').textContent
+        const rows = fields.map(([k, v]) => {
+          let el = node('div', 'row')
+          el.append(
+            node('span', '', k),
+            node('b', v ? '' : 'empty', v ? String(v) : '—'),
+          )
+          return el
+        })
+        $('fields').replaceChildren(...rows)
+        const cost = order.other || order.review ? null : estimate()
+        const lines = cost
+          ? [
+              ...portions().map(([k, n]) => [
+                n +
+                  ' ' +
+                  (k === 'Jain' ? k : k.toLowerCase()) +
+                  ' × ' +
+                  money(rates[k]),
+                money(n * rates[k]),
+              ]),
+              ['Delivery', money(fee)],
+            ]
+          : []
+        $('math').replaceChildren(
+          ...lines.map(([k, v]) => {
+            let el = node('div', 'row')
+            el.append(node('span', '', k), node('b', '', v))
+            return el
+          }),
+        )
+        $('amount').textContent = cost ? money(cost) : '—'
+        if (old !== $('amount').textContent)
+          $('amount').animate?.(
+            [{ background: '#ffe3b2' }, { background: 'transparent' }],
+            { duration: 700 },
+          )
+        $('summary').textContent = cost
+          ? money(cost) + ' · View'
+          : 'Order details'
+        $('hint').textContent = has
+          ? 'Check these details before preparing a real quote.'
+          : 'Try an enquiry in the chat. The details will fill in here as you go.'
+        const note = order.review
+          ? 'Kitchen review needed for dietary safety.'
+          : order.other
+            ? 'Confirm this delivery area with the team.'
+            : has
+              ? next()
+              : 'Try “Lunch for 85 tomorrow in Electronic City. 15 Jain, rest veg.”'
+        $('next').replaceChildren(
+          node('strong', '', has ? 'Next step' : 'Example message'),
+          document.createTextNode(note),
+        )
+        summaryText = has
+          ? [
+              'Catering enquiry · Demo',
+              ...fields.filter((x) => x[1]).map((x) => x.join(': ')),
+              ...lines.map((x) => x.join(': ')),
+              cost
+                ? 'Sample estimate: ' + money(cost)
+                : 'Price to be confirmed',
+              order.review ? 'Kitchen review required.' : '',
+              order.other ? 'Delivery area to be confirmed.' : '',
+              order.problem,
+            ]
+              .filter(Boolean)
+              .join('\n')
+          : ''
+        $('copy').disabled = !has
+        $('copy').textContent = 'Copy enquiry'
+        $('fallback').hidden = true
+      }
+      function stamp() {
+        return node(
+          'span',
+          'time',
+          new Date().toLocaleTimeString('en-IN', {
+            hour: '2-digit',
+            minute: '2-digit',
+          }),
+        )
+      }
+      function say(text, mine = false) {
+        let el = node('div', 'bubble' + (mine ? ' mine' : ''), text)
+        el.append(stamp())
+        stream.append(el)
+      }
+      function suggest(choices) {
+        const row = node('div', 'choices')
+        for (const label of choices) {
+          let b = node('button', '', label)
+          b.onclick = () => (label === 'Start over' ? reset() : send(label))
+          row.append(b)
+        }
+        stream.append(row)
+      }
+      function reset() {
+        historyToken++
+        clearTimeout(timer)
+        order = { mix: {} }
+        waiting = ''
+        box.value = ''
+        resize()
+        stream.replaceChildren($('welcome').content.cloneNode(true))
+        stream.querySelector('.welcome').append(stamp())
+        suggest(initial)
+        update()
+        stream.scrollTop = 0
+        panel(false)
+      }
+      function send(value) {
+        const msg = value.trim()
+        if (!msg) return
+        stream.querySelector('.choices')?.remove()
+        say(msg, true)
+        box.value = ''
+        resize()
+        const token = historyToken,
+          res = response(msg)
+        if (!res) return
+        waiting = missing()
+        update()
+        stream.scrollTop = stream.scrollHeight
+        const loading = node('div', 'bubble typing', '•••')
+        stream.append(loading)
+        stream.scrollTop = stream.scrollHeight
+        setTimeout(() => {
+          if (token !== historyToken) return
+          loading.remove()
+          say(res[0])
+          stream.querySelector('.choices')?.remove()
+          suggest(res[1])
+          stream.scrollTop = stream.scrollHeight
+        }, 380)
+      }
+      function resize() {
+        box.style.height = 'auto'
+        box.style.height = Math.min(box.scrollHeight + 2, 104) + 'px'
+        document.querySelector('.send').disabled = !box.value.trim()
+      }
+      box.addEventListener('input', resize)
+      box.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+          e.preventDefault()
+          send(box.value)
+        }
+      })
+      document.querySelector('form').onsubmit = (e) => {
+        e.preventDefault()
+        send(box.value)
+      }
+      function panel(on) {
+        $('receipt').classList.toggle('open', on)
+        $('summary').setAttribute('aria-expanded', String(on))
+        if (matchMedia('(max-width:760px)').matches) {
+          document.querySelector('.chat').inert = on
+          if (on) $('close').focus()
+          else if (document.activeElement === $('close')) $('summary').focus()
+        }
+      }
+      $('summary').onclick = () => panel(true)
+      $('close').onclick = () => panel(false)
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') panel(false)
+      })
+      matchMedia('(max-width:760px)').addEventListener('change', () => {
+        document.querySelector('.chat').inert = false
+        panel(false)
+      })
+      $('copy').onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(summaryText)
+          $('copy').textContent = 'Copied'
+          clearTimeout(timer)
+          timer = setTimeout(
+            () => ($('copy').textContent = 'Copy enquiry'),
+            1900,
+          )
+        } catch {
+          $('fallback').hidden = false
+          $('fallback').value = summaryText
+          $('fallback').select()
+        }
+      }
+      $('reset').onclick = $('mobileReset').onclick = reset
+      reset()
+    </script>
+  </body>
+</html>
