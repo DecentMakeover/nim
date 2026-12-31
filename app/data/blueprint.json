@@ -8,37 +8,37 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
    "name": "Salaries & money",
-   "count": 196
+   "count": 192
   },
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 67
+   "count": 66
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 73
+   "count": 74
   },
   {
    "slug": "life",
    "name": "Life outside work",
-   "count": 61
+   "count": 63
   },
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 145
+   "count": 144
   },
   {
    "slug": "other",
    "name": "More",
-   "count": 2
+   "count": 3
   }
  ],
  "videos": [
@@ -358,18 +358,18 @@
    "theme": "money"
   },
   {
-   "id": "h9AkljNQ7vM",
-   "title": "Wipro engineer on job hunting now: \"at least 20 to 30 applications\" a day",
-   "published": "2026-12-20",
-   "seconds": 40,
-   "theme": "hiring"
+   "id": "NhhmkxaSmO0",
+   "title": "Leaves at Walmart: \"I think fifteen\" vacations, plus sick and casual leaves",
+   "published": "2026-12-19",
+   "seconds": 22,
+   "theme": "life"
   },
   {
-   "id": "qqIVSNyo2Hg",
-   "title": "Wants a BMW, drives a Dzire: a consultant on cars in Bangalore",
+   "id": "0dbPW92zbE8",
+   "title": "IIM Calcutta MBA: 13.5 lakhs, \"probably earned that back in the first year\"",
    "published": "2026-12-19",
-   "seconds": 16,
-   "theme": "work"
+   "seconds": 13,
+   "theme": "money"
   },
   {
    "id": "xLK7Kye2QEs",
@@ -694,18 +694,18 @@
    "theme": "compilations"
   },
   {
-   "id": "ijvItdiAPjo",
-   "title": "Google engineer on savings by 30: \"25, I think, like, crore\"",
+   "id": "H46aod-kIUg",
+   "title": "Goldman Sachs pro: 90% in 12th, but \"people are able to score 98, 99\"",
    "published": "2026-12-08",
-   "seconds": 18,
-   "theme": "money"
+   "seconds": 20,
+   "theme": "other"
   },
   {
-   "id": "aBpLpPndlps",
-   "title": "Walmart data scientist's Bangalore rent: \"around fifty thousand\" for a 2 BHK",
-   "published": "2026-12-08",
-   "seconds": 16,
-   "theme": "money"
+   "id": "hK0BGmPUcp8",
+   "title": "Goldman Sachs: BCom \"not particularly relevant\", CFA \"very useful\"",
+   "published": "2026-12-07",
+   "seconds": 21,
+   "theme": "college"
   },
   {
    "id": "vXTA5RI5p70",
@@ -1380,25 +1380,25 @@
    "theme": "hiring"
   },
   {
-   "id": "q7Aig2RAvTU",
-   "title": "Amazon business research analyst intern: 70,000 a month plus relocation",
-   "published": "2026-11-10",
-   "seconds": 20,
-   "theme": "hiring"
-  },
-  {
-   "id": "wdZP7V-FwYI",
-   "title": "Engineer plus MBA is common in product strategy, but not \"the magic combination\"",
-   "published": "2026-11-10",
-   "seconds": 25,
-   "theme": "college"
-  },
-  {
    "id": "yqaXUruoDw8",
    "title": "Does College Tier Follow You to Work? 8 Professionals Answer",
    "published": "2026-11-09",
    "seconds": 191,
    "theme": "compilations"
+  },
+  {
+   "id": "gSpQOEXBjow",
+   "title": "\"You don't really need an MBA\" to be a good problem solver",
+   "published": "2026-11-09",
+   "seconds": 39,
+   "theme": "college"
+  },
+  {
+   "id": "8O7vUi9ENE0",
+   "title": "Google interview prep: you're \"measured on how Googly you are\"",
+   "published": "2026-11-09",
+   "seconds": 44,
+   "theme": "hiring"
   },
   {
    "id": "FR-neh2ff_E",
@@ -2059,17 +2059,17 @@
    "theme": "compilations"
   },
   {
-   "id": "NSs-_qFMaf4",
-   "title": "300% hike from Cognizant to EY: what this AI engineer changed",
-   "published": "2026-10-16",
-   "seconds": 51,
-   "theme": "money"
-  },
-  {
    "id": "jFgtQDpaLZk",
    "title": "Zara and H&M, but cutting down on fast fashion",
    "published": "2026-10-16",
    "seconds": 31,
+   "theme": "life"
+  },
+  {
+   "id": "EZcmjLtEqbI",
+   "title": "Full work from home or office? \"I think home\"",
+   "published": "2026-10-16",
+   "seconds": 29,
    "theme": "life"
   },
   {
@@ -3410,13 +3410,6 @@
    "theme": "money"
   },
   {
-   "id": "H1u6A39kwB0",
-   "title": "IIT BHU Software Engineer: How much tax do you pay per year? (10-15 Lakhs)",
-   "published": "2026-07-25",
-   "seconds": 10,
-   "theme": "money"
-  },
-  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -3774,6 +3767,13 @@
    "theme": "money"
   },
   {
+   "id": "UzbVvAP0nWk",
+   "title": "Accenture Senior Manager's Go-To AI: Microsoft CoPilot",
+   "published": "2026-06-01",
+   "seconds": 31,
+   "theme": "ai"
+  },
+  {
    "id": "xYxTz2AW2To",
    "title": "Corporate Life: Advantage of Being Single (Accenture Manager)",
    "published": "2026-05-31",
@@ -4087,13 +4087,6 @@
    "published": "2026-05-13",
    "seconds": 37,
    "theme": "work"
-  },
-  {
-   "id": "b3rkCcPRb6U",
-   "title": "Straight Talk: Education Cost vs. Current Earnings in India",
-   "published": "2026-05-13",
-   "seconds": 24,
-   "theme": "money"
   },
   {
    "id": "yoMQ67delh4",
