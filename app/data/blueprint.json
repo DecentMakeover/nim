@@ -8,7 +8,7 @@
   {
    "slug": "ai",
    "name": "AI at work",
-   "count": 63
+   "count": 64
   },
   {
    "slug": "money",
@@ -18,12 +18,12 @@
   {
    "slug": "hiring",
    "name": "Getting hired",
-   "count": 68
+   "count": 67
   },
   {
    "slug": "college",
    "name": "College & degrees",
-   "count": 74
+   "count": 77
   },
   {
    "slug": "life",
@@ -33,7 +33,7 @@
   {
    "slug": "work",
    "name": "The job itself",
-   "count": 144
+   "count": 143
   },
   {
    "slug": "other",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "aXcqQiJPJPg",
+   "title": "Who drops out of college? \"I did not have an option\"",
+   "published": "2027-01-01",
+   "seconds": 24,
+   "theme": "college"
+  },
   {
    "id": "emK6DZw51H0",
    "title": "Perks she never saw in corporates: individual cabs, emergency fund",
@@ -344,18 +351,18 @@
    "theme": "college"
   },
   {
-   "id": "rIBRJMzklFw",
-   "title": "Business risk: \"Government can change the export policies anytime\"",
-   "published": "2026-12-21",
-   "seconds": 27,
-   "theme": "work"
-  },
-  {
    "id": "A0efYCk1_MU",
    "title": "Rent or buy? A family office analyst: rent until you are settled down",
    "published": "2026-12-21",
    "seconds": 25,
    "theme": "money"
+  },
+  {
+   "id": "qtklvCNeDw4",
+   "title": "Wipro engineer: leaving in two months, \"retire myself\" in three years",
+   "published": "2026-12-20",
+   "seconds": 27,
+   "theme": "work"
   },
   {
    "id": "fp2Q0MbG3Ks",
@@ -687,17 +694,10 @@
    "theme": "money"
   },
   {
-   "id": "cDkbshebWjw",
-   "title": "Hotel management isn't just for chefs: the careers it opens",
+   "id": "Ko6ZNuDyFpg",
+   "title": "Walmart staff data scientist: data science pay \"might be\" 40 lakhs to 1 crore",
    "published": "2026-12-09",
-   "seconds": 23,
-   "theme": "work"
-  },
-  {
-   "id": "Zi70q-qUzU0",
-   "title": "Google engineer on money vs chemistry: \"Chemistry is way more important\"",
-   "published": "2026-12-09",
-   "seconds": 23,
+   "seconds": 17,
    "theme": "money"
   },
   {
@@ -1373,18 +1373,18 @@
    "theme": "money"
   },
   {
-   "id": "dwV4x8w97Dg",
-   "title": "Apache Camel developers are rare: \"whatever I demanded, they gave me\"",
+   "id": "oUbkQD0BE_E",
+   "title": "Amazon HR round: how would his LLM backdoor-attack project work at Amazon?",
    "published": "2026-11-11",
-   "seconds": 40,
-   "theme": "work"
+   "seconds": 24,
+   "theme": "ai"
   },
   {
-   "id": "ZwxYaR-7FmU",
-   "title": "Bangalore traffic, from a new Amazon intern: 4 minutes becomes an hour",
-   "published": "2026-11-11",
-   "seconds": 19,
-   "theme": "hiring"
+   "id": "F5g5lWriJsQ",
+   "title": "Maths and computing at IIT Patna: quant, software or data science roles",
+   "published": "2026-11-10",
+   "seconds": 26,
+   "theme": "college"
   },
   {
    "id": "l8hFYLVGOAQ",
@@ -3424,6 +3424,13 @@
    "theme": "money"
   },
   {
+   "id": "rX_dShBNb6M",
+   "title": "Software Engineer (IIT BHU): Tier 1 vs Tier 3 Colleges in the Workplace",
+   "published": "2026-07-25",
+   "seconds": 29,
+   "theme": "college"
+  },
+  {
    "id": "UWpteC6bv18",
    "title": "HR/Startup Founder: Tier 1 vs Tier 3 College - Do people treat you differently?",
    "published": "2026-07-15",
@@ -4087,6 +4094,13 @@
    "published": "2026-05-13",
    "seconds": 20,
    "theme": "money"
+  },
+  {
+   "id": "KcwU0WI-1lc",
+   "title": "Key Skills for Managers: Listening & Guiding Team Success",
+   "published": "2026-05-13",
+   "seconds": 21,
+   "theme": "work"
   },
   {
    "id": "2SMbqCP6Ujs",
