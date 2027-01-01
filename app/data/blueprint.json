@@ -3,7 +3,7 @@
   {
    "slug": "compilations",
    "name": "Compilations",
-   "count": 16
+   "count": 17
   },
   {
    "slug": "ai",
@@ -42,6 +42,13 @@
   }
  ],
  "videos": [
+  {
+   "id": "BtD21NFmGu4",
+   "title": "Asking Bangalore Professionals \"How Did You Get Hired?\"",
+   "published": "2027-01-01",
+   "seconds": 567,
+   "theme": "compilations"
+  },
   {
    "id": "kOTATYLhx8w",
    "title": "Google engineer's rent in Kadubeesanahalli: \"around 25,000\"",
